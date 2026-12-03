@@ -3,183 +3,227 @@
   "figures": [
     {
       "pdf": "paper/figures/geometry_resolution.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 1",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/geometry_resolution.py",
+      "data_processor": "evaluation/current/geometry_probe.py",
+      "figure_number": 1
     },
     {
       "pdf": "paper/figures/resident_pipeline.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 2",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/resident_pipeline.py",
+      "data_processor": "evaluation/current/pipeline.py",
+      "figure_number": 2
     },
     {
       "pdf": "paper/figures/smooth_performance.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 3",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/gpu_speedup.py",
+      "data_processor": "evaluation/current/statistics.py",
+      "figure_number": 3
     },
     {
       "pdf": "paper/figures/extension_traffic.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 4",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/transfer_overhead.py",
+      "data_processor": "evaluation/current/statistics.py",
+      "figure_number": 4
     },
     {
       "pdf": "paper/figures/extension_operators.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 5",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/operator_ablation.py",
+      "data_processor": "evaluation/current/statistics.py",
+      "figure_number": 5
     },
     {
       "pdf": "paper/figures/extension_racing_line.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 6",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/racing_line.py",
+      "data_processor": "evaluation/current/routes.py",
+      "figure_number": 6
     },
     {
       "pdf": "paper/figures/extension_speed_gain.pdf",
-      "generator": "scripts/analyze_extension.py --smooth",
+      "generator": "python3 -m evaluation.run --figure 7",
       "study": "results/smooth_20261129 (+ archived traffic intervention)",
-      "scope": "current"
+      "scope": "current",
+      "renderer": "evaluation/current/figures/speed_profile.py",
+      "data_processor": "evaluation/current/routes.py",
+      "figure_number": 7
     },
     {
       "pdf": "paper/proposal/figures/evaluation.pdf",
-      "generator": "scripts/analyze_study.py",
+      "generator": "python3 -m evaluation.historical.proposal",
       "study": "results/study_20261023_v2",
-      "scope": "proposal"
+      "scope": "proposal",
+      "renderer": "evaluation/historical/proposal.py"
     },
     {
       "pdf": "paper/proposal/figures/racing.pdf",
-      "generator": "scripts/analyze_study.py",
+      "generator": "python3 -m evaluation.historical.proposal",
       "study": "results/study_20261023_v2",
-      "scope": "proposal"
+      "scope": "proposal",
+      "renderer": "evaluation/historical/proposal.py"
     },
     {
       "pdf": "paper/proposal/figures/architecture.pdf",
-      "generator": "scripts/analyze_study.py",
+      "generator": "python3 -m evaluation.historical.proposal",
       "study": "results/study_20261023_v2",
-      "scope": "proposal"
+      "scope": "proposal",
+      "renderer": "evaluation/historical/proposal.py"
     },
     {
       "pdf": "results/study_20261023_v2/speed_profile.pdf",
-      "generator": "scripts/analyze_study.py",
+      "generator": "python3 -m evaluation.historical.proposal",
       "study": "results/study_20261023_v2",
-      "scope": "proposal"
+      "scope": "proposal",
+      "renderer": "evaluation/historical/proposal.py"
     },
     {
       "pdf": "paper/figures/throughput.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/scaling.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/ablation.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/search_time.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/quality.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/tracks.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/quality_time.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/architecture.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/resolution.pdf",
-      "generator": "scripts/analyze_final.py",
+      "generator": "python3 -m evaluation.historical.fitness_offload",
       "study": "results/final_20261128",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/fitness_offload.py"
     },
     {
       "pdf": "paper/figures/gpu_ga_speedup.pdf",
-      "generator": "scripts/analyze_gpu_focus.py",
+      "generator": "python3 -m evaluation.historical.gpu_residency",
       "study": "results/gpu_focus_20261129",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/gpu_residency.py"
     },
     {
       "pdf": "paper/figures/gpu_batch_scaling.pdf",
-      "generator": "scripts/analyze_gpu_focus.py",
+      "generator": "python3 -m evaluation.historical.gpu_residency",
       "study": "results/gpu_focus_20261129",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/gpu_residency.py"
     },
     {
       "pdf": "paper/figures/gpu_amortization.pdf",
-      "generator": "scripts/analyze_gpu_focus.py",
+      "generator": "python3 -m evaluation.historical.gpu_residency",
       "study": "results/gpu_focus_20261129",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/gpu_residency.py"
     },
     {
       "pdf": "paper/figures/gpu_quality_time.pdf",
-      "generator": "scripts/analyze_gpu_focus.py",
+      "generator": "python3 -m evaluation.historical.gpu_residency",
       "study": "results/gpu_focus_20261129",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/gpu_residency.py"
     },
     {
       "pdf": "paper/figures/gpu_architecture.pdf",
-      "generator": "scripts/analyze_gpu_focus.py",
+      "generator": "python3 -m evaluation.historical.gpu_residency",
       "study": "results/gpu_focus_20261129",
-      "scope": "historical"
+      "scope": "historical",
+      "renderer": "evaluation/historical/gpu_residency.py"
     },
     {
       "pdf": "results/extension_20261129/figures/extension_traffic.pdf",
-      "generator": "scripts/analyze_extension.py --legacy",
+      "generator": "python3 -m evaluation.run --legacy",
       "study": "results/extension_20261129",
-      "scope": "legacy"
+      "scope": "legacy",
+      "renderer": "evaluation/current/figures/transfer_overhead.py"
     },
     {
       "pdf": "results/extension_20261129/figures/extension_operators.pdf",
-      "generator": "scripts/analyze_extension.py --legacy",
+      "generator": "python3 -m evaluation.run --legacy",
       "study": "results/extension_20261129",
-      "scope": "legacy"
+      "scope": "legacy",
+      "renderer": "evaluation/current/figures/operator_ablation.py"
     },
     {
       "pdf": "results/extension_20261129/figures/extension_racing_line.pdf",
-      "generator": "scripts/analyze_extension.py --legacy",
+      "generator": "python3 -m evaluation.run --legacy",
       "study": "results/extension_20261129",
-      "scope": "legacy"
+      "scope": "legacy",
+      "renderer": "evaluation/current/figures/racing_line.py"
     },
     {
       "pdf": "results/extension_20261129/figures/extension_speed_gain.pdf",
-      "generator": "scripts/analyze_extension.py --legacy",
+      "generator": "python3 -m evaluation.run --legacy",
       "study": "results/extension_20261129",
-      "scope": "legacy"
+      "scope": "legacy",
+      "renderer": "evaluation/current/figures/speed_profile.py"
     },
     {
       "pdf": "results/extension_20261129/figures/resident_pipeline.pdf",
-      "generator": "scripts/analyze_extension.py --legacy",
+      "generator": "python3 -m evaluation.run --legacy",
       "study": "results/extension_20261129",
-      "scope": "legacy"
+      "scope": "legacy",
+      "renderer": "evaluation/current/figures/resident_pipeline.py"
     }
   ],
   "tables": [
@@ -196,5 +240,6 @@
   ],
   "csv_tables": [
     "results/study_20261023_v2/summary.csv"
-  ]
+  ],
+  "pipeline": "evaluation/current/pipeline.py"
 }

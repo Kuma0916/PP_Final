@@ -1,0 +1,271 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{Boadilla}
+\usepackage{booktabs,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{raceblue}{HTML}{247B9C}
+\setbeamercolor{structure}{fg=raceblue}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\textbullet}
+\setbeamertemplate{footline}{\hfill\insertframenumber/\inserttotalframenumber\hspace{1em}\vspace{.5em}}
+\input{../paper/extension_measurements}
+\input{../paper/team_contributions}
+\title{GPU-Accelerated Genetic Algorithms\\for Racing Line Optimization}
+\subtitle{What we parallelize, how it works, and where it helps}
+\author{Pin-Xiang Shao \and Chun-Min Wang \and Yu-Yi Hsieh}
+\institute{National Yang Ming Chiao Tung University\quad Parallel Programming}
+\date{December 17, 2026}
+\ifTeamContributionsConfirmed
+\newcommand{\TeamContributionNotice}{}
+\else
+\newcommand{\TeamContributionNotice}{%
+\begin{alertblock}{Team confirmation required before submission}
+The responsibilities below are the proposed allocation, pending confirmation of completed work.
+\end{alertblock}}
+\fi
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+
+\section{Introduction and Motivation}
+\begin{frame}{Why parallelize a racing-line genetic algorithm?}
+\begin{columns}[T]
+\column{.49\textwidth}
+\begin{block}{Application}
+Find a closed racing line with a short estimated lap time while respecting modeled track and speed constraints.
+\end{block}
+\begin{itemize}
+\item Many paths must be scored repeatedly.
+\item Curvature and acceleration/braking make each score expensive.
+\item Independent candidates offer parallel work.
+\end{itemize}
+\column{.47\textwidth}
+\begin{block}{Research question}
+Can GPU acceleration improve the \emph{complete search}, including evolution and transfers?
+\end{block}
+\begin{itemize}
+\item Compare at identical populations and budgets.
+\item Explain when GPU work amortizes its overhead.
+\item Check the delivered path, not just throughput.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Problem Statement}
+\begin{frame}{Problem statement: optimize controls, preserve the workload}
+\begin{block}{Input and decision variables}
+Three public TUM tracks: Berlin, Handling, Modena. Each candidate has $K$ lateral controls; a periodic spline creates $N$ path samples.
+\end{block}
+\[
+ \min_{\boldsymbol\alpha} F(\boldsymbol\alpha)
+ =\text{estimated lap time}+\text{sampled boundary penalty}.
+\]
+\begin{itemize}
+\item A population contains $P$ candidate paths; evolve for $G$ generations.
+\item Geometry $\to$ curvature speed cap $\to$ ordered forward/backward sweeps $\to$ fitness.
+\item Compare CPU/OpenMP/CUDA at the same $P,N,K,G$ and paired seeds.
+\item Simplified vehicle and corridor model: predicted laps, not real-car guarantees.
+\end{itemize}
+\end{frame}
+
+\section{Changes since Proposal}
+\begin{frame}{Changes since proposal: move the entire evolution loop}
+\begin{columns}[T]
+\column{.48\textwidth}
+\textbf{Proposal prototype}
+\begin{itemize}
+\item Procedural track and small workloads.
+\item GPU offloads fitness only.
+\item CPU breeds; full population/fitness copied every generation.
+\end{itemize}
+\column{.48\textwidth}
+\textbf{Final design}
+\begin{itemize}
+\item Three pinned public tracks and dense objectives.
+\item Fitness, best reduction and breeding stay on the GPU.
+\item Strong OpenMP baseline also parallelizes breeding.
+\end{itemize}
+\end{columns}
+\begin{block}{A model correction, evaluated separately}
+Fine-grid checks exposed reference-geometry artifacts. We use a fixed-5-m C2 reference for current quality/timing claims, and retain legacy evidence separately.
+\end{block}
+\end{frame}
+
+\section{Proposed Solution}
+\begin{frame}{Proposed solution: a single-population genetic algorithm}
+\begin{enumerate}
+\item Initialize $P$ chromosomes, including the centerline.
+\item Evaluate all candidates and find the best fitness/index.
+\item Copy one elite; generate $P-1$ children; swap population buffers.
+\item Repeat through generation $G$, then retrieve the winning controls.
+\end{enumerate}
+\begin{block}{The operators we implement}
+Four-way tournament selection; per-gene blend crossover; Gaussian mutation with probability $2/K$; clipping and one elite.
+\end{block}
+\[
+ P_t\xrightarrow{\text{fitness}} F_t
+ \xrightarrow{\text{best + tournaments}}\text{parents}
+ \xrightarrow{\text{crossover + mutation}}P_{t+1}.
+\]
+The matched evaluation budget is $P(G+1)$, including generation zero.
+A common fine-grid CPU delivery check follows the search.
+\end{frame}
+
+\section{How Parallelization Is Done}
+\begin{frame}{Parallel decomposition: one candidate path per thread}
+\begin{columns}[c]
+\column{.56\textwidth}
+\resizebox{\linewidth}{!}{\input{diagrams/task_mapping}}
+\column{.41\textwidth}
+\begin{itemize}
+\item Fitness: 128 threads/block; thread $c$ owns candidate $c$.
+\item Candidate-private trajectory scratch: row $c$ of a $P\times N$ array.
+\item Shared track samples are read-only.
+\item OpenMP uses the same candidate decomposition and static scheduling.
+\end{itemize}
+\end{columns}
+\begin{alertblock}{Why not one thread per path sample?}
+Acceleration/braking sweeps depend on neighboring speeds and the cyclic seam. We retain that ordering inside each candidate thread.
+\end{alertblock}
+\end{frame}
+
+\begin{frame}{Global best: a custom two-stage reduction}
+\centering\resizebox{.88\linewidth}{!}{\input{diagrams/best_reduction}}
+\vspace{.6em}
+\begin{itemize}
+\item 256 threads reduce each tile in shared memory, with barriers at every stage.
+\item Tail lanes use infinity/sentinel indices and still reach the barriers.
+\item A second launch reduces tile winners; ties choose the lowest index.
+\item Kernel ordering makes the best index visible before breeding starts.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Parallel breeding: disjoint writes and reproducible random streams}
+\begin{columns}[T]
+\column{.48\textwidth}
+\begin{block}{One offspring per thread}
+Thread $c$ selects two parents, crosses/mutates $K$ genes, and writes only row $c$ of the next population. Child 0 copies the elite.
+\end{block}
+\begin{itemize}
+\item Parents and fitness remain read-only.
+\item Two $P\times K$ float buffers prevent overwriting parents.
+\item Swap pointers after the ordered breeding launch.
+\end{itemize}
+\column{.48\textwidth}
+\begin{block}{Schedule-independent RNG ownership}
+A custom xorshift state is indexed by\newline $(\text{seed},\text{generation},\text{child})$.
+\end{block}
+\begin{itemize}
+\item CPU/OpenMP/CUDA share the same operator code and child streams.
+\item Thread scheduling does not change who consumes a random stream.
+\item Small arithmetic differences can still change later tournaments.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Challenges Encountered}
+\begin{frame}{Challenges encountered and the design decisions}
+\small
+\begin{tabular}{p{.25\linewidth}p{.36\linewidth}p{.30\linewidth}}\toprule
+Challenge & Decision & Remaining cost / tradeoff\\\midrule
+Data dependencies & Parallelize candidates and offspring; retain ordered within-path sweeps & Variable convergence can cause warp imbalance\\[.5em]
+Transfers and startup & Keep populations, fitness and breeding resident & One scalar readback still synchronizes each generation\\[.5em]
+Grid size and memory & Scale independent paths; retain private scratch; measure layout variants & Small grids underfill; scratch is 6 GiB at $P=32768,N=8192$\\[.5em]
+Correctness across backends & Shared child RNG/operators; deterministic reduction ties; dense validation & Bit-identical long searches are not assumed\\\bottomrule
+\end{tabular}
+\vspace{.6em}
+The kernels, reductions, GA operators and work assignment are custom implementations; no parallel GA library supplies the core.
+\end{frame}
+
+\section{Evaluation}
+\begin{frame}{Evaluation: matched baselines and complete-search metrics}
+\begin{itemize}
+\item Threadripper 9960X: 24 cores; OpenMP-24 with core binding.
+\item Primary GPU: RTX 5090 (32 GB); independent replication: RTX 5070 Ti (16 GB).
+\item GCC 13.3, CUDA 13.1, native \texttt{sm\_120}; three public tracks.
+\item Cold timing includes initialization, all generations and final controls retrieval; CSV export is excluded.
+\item Same model, operators and $P,N,K,G$; three paired timing seeds, ten quality seeds.
+\end{itemize}
+\begin{block}{Metrics tied to the parallel design}
+Complete-search speedup, population/block scaling, communication interventions and memory footprint. Candidate work variation is explained; current-study per-SM load balance is not claimed as a measured metric.
+\end{block}
+\end{frame}
+
+\begin{frame}{Measured GPU acceleration grows with available work}
+\begin{columns}[c]
+\column{.53\textwidth}
+\includegraphics[width=\linewidth]{../paper/figures/smooth_performance.pdf}
+\column{.44\textwidth}
+\begin{block}{Cold full-GA speedup over OpenMP-24}
+$P=32768$: \textbf{\SmoothSpeedupRange{}$\times$}\\
+$P=8192$: \SmoothSmallRange{}$\times$
+\end{block}
+\begin{itemize}
+\item $N=8192,K=32,G=40$; identical evaluation counts.
+\item 64 fitness blocks at $P=8192$; 256 at $P=32768$.
+\item Larger populations expose independent work and amortize fixed costs.
+\item Small CPU-winning cases remain an operating boundary.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{What residency removes: isolate communication cost}
+\begin{columns}[c]
+\column{.53\textwidth}
+\includegraphics[width=\linewidth]{../paper/figures/extension_traffic.pdf}
+\column{.44\textwidth}
+\begin{itemize}
+\item Same track, seed and workload: add population download or round trip to the resident loop.
+\item All 60 triplets preserve complete histories and final controls.
+\item Extra copying increases time without changing the search.
+\item This archived-reference intervention explains a systems cost; it is separate from current lap-quality claims.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{A usable output: the GA changes the racing line}
+\begin{columns}[c]
+\column{.61\textwidth}
+\includegraphics[width=\linewidth]{../paper/figures/extension_racing_line.pdf}
+\column{.36\textwidth}
+\begin{itemize}
+\item A predefined lower-median Handling run, selected before viewing the route.
+\item Model centerline and optimized path differ visibly.
+\item Distance and speed trade off; higher mean speed alone does not determine lap time.
+\item Common 32k delivery checks all primary winners.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\section{Related Work}
+\begin{frame}{Related work and our comparison point}
+\begin{itemize}
+\item \textbf{Klap\'{a}lek et al., IROS 2021:} GA racing-line optimization motivates the application. We study complete-search execution and residency with a simpler shared model.
+\item \textbf{Cant\'{u}-Paz, 1998:} parallel GA taxonomy includes fitness parallelism and multiple populations. Our single-population operators/budgets remain matched while execution changes.
+\item \textbf{TUM trajectory repository:} three attributed CSVs supply input geometry; its trajectory solver is not used.
+\item \textbf{Baselines:} serial, OpenMP with parallel fitness \emph{and breeding}, and fitness-only CUDA distinguish GPU residency from a weak CPU comparison.
+\end{itemize}
+\vspace{.4em}\scriptsize
+Sources: Klap\'{a}lek et al., DOI 10.1109/IROS51168.2021.9636503; Cant\'{u}-Paz, \emph{A Survey of Parallel Genetic Algorithms}; TUMFTM/global\_racetrajectory\_optimization, commit \texttt{a9995e2}.
+\end{frame}
+
+\section{Contributions of Each Member}
+\begin{frame}{Contributions of each member}
+\TeamContributionNotice
+\begin{itemize}
+\item \textbf{Pin-Xiang Shao:} \ShaoContribution.
+\item \textbf{Chun-Min Wang:} \WangContribution.
+\item \textbf{Yu-Yi Hsieh:} \HsiehContribution.
+\item \textbf{All members:} \SharedContribution.
+\end{itemize}
+\end{frame}
+
+\section{Conclusion}
+\begin{frame}{Conclusion: parallelize the work and retain the state}
+\begin{enumerate}
+\item \textbf{Decomposition:} independent candidates for fitness; independent children for breeding; ordered work remains inside a path.
+\item \textbf{Coordination:} custom two-stage best reduction, shared operator/RNG semantics and two persistent population buffers.
+\item \textbf{Evidence:} \SmoothSpeedupRange{}$\times$ cold dense-objective speedup over OpenMP-24 in the measured large-population regime.
+\item \textbf{Limits and next steps:} smaller searches can favor CPU; scratch capacity, scalar synchronization and within-path dependencies remain. Cooperative within-path kernels are future work.
+\end{enumerate}
+\vspace{.6em}\centering\textbf{Questions: decomposition, dependencies, reduction, memory or measurement?}
+\end{frame}
+\end{document}

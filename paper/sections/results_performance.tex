@@ -1,6 +1,7 @@
-% !TEX root = final.tex
-\section{GPU Performance and Systems Ablations}
-\subsection{Complete Search with the Corrected Dense Model}
+% !TEX root = ../final.tex
+\section{Experimental Results}\label{sec:results}
+\subsection{GPU Performance and Systems Ablations}
+\subsubsection{Complete Search with the Corrected Dense Model}
 Figure~\ref{fig:dense-speed} and Table~\ref{tab:dense-extension} compare cold
 complete optimizers using the corrected $N=8192$ objective. At $P=32768$,
 resident CUDA achieves \SmoothSpeedupRange{} times speedup over OpenMP-24,
@@ -37,7 +38,7 @@ $1.84$--$1.89\times$. Each run uses one selected card. This reproduces the
 direction of the benefit while showing that the RTX 5090's absolute result
 does not transfer unchanged to a smaller card of the same generation.
 
-\subsection{What Does Population Residency Remove?}
+\subsubsection{What Does Population Residency Remove?}
 The earlier matched fitness-only/resident comparison at $P=32768,N=1024,G=80$
 gave an additional $1.40$--$1.44\times$ cold gain and $1.49$--$1.50\times$
 warm gain from residency. That joint change moves both evolution and bulk
@@ -63,7 +64,7 @@ on device, while also showing that host evolution and other execution
 overheads cannot be ignored. They are systems evidence under the archived
 reference, not quality claims about its unstable dense objective.
 
-\subsection{Operating Boundary and Supporting Evidence}
+\subsubsection{Operating Boundary and Supporting Evidence}
 Small-workload CPU wins remain in the artifact. The original-reference
 ten-seed population matrix, summarized in Table~\ref{tab:boundary}, uses
 $N=1024,G=80$ and both timing scopes. At population 1,024, even initialized
@@ -94,7 +95,7 @@ more registers (54 versus 50) and low achieved occupancy. The final design
 therefore keeps candidate-major scratch rather than assuming coalescing is
 sufficient. These earlier data are not pooled with corrected-model timings.
 
-\subsection{Correctness and Reproduction}
+\subsubsection{Correctness and Reproduction}
 The new reference preserves raw left/right widths and passes the cross-grid
 property checks. Shared breeding and reduction edge cases pass; earlier
 resident memcheck/racecheck report zero errors/hazards, and the independent

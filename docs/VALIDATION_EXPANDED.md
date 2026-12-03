@@ -1,5 +1,9 @@
 # Expanded corrected-model validation
 
+This is the historical validation record. The current course-aligned document
+structure (eight-page report, 16-slide deck) is checked in
+`COURSE_COMPLIANCE.md` and `reproducibility/documents_verification.json`.
+
 Measured source/executable hashes are in `results/smooth_20261129/metadata.json`.
 The original 396-run extension source is preserved under its `source_snapshot`;
 its artifact audit uses that source revision instead of silently substituting

@@ -1,0 +1,37 @@
+% !TEX root = ../final.tex
+\section{Introduction}
+Genetic algorithms (GAs) repeatedly score a population of candidate racing
+lines. Each candidate balances distance, cornering speed, acceleration, and
+braking. This offers parallel work across paths even though a path's speed
+propagation has sequential dependencies. Our goal is to accelerate the
+complete optimizer on a GPU while preserving the search model and evaluation
+budget, rather than treating a fast isolated fitness kernel as the final result.
+
+Prior racing-line GAs motivate the optimization model \cite{klapalek2021},
+while parallel-GA research distinguishes independent fitness work from
+changing the population model \cite{cantupaz1998}. We study execution of a
+matched single-population search rather than a new vehicle optimizer.
+
+The initial prototype offloaded fitness but evolved populations on the CPU.
+Small searches favored multicore execution: they exposed too few GPU blocks
+and repeatedly paid transfer and host-evolution costs. This motivates a
+specific design improvement. We retain both populations, fitness, best-index
+selection, and offspring construction on the device. The CPU only observes
+scalar progress and retrieves the final best controls.
+
+We investigate four questions: (1) when do population size and search length
+make GPU acceleration worthwhile; (2) how much does device-resident evolution
+add beyond fitness-only offload; (3) does higher throughput preserve
+solution quality under equal evaluations or equal wall time; and (4) which
+operators and control resolutions help, and how do the resulting paths differ
+from the centerline? We report cold
+and initialized-loop timing separately. CPU-winning small cases remain part
+of the experiment, providing the operating boundary of the GPU design.
+
+The main contributions are a custom GPU-resident GA, a matched CPU/OpenMP
+operator implementation, a workload-scaled evaluation on three public
+tracks with an independent second-GPU replication, and controlled systems/search
+ablations connected to spatial and speed diagnostics. OpenMP parallelizes both
+fitness and breeding in the new comparison. All kernels and work assignment
+are student-project implementations; no pre-parallelized GA or trajectory
+optimizer supplies the core.

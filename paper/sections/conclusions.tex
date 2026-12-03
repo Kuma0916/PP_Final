@@ -1,0 +1,22 @@
+% !TEX root = ../final.tex
+\section{Conclusions}
+The resident implementation parallelizes both candidate fitness and offspring
+construction, with a custom deterministic reduction between them. Corrected
+dense-objective cold searches achieve \SmoothSpeedupRange{} times speedup
+over 24-thread OpenMP at $P=32768$. Matching operators, budgets, and dense
+delivery checks connects this execution improvement to usable search results.
+
+\subsection{Limitations and Future Work}
+The vehicle model has independent acceleration limits and a sampled normal
+corridor rather than certified road-polygon containment. The 5 m reference
+scale, spline knots, and sample density remain modeling choices. Dense validation and
+repair establish sampled feasibility, not physical safety or optimality.
+The same limitations apply to every backend.
+
+Warm-loop results model an initialized application and exclude stated setup
+work; cold results include it. The two cards belong to one GPU generation,
+and only three track geometries are tested. Larger populations perform more
+search work, so speedups always compare the CPU doing that same work.
+Cooperative within-path kernels, transfer overlap, and distributed multi-GPU
+evolution remain future extensions.
+

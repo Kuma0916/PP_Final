@@ -32,4 +32,3 @@ dist/
 .DS_Store
 *.plot.json
 /reproduction/
-slides/

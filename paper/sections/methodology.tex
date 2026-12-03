@@ -1,0 +1,74 @@
+% !TEX root = ../final.tex
+\section{Experimental Methodology}
+\subsection{Platform and Timing}\label{sec:timing}
+The host is a Threadripper 9960X (24 cores/48 threads), RTX 5090 (32 GB),
+and RTX 5070 Ti, with GCC 13.3, CUDA 13.1, driver 595.99.02, native
+\texttt{sm\_120}, and \texttt{-O3} without fast-math. OpenMP uses 24 threads,
+core places, and close binding. Timing cases run sequentially, with profiling
+and validation separate. Hardware, source/executable hashes, all seeds, and
+raw histories are retained.
+
+Cold complete-GA time includes track construction, initialization, GPU
+allocations, all evolution, and final controls retrieval; CSV writing is
+excluded. Warm-loop time excludes setup and one evaluation of the unchanged
+initial population for every backend. It does not exclude first-use breeding.
+Host wall time is authoritative. Resident event intervals include fitness
+and reduction/readback, while a host wait can also include earlier queued
+breeding; they are not a clean phase decomposition.
+
+\subsection{Corrected-Model and Controlled Studies}
+The corrected-model suite has 216 searches. Cold full-GA comparisons use
+$N=8192,K=32,G=40$, $P=8192$ or 32,768, three tracks, three paired seeds,
+and OpenMP/resident CUDA (36 runs). This measures acceleration with the
+same refined objective used for route analysis.
+Eighteen additional single-card searches repeat that protocol on the RTX
+5070 Ti. The native-resident objective-grid sensitivity study has 27 runs
+at $N=2048,4096,8192$, three tracks and three seeds, using uniform 32,768-point
+delivery. A separately marked exploratory follow-up extends three Handling
+$K=64$ runs to 320 generations; it is not an equal-evaluation comparison.
+
+For search design, $P=8192,N=8192,G=80$ and ten seeds compare full GA,
+mutation-only selected parents, crossover without additive mutation, and
+uniform random search. All retain one elite and share initial populations.
+Operator suppression preserves the GA's per-child random draws; extrapolative
+blend crossover can still create new values without additive mutation.
+Random search replaces $P-1$ individuals from $[-0.7,0.7]^K$ per generation.
+Full-GA $K=16,32,64$ comparisons hold evaluations and expected two mutations
+per child fixed. These 180 runs use common CUDA fitness and host OpenMP
+evolution, isolating operators without claiming their times as resident speedup.
+Every variant has one unchanged-population warm-up, excluded from the search
+budget; it neither evolves nor supplies an additional distinct candidate set.
+
+Each corrected winner receives common 8,192-point CPU repair and independent
+rescoring. Repair scales offsets toward zero if needed; time/scale are recorded.
+All 216 are also rechecked at 16,384 and 32,768 points without discarding failures.
+Final quality comparisons apply the same 32,768-point repair to every original
+winner and independently validate that delivery. This is a common boundary
+postprocessor, not extra optimization; its cost and scale remain visible.
+Representative spatial plots select the fifth-ranked full-GA $K=32$ run of ten
+at the search grid, before viewing geometry or finer-grid scores.
+
+The original-reference systems studies remain separately archived: 690 initial
+searches and a 396-run extension exposed the resolution problem. We use its
+180 controlled traffic runs as a mechanism ablation: identical resident
+evolution, extra full-population download, or download/re-upload. Three tracks,
+two populations, two sample counts, and five seeds give 60 triplets, whose
+best histories and final controls must match exactly. These artificial
+interventions isolate communication, not application-quality benefits.
+Older model lap times are not pooled with corrected-model results.
+
+Speedups are medians of matched-seed ratios. Primary corrected timing checks
+have three seeds and therefore limited uncertainty estimates; the original
+population matrix provides ten-seed systems evidence under its stated model.
+Quality intervals bootstrap ten paired seeds. Traffic aggregate intervals
+resample seeds within each fixed track before combining track median ratios.
+
+\subsection{Correctness Checks}
+Tests cover an analytical circle, loop-seam speed constraints, boundary
+penalties, exact OpenMP agreement, and CPU/CUDA numerical agreement.
+Public-track adaptive speeds matched 64 fixed pairs in 102 original tests.
+Resident tests place the minimum at the last candidate in populations
+31, 257, 1,025, and 65,537, exercising partial tiles and the second reduction.
+Maximum shared CPU/GPU offspring error is below $3\times10^{-7}$.
+The smooth-reference test checks original widths and cross-grid stability;
+finer optimized-path tests remain separate from speed timing.

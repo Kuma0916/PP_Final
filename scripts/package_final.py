@@ -9,7 +9,7 @@ for p in ['paper/final.pdf','slides/presentation.pdf','results/gpu_focus_2026112
           'results/smooth_20261129/analysis.json','results/smooth_20261129/delivery_validation.json']:
     assert (ROOT/p).is_file(),f'missing {p}'
 files=[]
-for directory in ['src','include','tests','scripts','docs','data','paper','slides','reproducibility',
+for directory in ['src','include','tests','scripts','evaluation','docs','data','paper','slides','reproducibility',
                   'results/smooth_20261129','results/extension_20261129','results/gpu_focus_20261129','results/final_20261128',
                   'results/study_20261023_v2']:
     for p in (ROOT/directory).rglob('*'):
@@ -55,7 +55,21 @@ while pending:
         report_sources.add(child);pending.append(child)
     report_sources.update(document_file(name,p.parent) for name in re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}',source))
 pack('report_source_20261203.zip',sorted(report_sources),ROOT/'paper')
-slide_sources=[ROOT/'slides/presentation.tex',ROOT/'slides/REHEARSAL.md']
-slide_sources += [ROOT/'slides'/name for name in re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}',(ROOT/'slides/presentation.tex').read_text())]
-pack('slides_source_20261203.zip',sorted(set(p.resolve() for p in slide_sources)),ROOT)
+# Follow slide inputs too: native TikZ diagrams and shared paper macros.
+slide_sources={ROOT/'slides/presentation.tex',ROOT/'slides/REHEARSAL.md'}
+slide_root=ROOT/'slides'
+pending=[ROOT/'slides/presentation.tex'];visited=set()
+while pending:
+    p=pending.pop()
+    if p in visited:continue
+    visited.add(p);source=p.read_text()
+    for name in re.findall(r'\\(?:input|include)\{([^}]+)\}',source):
+        path=Path(name)
+        if not path.suffix:path=path.with_suffix('.tex')
+        candidates=[(slide_root/path).resolve(),(p.parent/path).resolve()]
+        child=next((path for path in candidates if path.is_file()),None)
+        if child is None:raise FileNotFoundError(name)
+        slide_sources.add(child);pending.append(child)
+    slide_sources.update((slide_root/name).resolve() for name in re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}',source))
+pack('slides_source_20261203.zip',sorted(slide_sources),ROOT)
 print('project_final_20261203.zip',len(files)+1,'files',(OUT/'project_final_20261203.zip').stat().st_size,'bytes')

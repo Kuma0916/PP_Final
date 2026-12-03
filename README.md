@@ -51,9 +51,10 @@ validation evidence are also included under `results/`. CPU/GPU executables,
 local compiler environments, generated document PDFs, preview images and
 release ZIPs are generated locally and excluded from Git.
 
-The existing ignore rule also keeps `slides/` local to the original server.
-A GitHub clone can build the final report with `make report`; the `slides`
-and `release` targets additionally require those local presentation sources.
+Paper and presentation sources are included. `make report slides` rebuilds
+both PDFs after the TeX dependencies below are installed; generated PDFs stay
+ignored. The presentation's native algorithm diagrams are under
+`slides/diagrams/`.
 
 For figures/statistical analysis, use Python 3.12 and the recorded dependencies:
 
@@ -69,6 +70,7 @@ After activating the environment above, run from the project root:
 
 ```bash
 make figures
+make figure FIG=3   # redraw just Figure 3
 ```
 
 This builds the CPU tools and regenerates all seven figures in the current
@@ -79,6 +81,10 @@ it does not run new timed GA searches. On the original system, a clean clone
 with all seven figure PDFs deleted regenerated pixel-identical plots and
 identical table macros using the pinned dependencies. Other font/rendering
 environments may change appearance while retaining the same measured data.
+
+See [`evaluation/README.md`](evaluation/README.md) for the package tree, data
+structures and per-figure code map. `python3 -m evaluation.run --list` prints
+the seven figure numbers, renderer paths and input dependencies.
 
 To regenerate the retained proposal and historical-study figures as well:
 
@@ -132,7 +138,7 @@ the published speedups are measurements of the recorded machine.
 ## Final project (2026-11-29): start here
 
 - Written report: `paper/final.pdf` (English ACM Sigconf, 9 pt).
-- Presentation (local only): `slides/presentation.pdf` (December 17, approximately 10 minutes).
+- Presentation: `slides/presentation.pdf` (December 17, approximately 10 minutes).
 - Current corrected-model evidence: `results/smooth_20261129/` — fixed-scale
   C2 reference geometry, 8,192-point search objectives, finer-grid validation,
   operator/control-count ablations and cold full-search comparisons.
@@ -144,8 +150,9 @@ the published speedups are measurements of the recorded machine.
   Cross-GPU replication adds 144 configurations / 1,008 repeats on 5090 and 5070 Ti.
 - Public data: three pinned TUM track CSVs under `data/tracks/`, with hashes/license.
 - Reproduce and submit: `docs/REPRODUCE_GPU.md`, `docs/SUBMISSION_CHECKLIST.md`.
-- Build: `make cpu cuda repair`, `make report`. On the original server with
-  the local slides sources, use `make slides` and `make release` as well.
+- Build: `make cpu cuda repair`, `make report slides`, `make release`.
+- Course structure and page checks: `make documents-check`; final team
+  attribution check: `make submission-check`. See `docs/COURSE_COMPLIANCE.md`.
 
 The contribution checklist in the paper and last slide must be confirmed by
 the authors before submission. No e-Campus upload has been made.
@@ -177,7 +184,7 @@ server, install the system tools and ACM template dependencies with:
 
 ```bash
 sudo apt update
-sudo apt install latexmk texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-science
+sudo apt install latexmk texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-science poppler-utils
 ```
 
 In the Remote SSH VS Code window, open `paper/final.tex`, press
@@ -197,7 +204,8 @@ PP_Final/
   src/                  C++ GA, CPU/OpenMP evaluator, CUDA evaluator
   include/racing/       shared model data structures and backend interfaces
   tests/                analytical and randomized correctness tests
-  scripts/              experiment runner, plots, optional packaging
+  scripts/              experiment runners, checks and compatibility CLIs
+  evaluation/           data models, statistics and per-figure renderers
   data/tracks/          public track CSVs, pinned hashes and upstream license
   paper/                final report source, figures and references
     proposal/           original proposal, figures, references and supporting data

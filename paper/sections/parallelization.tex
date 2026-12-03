@@ -1,0 +1,83 @@
+% !TEX root = ../final.tex
+\section{How Parallelization Is Done}\label{sec:parallelization}
+\subsection{Task Decomposition and Persistent State}
+Fitness-only CUDA uses 128 threads per block, with one path per thread.
+Each thread computes geometry and ordered speed propagation. Independent
+candidates provide parallel work. Sample $i$ of candidate $c$ has scratch
+index $cN+i$ in the candidate-major layout.
+Track/scratch allocations persist, but chromosomes move to the device and
+fitness moves to the host at every generation. CPU evolution remains in
+that baseline.
+
+The resident implementation retains two population buffers and the fitness
+vector. A custom 256-thread shared-memory reduction finds tile minima, then
+a second kernel reduces tile winners, breaking ties by lowest index.
+A breeding kernel gives one offspring to each thread, performs tournaments,
+crossover, mutation, and elitism, then swaps population pointers.
+Kernels execute in one stream. Barriers occur within the reductions;
+there are no cross-candidate atomics or host population copies in evolution.
+
+\input{figures/resident_pipeline}
+
+Each generation returns one best-fitness float. Termination downloads the best
+index and $K$ controls. Fitness-only traffic is approximately
+$4P(K+1)(G+1)$ bytes, versus $4PK+4(G+1)$ plus final controls for residency.
+At $P=32768,K=32,G=80$, this is about 334 MiB versus 4 MiB plus scalars.
+These are API byte counts, not bandwidth measurements. Scalar logging still
+synchronizes generations. Device memory includes $24PN$ trajectory scratch,
+two $4PK$ populations, fitness, and small reduction buffers.
+
+\subsection{Strong CPU Baselines and Remaining Dependencies}
+The serial baseline evaluates and breeds consecutively. OpenMP parallelizes
+both fitness and breeding with static assignment, private fitness scratch,
+per-child RNG state, and disjoint writes. The CPU minimum remains a serial
+scan. This avoids attributing a win to GPU breeding while leaving equivalent
+CPU work serial. All versions use the same search operators and budgets.
+
+Within-path sweeps remain ordered, so larger populations supply more
+independent blocks rather than parallelizing an individual path.
+Convergence stopping introduces modest work variation and possible divergence.
+A sample-major layout was tested separately; coalescing alone did not yield
+a consistent gain. The resident design addresses complete-search overhead,
+not a claim of unlimited occupancy or scaling.
+
+
+\subsection{Data Ownership and Parallelization Challenges}
+Table~\ref{tab:device-state} makes the ownership boundary explicit. Candidate
+and child indices provide independent tasks; speed samples within a path do
+not. The ordered forward/backward sweeps include a cyclic seam, so assigning
+all samples to unrelated threads would require a different synchronized
+solver. We preserve these dependencies inside each path thread.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Resident state and write ownership. $B=\lceil P/256\rceil$.}
+\label{tab:device-state}
+\begin{tabular}{p{.25\columnwidth}p{.28\columnwidth}p{.36\columnwidth}}\toprule
+State & Storage & Ownership / ordering\\\midrule
+Track & shared read-only arrays of $N$ doubles & initialized once; read by all candidates\\
+Two populations & $2PK$ floats & parent buffer read-only; child $c$ owns next row $c$\\
+Path scratch & $2PN$ doubles and $2PN$ floats & candidate $c$ owns its $N$ samples\\
+Fitness / best & $P$ floats, $B$ tile winners, final pair & two reduction launches precede breeding\\\bottomrule
+\end{tabular}
+\end{table}
+
+A second challenge is selecting the global best without a cross-block race.
+Each tile reduces value/index pairs in shared memory; inactive tail lanes use
+infinity and a sentinel index, but still participate in every barrier. Lowest
+index resolves equal fitness. The final reduction is a separate launch, which
+provides global ordering before children consume its best index.
+
+A third challenge is reproducible, race-free evolution. Each child owns its
+output row and random stream, indexed by seed, generation and child rather
+than physical scheduling order. Parents and fitness stay immutable during
+breeding; a stream-ordered launch and buffer swap separate generations. This
+preserves operator semantics across CPU/OpenMP/CUDA while allowing small
+floating-point differences to change later search trajectories.
+
+Finally, persistent memory removes bulk transfers but increases capacity
+pressure; it does not remove the per-generation scalar synchronization.
+Adaptive sweeps also give neighboring threads different work lengths. Static
+candidate assignment keeps scheduling simple, while measured population and
+layout studies expose underfilled grids, divergence, and scratch-memory costs.
+We do not infer occupancy or perfect load balance from speedup alone.

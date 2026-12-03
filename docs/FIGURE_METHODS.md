@@ -10,7 +10,8 @@ reference in a fresh, isolated export. Setup is in
 Every PDF writer also creates a neighboring `*.plot.json`. It contains the
 actual line coordinates, error-bar segments, filled regions, bars, labels,
 legend entries and diagram patches passed to Matplotlib. These generated
-sidecars are ignored by Git; all underlying raw records are included.
+sidecars are ignored by Git; all underlying raw records are included. Per-figure renderers and data structures
+are mapped in [`evaluation/README.md`](../evaluation/README.md).
 
 ## Common rules
 
@@ -21,7 +22,9 @@ poor outcomes. Seeds match CPU/GPU pairs; comparisons do not pair unrelated runs
 The historical final-study quality plot explicitly filters on sampled boundary
 feasibility and retains the feasible/total counts in its summary.
 
-Current figures use `scripts/analyze_extension.py --smooth`. Ten-seed studies
+Current figures use `evaluation/current/pipeline.py`, invoked by
+`python3 -m evaluation.run`. Each has a separate module under
+`evaluation/current/figures/`; the old analysis script is a compatibility CLI. Ten-seed studies
 use `[17,42,91,123,2026,7,314,2718,99,1001]`; the three-seed timing/grid subsets
 use `[17,42,91]`. The bootstrap uses 10,000 resamples, NumPy RNG seed
 `29112026`, and the 2.5/97.5 percentile bounds of resampled medians. The small
@@ -69,7 +72,7 @@ Input: `results/smooth_20261129/searches.csv`, filtered to
 For each track/population, match OpenMP-24 and resident CUDA by seed. Populations
 are 8,192 and 32,768, with three paired seeds per point.
 Calculate each seed's `omp.ga_wall_ms / cuda.ga_wall_ms`, then plot the median
-ratio and the bootstrap interval. The same six results populate Table 1.
+ratio and the bootstrap interval. The same six results populate the complete-search speedup table.
 Track markers are horizontally offset on categorical population groups so
 Berlin and Handling remain visible; their numerical speedups are unchanged.
 

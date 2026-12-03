@@ -1,0 +1,8 @@
+{
+  "reason": "Evaluation package/renderer reorganization; catalog paths only. No scientific reference was regenerated.",
+  "reference_revision": "51c36e9c653a1fe5303aba762bd0296853991de2",
+  "old_reference_file_sha256": "c3db02e48c92e3d27137f36fbed21e4ce663e8b7438e433b819619933e4e62c9",
+  "new_reference_file_sha256": "3247d57839907d456ff71927bb72e885620137d47de22c76938b3d3e72ae4259",
+  "scientific_content_sha256_before": "119dab801b3e945bdb4528d47ec6cdb835eef534a578683e44cf59f5726b9e2e",
+  "scientific_content_sha256_after": "119dab801b3e945bdb4528d47ec6cdb835eef534a578683e44cf59f5726b9e2e"
+}

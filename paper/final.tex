@@ -18,6 +18,7 @@
 \email{yuyi92025.cs14@nycu.edu.tw}
 \renewcommand{\shortauthors}{Shao, Wang, and Hsieh}
 \input{extension_measurements}
+\input{team_contributions}
 \begin{document}
 \raggedbottom
 \begin{abstract}
@@ -35,94 +36,16 @@ and correctness checks accompany the artifact.
 \keywords{CUDA, GPU-resident genetic algorithms, racing lines, OpenMP, performance}
 \maketitle
 
-\section{Introduction}
-Genetic algorithms (GAs) repeatedly score a population of candidate racing
-lines. Each candidate balances distance, cornering speed, acceleration, and
-braking. This offers parallel work across paths even though a path's speed
-propagation has sequential dependencies. Our goal is to accelerate the
-complete optimizer on a GPU while preserving the search model and evaluation
-budget, rather than treating a fast isolated fitness kernel as the final result.
+\input{sections/introduction}
+\input{sections/proposed_solution}
+\input{sections/parallelization}
+\input{sections/methodology}
+\input{sections/results_performance}
+\input{sections/results_quality}
+\input{sections/related_work}
+\input{sections/member_contributions}
+\input{sections/conclusions}
 
-The initial prototype offloaded fitness but evolved populations on the CPU.
-Small searches favored multicore execution: they exposed too few GPU blocks
-and repeatedly paid transfer and host-evolution costs. This motivates a
-specific design improvement. We retain both populations, fitness, best-index
-selection, and offspring construction on the device. The CPU only observes
-scalar progress and retrieves the final best controls.
-
-We investigate four questions: (1) when do population size and search length
-make GPU acceleration worthwhile; (2) how much does device-resident evolution
-add beyond fitness-only offload; (3) does higher throughput preserve
-solution quality under equal evaluations or equal wall time; and (4) which
-operators and control resolutions help, and how do the resulting paths differ
-from the centerline? We report cold
-and initialized-loop timing separately. CPU-winning small cases remain part
-of the experiment, providing the operating boundary of the GPU design.
-
-The main contributions are a custom GPU-resident GA, a matched CPU/OpenMP
-operator implementation, a workload-scaled evaluation on three public
-tracks with an independent second-GPU replication, and controlled systems/search
-ablations connected to spatial and speed diagnostics. OpenMP parallelizes both
-fitness and breeding in the new comparison. All kernels and work assignment
-are student-project implementations; no pre-parallelized GA or trajectory
-optimizer supplies the core.
-
-\input{gpu_methods}
-\input{gpu_results}
-\input{application_results}
-
-\section{Related Work}
-Klap{\'a}lek et al.\ apply a GA and approximate homeomorphism to racing-line
-optimization \cite{klapalek2021}. Their work motivates the application, while
-our simpler lateral-spline model isolates execution and data-residency costs.
-We do not compare lap times across incompatible vehicle models or claim a
-new globally optimal trajectory method.
-
-Cant{\'u}-Paz surveys parallel fitness evaluation, fine-grained GAs, and
-multiple populations \cite{cantupaz1998}. Our single-population design first parallelizes
-fitness, then moves evolution onto the same device. The algorithmic operators
-and budgets are matched; an island model, which changes diversity and search
-behavior, is not conflated with hardware acceleration.
-
-TUM's repository provides track data and shortest-path, minimum-curvature,
-and minimum-time methods \cite{tum}. We use its pinned public CSVs with
-attribution, not its solver. NVIDIA's best-practices guide emphasizes data
-movement and full-application measurement \cite{cuda}; our resident loop
-addresses both. Xorshift \cite{marsaglia2003} provides a lightweight common RNG
-implementation; execution order does not assign different random streams to
-CPU and GPU offspring.
-
-\section{Limitations and Conclusions}
-The vehicle model has independent acceleration limits and a sampled normal
-corridor rather than certified road-polygon containment. The 5 m reference
-scale, spline knots, and sample density remain modeling choices. Dense validation and
-repair establish sampled feasibility, not physical safety or optimality.
-The same limitations apply to every backend.
-
-Warm-loop results model an initialized application and exclude stated setup
-work; cold results include it. The two cards belong to one GPU generation,
-and only three track geometries are tested. Larger populations perform more
-search work, so speedups always compare the CPU doing that same work.
-Cooperative within-path kernels, transfer overlap, and distributed multi-GPU
-evolution remain future extensions.
-
-The research focus is complete GPU acceleration: population residency removes
-repeated host evolution and bulk transfers, while workload scaling amortizes
-remaining fixed costs. Small-workload CPU wins define a useful boundary
-rather than contradicting acceleration in the measured larger regime.
-Runtime, evaluation budget, and independently checked quality are reported
-together.
-
-\section{Member Contributions}
-\textit{Team confirmation required: this is a proposed responsibility checklist,
-not verified historical attribution. Replace it with actual completed work
-before submission.}
-\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
-\item Pin-Xiang Shao (314551150): ablations, error analysis, and reproduction checks.
-\item Chun-Min Wang: baseline and pipeline verification, statistical analysis.
-\item Yu-Yi Hsieh: exploratory analysis, figures, related work, and slides.
-\item All members: method review, paper writing/revision, and presentation rehearsal.
-\end{itemize}
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{references}
 \end{document}

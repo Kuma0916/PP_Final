@@ -1,4 +1,4 @@
-# Final delivery requirements (checked 2026-11-28)
+# Final delivery requirements (checked 2026-12-03)
 
 Source: https://nycu-sslab.github.io/PP-f26/project/
 
@@ -20,3 +20,5 @@ Participant names/emails are preserved from the original proposal. The user
 supplied Pin-Xiang Shao's student ID (314551150). No IDs for the other original
 authors were supplied. Member responsibilities in the final draft must be
 confirmed by the team; unverified assignments are explicitly marked as such.
+
+The section/frame mapping and executable checks are in `COURSE_COMPLIANCE.md`.

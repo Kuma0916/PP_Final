@@ -8,7 +8,7 @@ BUILD := build
 LATEXMK ?= latexmk
 PYTHON ?= python3
 
-.PHONY: all cpu cuda repair experiments test test-cuda test-resident test-smooth clean paper report proposal slides figures figures-all reproduce-check final-analysis gpu-analysis gpu-check extension-analysis extension-check final-check release
+.PHONY: all cpu cuda repair experiments test test-cuda test-resident test-smooth clean paper report proposal slides figure figures figures-all reproduce-check documents-check submission-check final-analysis gpu-analysis gpu-check extension-analysis extension-check final-check release
 
 all: cpu
 
@@ -66,20 +66,19 @@ gpu-check: cpu repair
 	$(PYTHON) tests/verify_gpu_focus.py
 
 extension-analysis: cpu repair
-	$(PYTHON) scripts/analyze_extension.py --smooth
+	$(PYTHON) -m evaluation.run
 
 # Rebuild the seven current report figures using committed measurements.
 # CPU programs only re-evaluate saved paths; these targets need no CUDA/GPU.
 figures: extension-analysis
 
+figure: cpu repair
+	$(PYTHON) -m evaluation.run --figure "$(FIG)"
+
 # Regenerate the retained proposal/historical plots, then restore current
 # report figures and table macros last.
 figures-all: cpu repair
-	$(PYTHON) scripts/analyze_study.py
-	$(PYTHON) scripts/analyze_final.py
-	$(PYTHON) scripts/analyze_gpu_focus.py
-	$(PYTHON) scripts/analyze_extension.py --legacy
-	$(PYTHON) scripts/analyze_extension.py --smooth
+	$(PYTHON) -m evaluation.run --all
 
 reproduce-check:
 	$(PYTHON) scripts/check_reproduction.py
@@ -98,6 +97,12 @@ proposal:
 
 slides:
 	$(LATEXMK) -pdf -synctex=1 -interaction=nonstopmode -halt-on-error -cd slides/presentation.tex
+
+documents-check: report slides
+	$(PYTHON) scripts/check_documents.py
+
+submission-check: report slides
+	$(PYTHON) scripts/check_documents.py --submission
 
 final-check: cpu cuda repair test test-cuda
 	$(PYTHON) tests/final_checks.py

@@ -80,8 +80,7 @@ figures/statistics with `analyze_final.py`.
 
 ## Documents and release
 
-With system latexmk / pdfLaTeX (the slides and release targets also require
-the presentation sources retained locally on the original server):
+With system latexmk / pdfLaTeX and the included presentation sources:
 
 ```bash
 make report slides

@@ -1,0 +1,100 @@
+% !TEX root = ../final.tex
+\section{Proposed Solution}\label{sec:solution}
+\subsection{Application and Problem Statement}
+We use Berlin 2018, Handling, and Modena 2019 from TUM's public trajectory
+repository \cite{tum}, pinned to commit \texttt{a9995e2}. Only track CSVs and
+the license are imported; no TUM solver is used. The input columns give
+position and separate left/right widths. Their cumulative raw chord length
+defines a periodic station parameter. All backends sample that same parameter,
+which approximates, rather than exactly equals, interpolated arc length.
+
+\subsection{Why Geometric Regularity Matters}
+A lateral-offset model uses the reference normal as part of the candidate
+curve. Consequently, a centerline that looks smooth in a plot may still
+produce artificial corners after offsetting. The original periodic cubic
+Hermite reference is only $C^1$: its normal is continuous but its normal
+derivative can jump at CSV knots. A nonzero offset can therefore introduce
+tangent jumps. Piecewise-linear width scaling introduces another source of
+kinks. Fine raw-coordinate fluctuations also become curvature fluctuations.
+Increasing fitness samples alone does not repair either modeling issue.
+
+Figure~\ref{fig:geometry} demonstrates the failure with one fixed archived
+Handling chromosome. In the original model, a favorable 4,096-point score
+reverses at finer grids. This is an objective-resolution failure, not a slower
+GPU or evidence that a different line is automatically better. We preserve
+the failed candidates and earlier measurements as an explicit diagnostic.
+
+\input{figures/geometry_resolution}
+
+The corrected model first samples the raw polyline at fixed 5 m reference
+knots, independently of the later fitness sample count. Periodic quintic
+Hermite segments match position, first derivative, and second derivative
+at every knot, using neighboring chord derivatives. The resulting $C^2$
+reference has a $C^1$ normal. A positive width \emph{scale} is fitted with
+the same regularity; actual left/right limits remain the original linearly
+interpolated CSV widths. This separates coordinate scaling from feasibility.
+The largest reference-center displacement from the original interpolation
+is 0.0594 m in the three-track check, and the width arrays remain bit-identical.
+
+For a segment of parameter length $h$, the scalar quintic $q(u)$ satisfies
+\begin{align}
+q(0)&=p_a,&q(1)&=p_b,\\
+q'(0)&=h d_a,&q'(1)&=h d_b,\\
+q''(0)&=h^2 a_a,&q''(1)&=h^2 a_b.
+\end{align}
+The six constraints determine its coefficients. Neighboring segments share
+the same knot derivatives $d$ and $a$, including the periodic seam.
+For nonzero reference tangent, normalization preserves a $C^1$ normal.
+Multiplication by the smooth scale and $C^1$ lateral spline therefore avoids
+the previous offset-path tangent jumps. Bounded curvature changes and finite
+sampling still remain, which is why grid checks accompany the correction.
+
+This is a declared modeling scale, selected before rerunning optimization,
+not a ground-truth reconstruction of the road. Reference knots and fitness
+samples are independent, so grid tests evaluate the same curve. A 12-path centerline/sinusoidal
+control test gives at most 0.0197\% lap-time change from 16,384 to 32,768
+samples. Optimized outputs receive their own finer-grid checks; passing the
+pre-optimization test alone is insufficient.
+
+\subsection{Candidate Encoding and Lap-Time Objective}
+Each chromosome has $K$ lateral controls. Periodic Catmull--Rom interpolation
+gives $\alpha_i$; the candidate is
+$\mathbf p_i=\mathbf c_i+b_i\alpha_i\mathbf n_i$, with smooth positive scale
+$b_i$ and left normal $\mathbf n_i$. Three-point curvature $\kappa_i$ sets
+the speed cap, followed by cyclic acceleration and braking:
+\begin{align}
+v_i&\leftarrow\min(v_{\max},\sqrt{\mu g/\max(|\kappa_i|,\epsilon)}),\\
+v_{i+1}&\leftarrow\min(v_{i+1},\sqrt{v_i^2+2a_{\rm acc}d_i}),\\
+v_i&\leftarrow\min(v_i,\sqrt{v_{i+1}^2+2a_{\rm brake}d_i}).
+\end{align}
+Sweeps include the closing segment. Propagation stops when a full forward
+and backward pair leaves all stored speeds unchanged, or after 16 pairs.
+Every backend uses this rule. For lateral distance $o_i=b_i\alpha_i$, fitness is
+\begin{align}
+F&=\sum_i\frac{2d_i}{\max(v_i+v_{i+1},\epsilon)}+\lambda\sum_i e_i^2,\\
+e_i&=\max(o_i-w_i^L+m,-o_i-w_i^R+m,0).
+\end{align}
+We use $\mu=1.25$, $g=9.81$ m/s$^2$, $v_{\max}=78$ m/s,
+$a_{\rm acc}=5.5$ m/s$^2$, $a_{\rm brake}=9$ m/s$^2$,
+$m=0.35$ m, and $\lambda=1000$. Geometry uses double precision, controls
+and speed use float. Independent lateral/longitudinal limits, no
+aerodynamics, and no controller make these within-model lap estimates.
+
+The default GA uses four-way tournaments, per-gene blend coefficients in
+$[-0.2,1.2]$, Gaussian mutation with standard deviation 0.12 and probability
+$2/K$, clipping to $[-0.98,0.98]$, and one elite. The initial population
+contains the centerline. Shared host/device code assigns xorshift streams
+\cite{marsaglia2003} by seed, generation, and child. This removes scheduling
+dependence. Tiny arithmetic differences can still change later tournaments;
+long-run bit identity between CPU and GPU is not assumed.
+
+
+\subsection{Genetic Search Workflow}
+Initialize $P$ chromosomes, including the zero-offset centerline. At each
+of generations $0,\ldots,G$, evaluate every candidate with the same lap-time
+objective and select the best index. If another generation remains, copy one
+elite and construct $P-1$ children by tournament selection, blend crossover,
+mutation, and clipping. The next generation depends on the completed current
+fitness vector; generations therefore remain sequential. A common CPU delivery
+step subsequently repairs and validates the saved winning controls on a finer
+grid. That postprocessor is distinct from the timed GA search.

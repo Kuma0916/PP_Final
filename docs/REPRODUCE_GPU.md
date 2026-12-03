@@ -87,9 +87,8 @@ commands are in docs/VALIDATION_EXPANDED.md and the current result directory.
 
 ## Documents and archives
 
-The existing Git ignore rule excludes `slides/` from GitHub. A normal clone
-can build the report with `make report`; the slides/release targets below
-require the presentation sources retained locally on the original server.
+Paper and slide sources, including native algorithm diagrams, are included
+in GitHub. `make report slides` builds both documents.
 
 Use `make report slides` with system `latexmk` / pdfLaTeX installed, or
 upload dist/report_source_20261203.zip to Overleaf and select final.tex

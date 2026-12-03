@@ -1,6 +1,6 @@
-% !TEX root = final.tex
-\section{Racing-Line Quality and Search Design}
-\subsection{Do Both Genetic Operators Help?}
+% !TEX root = ../final.tex
+\subsection{Racing-Line Quality and Search Design}
+\subsubsection{Do Both Genetic Operators Help?}
 Figure~\ref{fig:operators} compares delivered quality after 663,552
 search fitness evaluations per run. All modes use the same dense objective and
 initial populations, so this tests search behavior rather than GPU speed.
@@ -26,7 +26,7 @@ mutation scale remain algorithmic tuning choices; hardware acceleration
 does not itself guarantee their quality. The GPU comparison keeps operators
 matched rather than choosing a favorable operator only for the GPU.
 
-\subsection{Control Resolution and the Validation Grid}
+\subsubsection{Control Resolution and the Validation Grid}
 Changing $K$ changes the representation, not the number of evaluated paths.
 With fewer knots, the spline has fewer ways to shape corner entry and exit.
 Additional knots offer local freedom, but the same budget must search a
@@ -77,7 +77,7 @@ The final repair costs a median 14.25 ms (12.48--19.96 ms across these runs),
 recorded separately from search time; its benefit is uniform delivered
 feasibility rather than additional genetic search.
 
-\subsection{What Changes on the Public Track?}
+\subsubsection{What Changes on the Public Track?}
 A different-looking line is not sufficient evidence of useful optimization.
 We therefore inspect position, speed, distance, and segment time together.
 For each track, the representative is the fifth-ranked full-GA $K=32$ run
@@ -133,7 +133,7 @@ exceeds the 0.35 m margin. These are individual traceable examples, selected
 by the search-grid rank rule, rather than the best observed runs or a claim
 that every track benefits through the same geometric mechanism.
 
-\subsection{How Much Objective Sampling Is Worthwhile?}
+\subsubsection{How Much Objective Sampling Is Worthwhile?}
 An additional native-resident check varies only search samples at fixed
 $P=8192,G=80,K=32$, three tracks and three seeds, then applies the same
 32,768-point delivery to all 27 winners. Table~\ref{tab:objective-grid}

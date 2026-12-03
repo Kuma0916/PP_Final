@@ -1,0 +1,13 @@
+% !TEX root = ../presentation.tex
+\begin{tikzpicture}[font=\small,>=Latex,cell/.style={draw=raceblue,fill=raceblue!7,minimum width=1.08cm,minimum height=.65cm}]
+\foreach \row/\name/\idx in {0/{thread 0}/0,1/{thread 1}/1,2/{thread $c$}/c} {
+ \node[anchor=east] at (-.6,-\row*1.05) {\name};
+ \foreach \col in {0,1,2,3} {
+  \node[cell] (r\row c\col) at (\col*1.32,-\row*1.05) {$s_{\col}$};
+ }
+ \foreach \a/\b in {0/1,1/2,2/3} {\draw[->,thick] (r\row c\a) -- (r\row c\b);}
+ \node[anchor=west] at (4.7,-\row*1.05) {$\to F_{\idx}$};
+}
+\draw[<->,raceblue,thick] (-.45,.2) -- (-.45,-2.3);
+\node[align=center] at (2,-3.05) {Parallel across candidate rows\\Ordered speed sweeps along each row};
+\end{tikzpicture}

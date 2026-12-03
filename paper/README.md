@@ -23,11 +23,13 @@ make report
 make proposal
 ```
 
-For Overleaf, upload the contents of this folder and select `final.tex` as the
-main document with pdfLaTeX. Keep `gpu_methods.tex`, `gpu_results.tex`,
-`application_results.tex`,
-`extension_measurements.tex`, `figures/`,
-`references.bib`, `acmart.cls`, and `ACM-Reference-Format.bst` together.
+For Overleaf, choose `final.tex` as the main document with pdfLaTeX.
+Keep `sections/`, `figures/`, `extension_measurements.tex`,
+`team_contributions.tex`, `references.bib`, `acmart.cls`, and
+`ACM-Reference-Format.bst` together. The nine files under `sections/` follow
+the course's final-report structure: introduction, proposed solution,
+parallelization, methodology, two result parts, related work, contributions,
+and conclusions. The result parts share one Experimental Results section.
 
 Each final-report figure has its own `figures/<name>.tex` file beside the PDF
 asset. Edit that file to adjust the float placement (`[t]`), width, caption,
@@ -40,11 +42,12 @@ and their PDF assets.
 
 The member-contribution section is an explicitly marked checklist requiring
 the authors' verification. No unverified responsibilities are presented as
-historical facts. Replace that paragraph and list with actual contributions
-before submitting to e-Campus.
+historical facts. Confirm actual roles in `team_contributions.tex` before submitting. That
+shared file updates both paper and slides; its confirmation flag also drives
+the submission check.
 
 Current corrected-model data are under `results/smooth_20261129/` in the
-implementation workspace. `scripts/analyze_extension.py --smooth` regenerates
+implementation workspace. `python3 -m evaluation.run` regenerates
 paper figures/table values, including the geometry diagnosis and final
 32,768-point deliveries. `results/gpu_focus_20261129/` and
 `results/extension_20261129/` retain original-reference systems evidence.
