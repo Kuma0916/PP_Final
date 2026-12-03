@@ -86,6 +86,27 @@ To regenerate the retained proposal and historical-study figures as well:
 make figures-all
 ```
 
+Verify all retained figures and numeric summaries in an isolated committed
+export, without changing the measurements in this checkout:
+
+```bash
+make reproduce-check
+```
+
+This rebuilds all 30 catalogued figures after deleting their exported PDFs,
+checks their actual plot data/labels/error bars against a reviewed reference,
+compares four table-macro files, four analysis summaries and the proposal
+summary CSV, and runs data/provenance/feasibility audits. Results and logs are
+written to the ignored `reproduction/` directory. No GPU is required.
+The normal check never replaces its expected reference.
+
+Each PDF also gets a `*.plot.json` containing its plotted series and diagram
+geometry. See [figure-by-figure methods](docs/FIGURE_METHODS.md) for inputs,
+formulas, seeds, intervals and representative-run selection. The
+[experiment-generation guide](docs/EXPERIMENT_GENERATION.md) explains the raw
+data and provides `prepare_experiment.py` to create isolated fresh-measurement
+workspaces using the appropriate measured source snapshots.
+
 Historical figures are kept separate from the corrected-model performance
 claims. This command runs the current report analysis last to restore its
 figures and table macros. See `docs/FIGURE_REPRODUCTION.md` for the figure

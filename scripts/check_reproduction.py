@@ -106,6 +106,8 @@ def main():
                 path.unlink(missing_ok=True)
         for name in catalog['tables']:
             (work / name).unlink(missing_ok=True)
+        for name in catalog['summaries'] + catalog['csv_tables']:
+            (work / name).unlink(missing_ok=True)
         commands = [
             [sys.executable, 'scripts/fetch_tracks.py', '--verify'],
             ['make', 'figures-all', f'PYTHON={sys.executable}'],
@@ -131,8 +133,13 @@ def main():
                 compare(expected['figures'][name], audit, name)
             result['figures'].append(name)
         tables = {name: (work / name).read_text() for name in catalog['tables']}
+        summaries = {name: json.loads((work / name).read_text())
+                     for name in catalog['summaries']}
+        csv_tables = {name: (work / name).read_text() for name in catalog['csv_tables']}
         if not args.record_reference:
             compare(expected['tables'], tables, 'table_macros')
+            compare(expected['summaries'], summaries, 'analysis_summaries')
+            compare(expected['csv_tables'], csv_tables, 'summary_csv')
             # Mutation check: prove a real plotted-value regression is rejected.
             sample = json.loads(json.dumps(next(a for a in figures.values()
                                                 if a['axes'][0]['lines'])))
@@ -147,12 +154,14 @@ def main():
                 raise ValueError('mutation test failed to reject a changed plotted value')
         else:
             reference = dict(schema=1, revision=revision, environment=result['environment'],
-                             input_sha256=inputs, catalog=catalog, figures=figures, tables=tables)
+                             input_sha256=inputs, catalog=catalog, figures=figures, tables=tables,
+                             summaries=summaries, csv_tables=csv_tables)
             REFERENCE.parent.mkdir(exist_ok=True)
             with gzip.open(REFERENCE, 'wt') as out:
                 json.dump(reference, out, allow_nan=False, separators=(',', ':'))
         result.update(status='reference_recorded' if args.record_reference else 'pass',
                       input_files=len(inputs), tables=list(tables),
+                      summaries=list(summaries), csv_tables=list(csv_tables),
                       seconds=round(time.monotonic()-start, 2))
         print(f"REPRODUCTION_{result['status'].upper()} figures={len(figures)} tables={len(tables)}", flush=True)
     except Exception as error:

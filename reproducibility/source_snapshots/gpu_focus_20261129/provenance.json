@@ -1,0 +1,23 @@
+{
+  "study": "gpu_focus_20261129",
+  "archive": "project_final_20261129.zip",
+  "files": {
+    "src/track.cpp": "71375f2d41dc03b064090b8a7eeebdcab29c36b6cb2b5addc9c3a70fe949f45f",
+    "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+    "src/cuda_stub.cpp": "75bd6b70e632021e01d72d54688a91b38de942158e52bef80626e3c3a512292a",
+    "src/main.cpp": "2070c8d405a542af726569b8271320c1434d3c2ca3b4ce5968207ff5378f740c",
+    "src/repair.cpp": "b744af178fd21f88f58942ff72dc1a8a4e4d0298a708e340c2929d6e7f52d70f",
+    "src/cuda_evaluator.cu": "cc3020a4cbbf43f99430724d60212a3791e44d7932b6b2cc91f793a173fc5337",
+    "include/racing/cuda_evaluator.hpp": "319dcabaacfdb031b6dbf699b3e72eadf515f82178e5a53931dc2f58ddd568ed",
+    "include/racing/evolution.hpp": "99e2c86415f41f013ea95f8702b47d2096a1083f91007a27a491c60cf78b0d2d",
+    "include/racing/model.hpp": "5023934dd2cac56e7dcb9104190ea93c615ffa897644d146be8500ff0d49ccc3",
+    "tests/model_test.cpp": "05dfdf2c2a2c19cad28de3a45108e982512b3e47f8d10b1065b5e334ca1c4d87",
+    "tests/final_checks.py": "48617cd5e33d3d72a4db75a7ea18286e1b4632d04bb125e06dac360b343ab7ee",
+    "tests/resident_test.cpp": "7fc9dbbf57569e8459735dc775e537493935f5a0ba3e15241a1c146882da93bb",
+    "tests/verify_delivery.py": "3500f7fe6869fea8e8dedd436fa86ab76558f328bdd9ab2f2eff351c1408f5f9",
+    "tests/public_model_test.cpp": "f069689eeced6f1bb0d799792cf11c264aaf6039580255302fc5976113681e1b",
+    "Makefile": "c979456ffb6a2f7b80a6ff04481264d4587827d88b4fa7aa11bf69a3217aa2b9",
+    "scripts/run_gpu_focus.py": "6293752eb12e5674d928690ce37bd721f8f2463d92552869b373b1c5da410075"
+  },
+  "measured_sources_verified": true
+}

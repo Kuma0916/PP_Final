@@ -187,5 +187,14 @@
     "paper/proposal/measurements.tex",
     "paper/measurements.tex",
     "results/extension_20261129/legacy_measurements.tex"
+  ],
+  "summaries": [
+    "results/final_20261128/analysis.json",
+    "results/gpu_focus_20261129/analysis.json",
+    "results/extension_20261129/analysis.json",
+    "results/smooth_20261129/analysis.json"
+  ],
+  "csv_tables": [
+    "results/study_20261023_v2/summary.csv"
   ]
 }

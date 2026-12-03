@@ -1,5 +1,9 @@
 # Reproduce figures from a clean clone
 
+For each figure's exact inputs, selection rules, formulas and statistics, read
+[`FIGURE_METHODS.md`](FIGURE_METHODS.md). For raw timing/search/validation data
+generation, read [`EXPERIMENT_GENERATION.md`](EXPERIMENT_GENERATION.md).
+
 The repository includes track data, raw experiment records, saved GA controls,
 validation records and pinned Python package versions. Compiled executables
 and local compiler environments are not included.
@@ -80,6 +84,54 @@ particularly where absolute paths change. Work in a separate clone if the
 original recorded files need to stay untouched. Generation does not require
 the presentation sources, which are excluded by the existing `slides/` ignore
 rule.
+
+## Automated verification of all figures and numeric summaries
+
+After installing the dependencies above:
+
+```bash
+make reproduce-check
+```
+
+The verifier exports committed `HEAD` into a temporary directory, excludes
+local environments/binaries and nested Overleaf Git metadata, and deletes all
+30 catalogued figure PDFs, plot-data sidecars, four table-macro files, four
+analysis summaries and the proposal summary CSV from that export. It builds
+fresh CPU tools, runs every analysis in dependency order, verifies track hashes,
+and runs the legacy/corrected data audits. Your working checkout stays untouched.
+
+Before regeneration, included `data/` and `results/` files must match the
+reviewed input SHA-256 manifest. Afterwards each figure's actual plotted data,
+error-bar/polygon/bar/diagram geometry, labels and legends are compared against
+`reproducibility/figure_reference.json.gz`. Structure and text must match
+exactly; numeric values allow relative tolerance `1e-7` / absolute tolerance
+`1e-8` for CPU floating-point roundoff. The four table-macro files and proposal
+summary CSV must match exactly; the four complete analysis summaries use the
+same numeric tolerance. A mutation check changes a real plotted point and
+requires the comparison to reject it.
+
+Success prints `REPRODUCTION_PASS figures=30 tables=4`. The revision,
+environment, checked outputs and status are written to `reproduction/check.json`;
+subprocess logs are `reproduction/check-*.log`. These local outputs are ignored
+by Git. Missing inputs, changed values/labels, failed commands or failed data
+audits cause a nonzero exit code.
+
+To retain the rebuilt workspace for inspection, use a new directory:
+
+```bash
+python3 scripts/check_reproduction.py --work-dir /tmp/PP_Final_reproduction
+```
+
+Each generated PDF has a neighboring `*.plot.json` with its numerical plot
+data. Verification compares scientific values without requiring identical
+fonts/PDF timestamps across platforms. Original-environment pixel comparisons
+are described above.
+
+The committed reference is not updated by normal verification. After an
+intentional, reviewed method or plot change, commit its source/data first,
+explicitly run `python3 scripts/check_reproduction.py --record-reference`,
+review and commit the new reference, then run the normal check from an
+independent environment. Recording a reference is not a passing verification.
 
 ## Compile the report
 

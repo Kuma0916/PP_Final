@@ -39,11 +39,11 @@ history has mean_fitness=nan because it returns only the best scalar.
 
 ```bash
 python3 scripts/run_smooth_study.py
-python3 tests/verify_smooth.py
 python3 scripts/replicate_smooth.py
 python3 scripts/smooth_resolution.py
 python3 scripts/smooth_resolution.py --controls-followup
 python3 scripts/analyze_extension.py --smooth
+python3 tests/verify_smooth.py
 make report slides
 make release
 ```
