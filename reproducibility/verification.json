@@ -1,6 +1,6 @@
 {
   "status": "pass",
-  "revision": "f819ac48a78934a174bf7df038948ae79e7a76eb",
+  "revision": "e8438d49471af69d7c360b97a0fb4b842a1b9aab",
   "environment": {
     "python": "3.12.3",
     "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
@@ -62,6 +62,6 @@
   "csv_tables": [
     "results/study_20261023_v2/summary.csv"
   ],
-  "seconds": 24.82,
-  "note": "Independent pip environment; committed tree exported, all catalogued plots/macros/summaries removed before regeneration. Fresh CPU builds, track/input hashes and legacy/corrected audits passed. Scientific plot data checked with stated tolerances; font pixels are not compared."
+  "seconds": 14.38,
+  "note": "Refactored evaluation package compared against the preserved pre-refactor scientific reference. Only catalog paths migrated; numeric golden values were not regenerated."
 }

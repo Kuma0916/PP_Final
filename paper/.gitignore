@@ -69,3 +69,4 @@ __pycache__/
 *.bak
 *~
 *.zip
+*.plot.json

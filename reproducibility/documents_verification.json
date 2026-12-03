@@ -1,0 +1,41 @@
+{
+  "course": "https://nycu-sslab.github.io/PP-f26/project/",
+  "status": "draft_pending_team_confirmation",
+  "paper_pages": 8,
+  "abstract_words": 90,
+  "authors": [
+    "Pin-Xiang Shao",
+    "Chun-Min Wang",
+    "Yu-Yi Hsieh"
+  ],
+  "paper_sections": [
+    "Introduction",
+    "Proposed Solution",
+    "How Parallelization Is Done",
+    "Experimental Methodology",
+    "Experimental Results",
+    "Related Work",
+    "Contributions of Each Member",
+    "Conclusions"
+  ],
+  "slide_pages": 16,
+  "slide_sections": [
+    "Introduction and Motivation",
+    "Problem Statement",
+    "Changes since Proposal",
+    "Proposed Solution",
+    "How Parallelization Is Done",
+    "Challenges Encountered",
+    "Evaluation",
+    "Related Work",
+    "Contributions of Each Member",
+    "Conclusion"
+  ],
+  "contributions_confirmed": false,
+  "human_checks": [
+    "Rehearse within 10 minutes; Q&A is 3 minutes.",
+    "Explain diagrams in your own words; do not read a script."
+  ],
+  "revision": "e8438d49471af69d7c360b97a0fb4b842a1b9aab",
+  "confirmed_branch_smoke": "Separate temporary copy compiled both documents and passed strict submission-check with a simulated confirmation flag; live flag remains unconfirmed."
+}

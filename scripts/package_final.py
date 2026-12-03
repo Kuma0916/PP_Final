@@ -14,7 +14,7 @@ for directory in ['src','include','tests','scripts','evaluation','docs','data','
                   'results/study_20261023_v2']:
     for p in (ROOT/directory).rglob('*'):
         rel=p.relative_to(ROOT)
-        if p.is_file() and not any(s in rel.parts for s in ['.git','__pycache__']) and p.suffix not in ['.pyc','.png','.aux','.blg','.log','.out','.bbl']:
+        if p.is_file() and not any(s in rel.parts for s in ['.git','__pycache__','.vscode','.idea']) and p.suffix not in ['.pyc','.png','.aux','.blg','.log','.out','.bbl','.fls','.fdb_latexmk','.nav','.snm','.toc','.vrb'] and not p.name.endswith(('.plot.json','.synctex.gz')):
             files.append(p)
 # Keep measurement logs, which are evidence; exclude only TeX/compiler logs above.
 for directory in ['results/smooth_20261129','results/extension_20261129','results/gpu_focus_20261129','results/final_20261128','results/study_20261023_v2']:
