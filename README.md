@@ -44,6 +44,10 @@ validation evidence are also included under `results/`. CPU/GPU executables,
 local compiler environments, generated document PDFs, preview images and
 release ZIPs are generated locally and excluded from Git.
 
+The existing ignore rule also keeps `slides/` local to the original server.
+A GitHub clone can build the final report with `make report`; the `slides`
+and `release` targets additionally require those local presentation sources.
+
 For figures/statistical analysis, use Python 3.12 and the recorded dependencies:
 
 ```bash
@@ -55,7 +59,7 @@ python -m pip install -r requirements-analysis.txt
 ## Final project (2026-11-29): start here
 
 - Written report: `paper/final.pdf` (English ACM Sigconf, 9 pt).
-- Presentation: `slides/presentation.pdf` (December 17, approximately 10 minutes).
+- Presentation (local only): `slides/presentation.pdf` (December 17, approximately 10 minutes).
 - Current corrected-model evidence: `results/smooth_20261129/` — fixed-scale
   C2 reference geometry, 8,192-point search objectives, finer-grid validation,
   operator/control-count ablations and cold full-search comparisons.
@@ -67,7 +71,8 @@ python -m pip install -r requirements-analysis.txt
   Cross-GPU replication adds 144 configurations / 1,008 repeats on 5090 and 5070 Ti.
 - Public data: three pinned TUM track CSVs under `data/tracks/`, with hashes/license.
 - Reproduce and submit: `docs/REPRODUCE_GPU.md`, `docs/SUBMISSION_CHECKLIST.md`.
-- Build/release: `make cpu cuda repair`, `make report slides`, `make release`.
+- Build: `make cpu cuda repair`, `make report`. On the original server with
+  the local slides sources, use `make slides` and `make release` as well.
 
 The contribution checklist in the paper and last slide must be confirmed by
 the authors before submission. No e-Campus upload has been made.

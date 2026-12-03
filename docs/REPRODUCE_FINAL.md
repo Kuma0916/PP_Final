@@ -74,7 +74,8 @@ figures/statistics with `analyze_final.py`.
 
 ## Documents and release
 
-With a local Tectonic compiler:
+With system latexmk / pdfLaTeX (the slides and release targets also require
+the presentation sources retained locally on the original server):
 
 ```bash
 make report slides
