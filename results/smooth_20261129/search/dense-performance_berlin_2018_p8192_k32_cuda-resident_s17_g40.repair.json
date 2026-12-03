@@ -1,0 +1,17 @@
+{
+  "scale": "0.999771471",
+  "lap_seconds": "78.14221745",
+  "fitness": "78.14207458",
+  "boundary_excess_m": "0",
+  "repair_ms": "4.687711",
+  "group": "dense-performance",
+  "track": "berlin_2018",
+  "population": 8192,
+  "controls": 32,
+  "mode": "cuda-resident",
+  "seed": 17,
+  "generations": 40,
+  "name": "dense-performance_berlin_2018_p8192_k32_cuda-resident_s17_g40",
+  "samples": 8192,
+  "evaluated": "335872"
+}

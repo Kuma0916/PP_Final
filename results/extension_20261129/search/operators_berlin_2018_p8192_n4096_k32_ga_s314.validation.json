@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "96.44846344",
+  "lap_seconds": "96.44846218",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0003609657288",
+  "brake_excess_v2": "0.00035572052",
+  "group": "operators",
+  "track": "berlin_2018",
+  "population": 8192,
+  "controls": 32,
+  "mode": "ga",
+  "seed": 314,
+  "name": "operators_berlin_2018_p8192_n4096_k32_ga_s314"
+}

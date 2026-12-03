@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "96.4480896",
+  "lap_seconds": "96.44802198",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0003423690796",
+  "brake_excess_v2": "0.0003452301025",
+  "group": "dense-performance",
+  "track": "berlin_2018",
+  "population": 32768,
+  "controls": 32,
+  "mode": "cuda-resident",
+  "seed": 91,
+  "name": "dense-performance_berlin_2018_p32768_n4096_k32_cuda-resident_s91"
+}

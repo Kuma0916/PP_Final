@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "8192", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "261.8869", "checksum": "402889788.3076", "track": "berlin_2018", "seed": 17, "raw": "results/gpu_focus_20261129/timings/berlin_2018_8192_1024_cpu_17.timings.csv"}

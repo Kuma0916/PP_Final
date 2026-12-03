@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "96.47074148",
+  "fitness": "96.47087097",
+  "boundary_excess_m": "0",
+  "repair_ms": "2.513023",
+  "group": "operators",
+  "track": "berlin_2018",
+  "population": 8192,
+  "samples": 4096,
+  "controls": 32,
+  "mode": "mutation",
+  "seed": 42,
+  "name": "operators_berlin_2018_p8192_n4096_k32_mutation_s42",
+  "search_ms": "1888.21167",
+  "evaluated": "663552"
+}

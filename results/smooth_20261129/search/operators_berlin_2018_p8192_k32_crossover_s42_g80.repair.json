@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "78.06825643",
+  "fitness": "78.06822205",
+  "boundary_excess_m": "0",
+  "repair_ms": "4.140798",
+  "group": "operators",
+  "track": "berlin_2018",
+  "population": 8192,
+  "controls": 32,
+  "mode": "crossover",
+  "seed": 42,
+  "generations": 80,
+  "name": "operators_berlin_2018_p8192_k32_crossover_s42_g80",
+  "samples": 8192,
+  "evaluated": "663552"
+}

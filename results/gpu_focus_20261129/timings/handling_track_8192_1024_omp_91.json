@@ -1,0 +1,1 @@
+{"backend": "omp", "population": "8192", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "11.9228", "checksum": "316442.2478", "track": "handling_track", "seed": 91, "raw": "results/gpu_focus_20261129/timings/handling_track_8192_1024_omp_91.timings.csv"}

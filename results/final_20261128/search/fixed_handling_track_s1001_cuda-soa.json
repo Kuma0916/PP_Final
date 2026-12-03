@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "31.92072", "generations": "80", "population": "1024", "total_evaluation_ms": "225.83022", "ga_wall_ms": "373.11530", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_handling_track_s1001_cuda-soa", "track": "handling_track", "seed": 1001, "mode": "fixed"}

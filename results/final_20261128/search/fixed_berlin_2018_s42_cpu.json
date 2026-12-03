@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "74.52039", "generations": "80", "population": "1024", "total_evaluation_ms": "1622.70337", "ga_wall_ms": "1646.79595", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_berlin_2018_s42_cpu", "track": "berlin_2018", "seed": 42, "mode": "fixed"}

@@ -1,0 +1,1 @@
+{"backend": "omp", "best_fitness": "70.72865", "generations": "80", "population": "1024", "total_evaluation_ms": "74.38833", "ga_wall_ms": "96.98646", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_modena_2019_s123_omp", "track": "modena_2019", "seed": 123, "mode": "fixed"}

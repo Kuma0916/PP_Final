@@ -1,0 +1,12 @@
+% !TEX root = ../final.tex
+% Figure layout: edit placement, dimensions, caption, description and label here.
+% Paths are relative to paper/, where final.tex is compiled.
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{figures/extension_operators.pdf}
+\caption{Operator ablation, $P=8192,N=8192,K=32,G=80$. Points: median
+delivered lap improvement over centerline; bars: bootstrap 95\% intervals
+over ten seeds. All winners receive the same 32,768-point delivery procedure.}
+\Description{Full GA, mutation only, crossover only, and random search are
+compared at equal evaluation budgets on each of the three tracks.}
+\label{fig:operators}
+\end{figure}

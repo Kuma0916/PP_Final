@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "model": "fixed 5m reference knots, C2 quintic center/scale; unsmoothed asymmetric widths",
+  "samples": 8192,
+  "sources": {
+    "src/track.cpp": "8f06c2ba1748262c71794bd902e1a013b6fbee3f2aaaae50349bcd33b1556162",
+    "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+    "src/cuda_stub.cpp": "75bd6b70e632021e01d72d54688a91b38de942158e52bef80626e3c3a512292a",
+    "src/main.cpp": "a01b79d27ccf2c89442e5f84d0fb2a67f91fb02eaafd0cada8f62c01e6804dce",
+    "src/experiments.cpp": "12ee9890928544197894b3fd6f21937f16ba6da6e74e137bd88ea3f2a22377b5",
+    "src/repair.cpp": "b9e52524e41bce75f60e9766c7444fc8eb23bf574a71cbbfb824eb8ac2af6195",
+    "src/cuda_evaluator.cu": "cc3020a4cbbf43f99430724d60212a3791e44d7932b6b2cc91f793a173fc5337",
+    "include/racing/cuda_evaluator.hpp": "319dcabaacfdb031b6dbf699b3e72eadf515f82178e5a53931dc2f58ddd568ed",
+    "include/racing/evolution.hpp": "99e2c86415f41f013ea95f8702b47d2096a1083f91007a27a491c60cf78b0d2d",
+    "include/racing/model.hpp": "0e07bb1cf4861c0fb958e68b33ef6c3e8279b5e990d3cf04830ac587584cecf5"
+  },
+  "binaries": {
+    "racing_ga": "12d0c4665fd15de97dae3d62ca8b252e2cde37646dc9af0ded67758a33a4b03d",
+    "racing_ga_cuda": "01c79c3a52749827a51f8b5636383a92da6865dbd05e31557d1915430a6eb448",
+    "racing_experiments_cuda": "5e191479be5be2cc4d60b2f174901ed9192c380d345e30f5908d0efe2c9e494e",
+    "repair": "145f3254a54a96266c5a1c0b30909c3f1d2ffef7d9325550de1aa0c98f2e7b5a"
+  },
+  "runner_sha256": "0520c6975cb3ab320196a1655b11f3c6887e63230971e333de14d8234c028500",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "OMP_NUM_THREADS": "24",
+    "OMP_PLACES": "cores",
+    "OMP_PROC_BIND": "close"
+  },
+  "gpu": "index, name, uuid, driver_version\n0, NVIDIA GeForce RTX 5090, GPU-f11d652e-274b-3b39-3ace-e99289f8812a, 595.99.02\n1, NVIDIA GeForce RTX 5070 Ti, GPU-250b0ead-b93a-5047-baf8-a3eff9d81528, 595.99.02\n"
+}

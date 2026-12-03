@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "1024", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "33.1091", "checksum": "39580.2014", "track": "handling_track", "seed": 42, "raw": "results/gpu_focus_20261129/timings/handling_track_1024_1024_cpu_42.timings.csv"}

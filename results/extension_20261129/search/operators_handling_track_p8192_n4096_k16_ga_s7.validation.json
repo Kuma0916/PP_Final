@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "34.55427933",
+  "lap_seconds": "34.55430349",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "9.155273438e-05",
+  "brake_excess_v2": "8.940696716e-05",
+  "group": "operators",
+  "track": "handling_track",
+  "population": 8192,
+  "controls": 16,
+  "mode": "ga",
+  "seed": 7,
+  "name": "operators_handling_track_p8192_n4096_k16_ga_s7"
+}

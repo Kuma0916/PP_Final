@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "method": "Extract project ZIP into clean temporary directory and build from included sources",
+  "build_targets": ["cpu", "cuda", "repair"],
+  "build_passed": true,
+  "test_gpu_physical_index": 1,
+  "test_backend": "cuda-soa",
+  "test_track": "handling_track",
+  "test_samples": 512,
+  "max_relative_fitness_error": 1.90311e-7,
+  "repaired_dense_lap_seconds": 34.27093071,
+  "dense_boundary_excess_m": 0,
+  "dense_speed_constraint_excess_v2": 0.00009083747864,
+  "report_pages": 7,
+  "abstract_words": 92,
+  "slides": 13,
+  "latex_overfull_or_missing_character_warnings": false,
+  "author_contributions": "Explicitly marked checklist; requires team confirmation before submission"
+}

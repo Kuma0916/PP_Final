@@ -1,0 +1,1 @@
+{"backend": "cuda", "best_fitness": "31.84951", "generations": "125", "population": "1024", "total_evaluation_ms": "329.23559", "ga_wall_ms": "502.45308", "evaluated": "129024", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_handling_track_s99_cuda", "track": "handling_track", "seed": 99, "mode": "budget"}

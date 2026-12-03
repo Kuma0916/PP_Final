@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "35.45820339",
+  "fitness": "35.45820999",
+  "boundary_excess_m": "0",
+  "repair_ms": "1.776574",
+  "group": "traffic",
+  "track": "handling_track",
+  "population": 32768,
+  "samples": 256,
+  "controls": 32,
+  "mode": "resident",
+  "seed": 91,
+  "name": "traffic_handling_track_p32768_n256_k32_resident_s91",
+  "search_ms": "193.202104",
+  "evaluated": "2654208"
+}

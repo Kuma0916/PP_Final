@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "8192", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "267.7552", "checksum": "2878028279.3050", "track": "modena_2019", "seed": 42, "raw": "results/gpu_focus_20261129/timings/modena_2019_8192_1024_cpu_42.timings.csv"}

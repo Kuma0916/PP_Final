@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "78.13099981",
+  "fitness": "78.1308136",
+  "boundary_excess_m": "0",
+  "repair_ms": "4.085745",
+  "group": "dense-performance",
+  "track": "berlin_2018",
+  "population": 32768,
+  "controls": 32,
+  "mode": "omp",
+  "seed": 17,
+  "generations": 40,
+  "name": "dense-performance_berlin_2018_p32768_k32_omp_s17_g40",
+  "samples": 8192,
+  "evaluated": "1343488"
+}

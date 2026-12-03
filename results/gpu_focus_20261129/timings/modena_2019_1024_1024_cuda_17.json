@@ -1,0 +1,1 @@
+{"backend": "cuda", "population": "1024", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "5.1504", "mean_h2d_ms": "0.0176", "mean_kernel_ms": "5.1149", "mean_d2h_ms": "0.0103", "checksum": "353692205.4959", "track": "modena_2019", "seed": 17, "raw": "results/gpu_focus_20261129/timings/modena_2019_1024_1024_cuda_17.timings.csv"}

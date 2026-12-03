@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "72.89980562",
+  "fitness": "72.89972687",
+  "boundary_excess_m": "0",
+  "repair_ms": "2.405602",
+  "group": "operators",
+  "track": "modena_2019",
+  "population": 8192,
+  "samples": 4096,
+  "controls": 32,
+  "mode": "ga",
+  "seed": 99,
+  "name": "operators_modena_2019_p8192_n4096_k32_ga_s99",
+  "search_ms": "1895.415399",
+  "evaluated": "663552"
+}

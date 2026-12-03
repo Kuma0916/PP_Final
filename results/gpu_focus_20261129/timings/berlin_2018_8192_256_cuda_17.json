@@ -1,0 +1,1 @@
+{"backend": "cuda", "population": "8192", "controls": "32", "samples": "256", "repetitions": "7", "median_total_ms": "1.4205", "mean_h2d_ms": "0.1171", "mean_kernel_ms": "1.2852", "mean_d2h_ms": "0.0154", "checksum": "102974416.6219", "track": "berlin_2018", "seed": 17, "raw": "results/gpu_focus_20261129/timings/berlin_2018_8192_256_cuda_17.timings.csv"}

@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "34.1770668",
+  "lap_seconds": "34.17705715",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "9.083747864e-05",
+  "brake_excess_v2": "9.13143158e-05",
+  "group": "operators",
+  "track": "handling_track",
+  "population": 8192,
+  "controls": 32,
+  "mode": "mutation",
+  "seed": 42,
+  "name": "operators_handling_track_p8192_n4096_k32_mutation_s42"
+}

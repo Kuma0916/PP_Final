@@ -1,0 +1,224 @@
+{
+  "reference": [
+    {
+      "track": "berlin_2018",
+      "cpu": 20.355,
+      "omp": 0.8812,
+      "cuda": 1.3287,
+      "cuda-soa": 1.4052,
+      "speedup": 14.485482493595217
+    },
+    {
+      "track": "handling_track",
+      "cpu": 20.3277,
+      "omp": 0.8752,
+      "cuda": 1.3324,
+      "cuda-soa": 1.4058,
+      "speedup": 14.459880495091763
+    },
+    {
+      "track": "modena_2019",
+      "cpu": 19.8856,
+      "omp": 0.8634,
+      "cuda": 1.3074,
+      "cuda-soa": 1.4005,
+      "speedup": 14.19892895394502
+    }
+  ],
+  "scaling": [
+    {
+      "track": "berlin_2018",
+      "speedup24": 19.423167983569616,
+      "efficiency24": 0.8092986659820673
+    },
+    {
+      "track": "handling_track",
+      "speedup24": 19.546371138085448,
+      "efficiency24": 0.8144321307535604
+    },
+    {
+      "track": "modena_2019",
+      "speedup24": 22.479455691073944,
+      "efficiency24": 0.9366439871280811
+    }
+  ],
+  "ga_times": [
+    {
+      "track": "berlin_2018",
+      "backend": "cpu",
+      "median_ms": 1399.660101,
+      "search_ms": 1397.051995,
+      "eval_ms": 1381.139865
+    },
+    {
+      "track": "berlin_2018",
+      "backend": "omp",
+      "median_ms": 101.9238725,
+      "search_ms": 99.095745,
+      "eval_ms": 77.61055999999999
+    },
+    {
+      "track": "berlin_2018",
+      "backend": "cuda",
+      "median_ms": 372.1087705,
+      "search_ms": 369.50142500000004,
+      "eval_ms": 211.468475
+    },
+    {
+      "track": "berlin_2018",
+      "backend": "cuda-soa",
+      "median_ms": 379.7922145,
+      "search_ms": 377.07252,
+      "eval_ms": 225.722325
+    },
+    {
+      "track": "handling_track",
+      "backend": "cpu",
+      "median_ms": 1399.0826754999998,
+      "search_ms": 1397.2335899999998,
+      "eval_ms": 1382.220855
+    },
+    {
+      "track": "handling_track",
+      "backend": "omp",
+      "median_ms": 98.349381,
+      "search_ms": 96.38424499999999,
+      "eval_ms": 77.080055
+    },
+    {
+      "track": "handling_track",
+      "backend": "cuda",
+      "median_ms": 371.8206525,
+      "search_ms": 369.71184,
+      "eval_ms": 211.76678500000003
+    },
+    {
+      "track": "handling_track",
+      "backend": "cuda-soa",
+      "median_ms": 383.94856200000004,
+      "search_ms": 382.095185,
+      "eval_ms": 225.724505
+    },
+    {
+      "track": "modena_2019",
+      "backend": "cpu",
+      "median_ms": 1411.4876720000002,
+      "search_ms": 1409.004965,
+      "eval_ms": 1390.98709
+    },
+    {
+      "track": "modena_2019",
+      "backend": "omp",
+      "median_ms": 105.5239785,
+      "search_ms": 102.751565,
+      "eval_ms": 75.30175
+    },
+    {
+      "track": "modena_2019",
+      "backend": "cuda",
+      "median_ms": 375.944886,
+      "search_ms": 373.41634,
+      "eval_ms": 211.658105
+    },
+    {
+      "track": "modena_2019",
+      "backend": "cuda-soa",
+      "median_ms": 385.206068,
+      "search_ms": 382.570025,
+      "eval_ms": 225.684385
+    }
+  ],
+  "quality": [
+    {
+      "track": "berlin_2018",
+      "mode": "fixed",
+      "feasible": 10,
+      "total": 10,
+      "median_lap": 99.425283925,
+      "centerline": 97.37411058,
+      "improvement_pct": -2.1064873740898493
+    },
+    {
+      "track": "berlin_2018",
+      "mode": "random",
+      "feasible": 10,
+      "total": 10,
+      "median_lap": 103.046842,
+      "centerline": 97.37411058,
+      "improvement_pct": -5.825708071900104
+    },
+    {
+      "track": "handling_track",
+      "mode": "fixed",
+      "feasible": 10,
+      "total": 10,
+      "median_lap": 35.167592385,
+      "centerline": 36.5236654,
+      "improvement_pct": 3.7128612370871172
+    },
+    {
+      "track": "handling_track",
+      "mode": "random",
+      "feasible": 10,
+      "total": 10,
+      "median_lap": 36.583660525,
+      "centerline": 36.5236654,
+      "improvement_pct": -0.16426370229534193
+    },
+    {
+      "track": "modena_2019",
+      "mode": "fixed",
+      "feasible": 10,
+      "total": 10,
+      "median_lap": 75.88309193500001,
+      "centerline": 73.57240188,
+      "improvement_pct": -3.1407022143559393
+    },
+    {
+      "track": "modena_2019",
+      "mode": "random",
+      "feasible": 10,
+      "total": 10,
+      "median_lap": 73.57240188,
+      "centerline": 73.57240188,
+      "improvement_pct": 0.0
+    }
+  ],
+  "statistics": [
+    {
+      "track": "berlin_2018",
+      "paired_n": 10,
+      "random_minus_ga_median": 3.1957861000000065,
+      "ci95": [
+        -1.9823612049999895,
+        4.253595099999998
+      ],
+      "p_raw": 0.0419921875,
+      "p_holm": 0.083984375
+    },
+    {
+      "track": "handling_track",
+      "paired_n": 10,
+      "random_minus_ga_median": 1.4038971700000005,
+      "ci95": [
+        1.2527818849999974,
+        1.7214862399999973
+      ],
+      "p_raw": 0.0009765625,
+      "p_holm": 0.0029296875
+    },
+    {
+      "track": "modena_2019",
+      "paired_n": 10,
+      "random_minus_ga_median": -2.310690055000002,
+      "ci95": [
+        -2.571849710000002,
+        -2.1502791599999966
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    }
+  ],
+  "feasible_dense": 160,
+  "dense_count": 270
+}

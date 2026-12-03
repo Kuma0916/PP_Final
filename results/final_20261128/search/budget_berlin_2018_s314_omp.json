@@ -1,0 +1,1 @@
+{"backend": "omp", "best_fitness": "74.47449", "generations": "428", "population": "1024", "total_evaluation_ms": "403.42547", "ga_wall_ms": "500.06913", "evaluated": "439296", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_berlin_2018_s314_omp", "track": "berlin_2018", "seed": 314, "mode": "budget"}

@@ -1,0 +1,1 @@
+{"backend": "cuda", "best_fitness": "74.51971", "generations": "117", "population": "1024", "total_evaluation_ms": "308.50975", "ga_wall_ms": "502.87836", "evaluated": "120832", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_berlin_2018_s7_cuda", "track": "berlin_2018", "seed": 7, "mode": "budget"}

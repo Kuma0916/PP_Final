@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "96.44729614",
+  "lap_seconds": "96.44745335",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0003595352173",
+  "brake_excess_v2": "0.0003633499146",
+  "group": "dense-performance",
+  "track": "berlin_2018",
+  "population": 32768,
+  "controls": 32,
+  "mode": "omp",
+  "seed": 17,
+  "name": "dense-performance_berlin_2018_p32768_n4096_k32_omp_s17"
+}

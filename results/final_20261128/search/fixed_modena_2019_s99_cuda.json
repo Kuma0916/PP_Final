@@ -1,0 +1,1 @@
+{"backend": "cuda", "best_fitness": "70.73016", "generations": "80", "population": "1024", "total_evaluation_ms": "211.65709", "ga_wall_ms": "360.03470", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_modena_2019_s99_cuda", "track": "modena_2019", "seed": 99, "mode": "fixed"}

@@ -1,0 +1,1334 @@
+{
+  "search_count": 690,
+  "benchmark_count": 180,
+  "speedups": [
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 0.20476445651673778,
+      "ci95": [
+        0.1981673287755277,
+        0.2239790000228815
+      ],
+      "omp_ms": 124.89459,
+      "gpu_ms": 609.820635,
+      "gpu_setup_ms": 178.478185
+    },
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 0.22543429819314878,
+      "ci95": [
+        0.21938354866904192,
+        0.22745178244848135
+      ],
+      "omp_ms": 124.89459,
+      "gpu_ms": 554.81648,
+      "gpu_setup_ms": 134.4803
+    },
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 0.28275650674271746,
+      "ci95": [
+        0.2826726324138337,
+        0.2834638441805416
+      ],
+      "omp_ms": 121.92700500000001,
+      "gpu_ms": 430.975725,
+      "gpu_setup_ms": 135.16413
+    },
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 0.2904965541825444,
+      "ci95": [
+        0.289989103804574,
+        0.2911819270528626
+      ],
+      "omp_ms": 121.92700500000001,
+      "gpu_ms": 419.603095,
+      "gpu_setup_ms": 144.551955
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 1.4355572221035038,
+      "ci95": [
+        1.3996580829736052,
+        1.4436405901419405
+      ],
+      "omp_ms": 965.935975,
+      "gpu_ms": 672.678255,
+      "gpu_setup_ms": 127.40493500000001
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 1.6187964251327356,
+      "ci95": [
+        1.5405475809109561,
+        1.649300565731115
+      ],
+      "omp_ms": 965.935975,
+      "gpu_ms": 597.956385,
+      "gpu_setup_ms": 146.699015
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 1.7692978611430308,
+      "ci95": [
+        1.7631411623845814,
+        1.7715296001092113
+      ],
+      "omp_ms": 963.2990050000001,
+      "gpu_ms": 545.2266950000001,
+      "gpu_setup_ms": 136.63035000000002
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 2.1419318260589684,
+      "ci95": [
+        2.1357276889970866,
+        2.156566064710282
+      ],
+      "omp_ms": 963.2990050000001,
+      "gpu_ms": 449.6115,
+      "gpu_setup_ms": 137.528075
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 3.004779908587613,
+      "ci95": [
+        2.9846187929096946,
+        3.0209249350499094
+      ],
+      "omp_ms": 3861.74901,
+      "gpu_ms": 1283.988025,
+      "gpu_setup_ms": 133.183265
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 4.22959070707596,
+      "ci95": [
+        4.094195387550761,
+        4.283682605815789
+      ],
+      "omp_ms": 3861.74901,
+      "gpu_ms": 912.0699850000001,
+      "gpu_setup_ms": 142.58555
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 3.3551551230701264,
+      "ci95": [
+        3.3390632041867283,
+        3.364842544707389
+      ],
+      "omp_ms": 3858.466655,
+      "gpu_ms": 1152.659285,
+      "gpu_setup_ms": 144.669165
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 5.03152983767376,
+      "ci95": [
+        4.995509864625879,
+        5.037750954290392
+      ],
+      "omp_ms": 3858.466655,
+      "gpu_ms": 767.43049,
+      "gpu_setup_ms": 155.48896
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 0.221236140243378,
+      "ci95": [
+        0.21292335594937434,
+        0.22274804989793
+      ],
+      "omp_ms": 124.16730000000001,
+      "gpu_ms": 561.501475,
+      "gpu_setup_ms": 130.16039
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 0.22583314863142973,
+      "ci95": [
+        0.22505314868077192,
+        0.22914998536830108
+      ],
+      "omp_ms": 124.16730000000001,
+      "gpu_ms": 547.2426049999999,
+      "gpu_setup_ms": 125.99715
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 0.28341382181402974,
+      "ci95": [
+        0.28292114865158735,
+        0.284849850298737
+      ],
+      "omp_ms": 122.168155,
+      "gpu_ms": 430.543055,
+      "gpu_setup_ms": 159.53728
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 0.2909126171763044,
+      "ci95": [
+        0.29065703587329844,
+        0.29211691512213134
+      ],
+      "omp_ms": 122.168155,
+      "gpu_ms": 419.541835,
+      "gpu_setup_ms": 130.025115
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 1.4292098396015351,
+      "ci95": [
+        1.3839440107093306,
+        1.4445741264592558
+      ],
+      "omp_ms": 967.9370799999999,
+      "gpu_ms": 675.183495,
+      "gpu_setup_ms": 129.82522999999998
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 1.6661822123617136,
+      "ci95": [
+        1.633082565459008,
+        1.6768512819370438
+      ],
+      "omp_ms": 967.9370799999999,
+      "gpu_ms": 581.245615,
+      "gpu_setup_ms": 130.805435
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 1.7708419491205376,
+      "ci95": [
+        1.7663471479299553,
+        1.7805915818331652
+      ],
+      "omp_ms": 964.974735,
+      "gpu_ms": 544.940315,
+      "gpu_setup_ms": 140.83337
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 2.139811372473097,
+      "ci95": [
+        2.137293512931598,
+        2.1585467962595684
+      ],
+      "omp_ms": 964.974735,
+      "gpu_ms": 450.42519500000003,
+      "gpu_setup_ms": 135.72655500000002
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 2.9791903564534907,
+      "ci95": [
+        2.9055966678276697,
+        3.0066711926769405
+      ],
+      "omp_ms": 3869.457625,
+      "gpu_ms": 1298.232755,
+      "gpu_setup_ms": 148.092365
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 4.284107920194968,
+      "ci95": [
+        4.2449920585985765,
+        4.293178789726015
+      ],
+      "omp_ms": 3869.457625,
+      "gpu_ms": 903.4294150000001,
+      "gpu_setup_ms": 131.92146
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 3.3461549444529366,
+      "ci95": [
+        3.330836846546761,
+        3.356726081167749
+      ],
+      "omp_ms": 3861.4042950000003,
+      "gpu_ms": 1154.9647650000002,
+      "gpu_setup_ms": 150.53858
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 5.005513011293996,
+      "ci95": [
+        4.9865084453475905,
+        5.020508498810487
+      ],
+      "omp_ms": 3861.4042950000003,
+      "gpu_ms": 769.49463,
+      "gpu_setup_ms": 145.37085
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 0.2143689643022246,
+      "ci95": [
+        0.2047562699757879,
+        0.2179756611146326
+      ],
+      "omp_ms": 121.42551,
+      "gpu_ms": 566.177585,
+      "gpu_setup_ms": 134.97704
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 0.2208681716360854,
+      "ci95": [
+        0.2025878748271356,
+        0.22317468325592119
+      ],
+      "omp_ms": 121.42551,
+      "gpu_ms": 557.645185,
+      "gpu_setup_ms": 136.89334
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 0.27591707258989495,
+      "ci95": [
+        0.27502009633505137,
+        0.2790604232334974
+      ],
+      "omp_ms": 119.30805,
+      "gpu_ms": 431.93007,
+      "gpu_setup_ms": 137.02414499999998
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 0.2843755229808122,
+      "ci95": [
+        0.2832261814955213,
+        0.2862557127030627
+      ],
+      "omp_ms": 119.30805,
+      "gpu_ms": 419.56107499999996,
+      "gpu_setup_ms": 149.39801
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 1.398618202821267,
+      "ci95": [
+        1.3579866169752703,
+        1.4062639469710962
+      ],
+      "omp_ms": 941.96972,
+      "gpu_ms": 674.78388,
+      "gpu_setup_ms": 129.71222
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 1.609938571830122,
+      "ci95": [
+        1.5372214115389768,
+        1.6340592256140296
+      ],
+      "omp_ms": 941.96972,
+      "gpu_ms": 584.61673,
+      "gpu_setup_ms": 134.60160000000002
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 1.7240926908350267,
+      "ci95": [
+        1.7191749990834067,
+        1.7279921739136201
+      ],
+      "omp_ms": 940.061985,
+      "gpu_ms": 545.6458,
+      "gpu_setup_ms": 141.332205
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 2.080435581212364,
+      "ci95": [
+        2.0764762170653954,
+        2.0918009311535353
+      ],
+      "omp_ms": 940.061985,
+      "gpu_ms": 451.50239,
+      "gpu_setup_ms": 150.40857
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 0,
+      "backend": "cuda",
+      "median_ratio": 2.935779912982758,
+      "ci95": [
+        2.8913584134083643,
+        2.9487403019307
+      ],
+      "omp_ms": 3768.9012949999997,
+      "gpu_ms": 1281.77255,
+      "gpu_setup_ms": 132.32935
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 0,
+      "backend": "cuda-resident",
+      "median_ratio": 4.104540005456409,
+      "ci95": [
+        3.963952082324687,
+        4.131924929292975
+      ],
+      "omp_ms": 3768.9012949999997,
+      "gpu_ms": 920.467825,
+      "gpu_setup_ms": 150.405915
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 1,
+      "backend": "cuda",
+      "median_ratio": 3.2699645196616665,
+      "ci95": [
+        3.2656365968514933,
+        3.281127428991188
+      ],
+      "omp_ms": 3763.9970700000003,
+      "gpu_ms": 1150.66803,
+      "gpu_setup_ms": 178.14762000000002
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 1,
+      "backend": "cuda-resident",
+      "median_ratio": 4.877834522112302,
+      "ci95": [
+        4.859326581446154,
+        4.8926281159929434
+      ],
+      "omp_ms": 3763.9970700000003,
+      "gpu_ms": 772.46352,
+      "gpu_setup_ms": 143.17810500000002
+    }
+  ],
+  "length": [
+    {
+      "backend": "cuda",
+      "generations": 20,
+      "speedup": 0.9222770121750383,
+      "ci95": [
+        0.875774158654435,
+        0.942882392319028
+      ]
+    },
+    {
+      "backend": "cuda",
+      "generations": 80,
+      "speedup": 1.4440392388976582,
+      "ci95": [
+        1.4323341041226274,
+        1.4558677353682274
+      ]
+    },
+    {
+      "backend": "cuda",
+      "generations": 320,
+      "speedup": 1.6579067870380213,
+      "ci95": [
+        1.602802203749109,
+        1.6741653182831326
+      ]
+    },
+    {
+      "backend": "cuda-resident",
+      "generations": 20,
+      "speedup": 0.9702899436245698,
+      "ci95": [
+        0.7546534066291448,
+        1.009125529099462
+      ]
+    },
+    {
+      "backend": "cuda-resident",
+      "generations": 80,
+      "speedup": 1.4902255416198538,
+      "ci95": [
+        1.4161053100207366,
+        1.6469916371865676
+      ]
+    },
+    {
+      "backend": "cuda-resident",
+      "generations": 320,
+      "speedup": 1.9908400230187673,
+      "ci95": [
+        1.911676685948793,
+        2.0049494550701814
+      ]
+    }
+  ],
+  "quality": [
+    {
+      "track": "berlin_2018",
+      "backend": "omp",
+      "median_lap": 96.482378895,
+      "median_evaluations": 352256.0,
+      "gain_pct": 0.9157790296501767,
+      "median_search_ms": 2007.34674,
+      "median_delivered_ms": 2009.895254,
+      "median_repair_ms": 2.5282795,
+      "min_scale": 1.0
+    },
+    {
+      "track": "berlin_2018",
+      "backend": "cuda-resident",
+      "median_lap": 96.44826966,
+      "median_evaluations": 671744.0,
+      "gain_pct": 0.9508080890139325,
+      "median_search_ms": 2010.128755,
+      "median_delivered_ms": 2012.9486124999999,
+      "median_repair_ms": 2.531879,
+      "min_scale": 1.0
+    },
+    {
+      "track": "handling_track",
+      "backend": "omp",
+      "median_lap": 34.387351365,
+      "median_evaluations": 368640.0,
+      "gain_pct": 5.849122785469385,
+      "median_search_ms": 2026.213335,
+      "median_delivered_ms": 2027.9953609999998,
+      "median_repair_ms": 1.8012945,
+      "min_scale": 1.0
+    },
+    {
+      "track": "handling_track",
+      "backend": "cuda-resident",
+      "median_lap": 34.259592825,
+      "median_evaluations": 704512.0,
+      "gain_pct": 6.198919386113966,
+      "median_search_ms": 2005.60057,
+      "median_delivered_ms": 2007.5474345,
+      "median_repair_ms": 1.7980045,
+      "min_scale": 1.0
+    },
+    {
+      "track": "modena_2019",
+      "backend": "omp",
+      "median_lap": 73.005543735,
+      "median_evaluations": 344064.0,
+      "gain_pct": 0.7704766060574908,
+      "median_search_ms": 2020.8220150000002,
+      "median_delivered_ms": 2023.2508245,
+      "median_repair_ms": 2.420026,
+      "min_scale": 1.0
+    },
+    {
+      "track": "modena_2019",
+      "backend": "cuda-resident",
+      "median_lap": 72.89582009,
+      "median_evaluations": 663552.0,
+      "gain_pct": 0.9196135680109241,
+      "median_search_ms": 2015.0253950000001,
+      "median_delivered_ms": 2017.4217600000002,
+      "median_repair_ms": 2.4021985,
+      "min_scale": 1.0
+    }
+  ],
+  "quality_pairs": [
+    {
+      "group": "population",
+      "track": "berlin_2018",
+      "population": 1024,
+      "gpu_minus_omp_lap_seconds": -0.05530072500000216,
+      "delta_ci95": [
+        -0.1941139199999995,
+        0.09260178999999624
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "population",
+      "track": "berlin_2018",
+      "population": 8192,
+      "gpu_minus_omp_lap_seconds": -0.13797848500000498,
+      "delta_ci95": [
+        -0.28343775499999424,
+        0.043740499999998406
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "population",
+      "track": "berlin_2018",
+      "population": 32768,
+      "gpu_minus_omp_lap_seconds": 0.0628419849999986,
+      "delta_ci95": [
+        -0.1634224199999892,
+        0.2942747200000042
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "budget",
+      "track": "berlin_2018",
+      "population": 8192,
+      "gpu_minus_omp_lap_seconds": -0.03434922999999657,
+      "delta_ci95": [
+        -0.03575251499999865,
+        -0.03193610999999663
+      ],
+      "evaluations_ratio": 1.9069767441860466,
+      "evaluations_ratio_ci95": [
+        1.8488372093023255,
+        1.9186046511627908
+      ]
+    },
+    {
+      "group": "population",
+      "track": "handling_track",
+      "population": 1024,
+      "gpu_minus_omp_lap_seconds": 0.0052997800000014195,
+      "delta_ci95": [
+        -0.034643299999999044,
+        0.031178000000004147
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "population",
+      "track": "handling_track",
+      "population": 8192,
+      "gpu_minus_omp_lap_seconds": -0.00364324499999924,
+      "delta_ci95": [
+        -0.04731725499999939,
+        0.03192208999999835
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "population",
+      "track": "handling_track",
+      "population": 32768,
+      "gpu_minus_omp_lap_seconds": 0.00019635999999678688,
+      "delta_ci95": [
+        -0.03819147500000142,
+        0.012232484999998405
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "budget",
+      "track": "handling_track",
+      "population": 8192,
+      "gpu_minus_omp_lap_seconds": -0.12911985999999942,
+      "delta_ci95": [
+        -0.1314517699999982,
+        -0.12427410500000136
+      ],
+      "evaluations_ratio": 1.9111111111111112,
+      "evaluations_ratio_ci95": [
+        1.8888888888888888,
+        1.9111111111111112
+      ]
+    },
+    {
+      "group": "population",
+      "track": "modena_2019",
+      "population": 1024,
+      "gpu_minus_omp_lap_seconds": -0.11562896499999908,
+      "delta_ci95": [
+        -0.3009693449999986,
+        0.284945399999998
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "population",
+      "track": "modena_2019",
+      "population": 8192,
+      "gpu_minus_omp_lap_seconds": 0.22378944999999817,
+      "delta_ci95": [
+        -0.1739566550000049,
+        0.5763208799999973
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "population",
+      "track": "modena_2019",
+      "population": 32768,
+      "gpu_minus_omp_lap_seconds": 0.04340587999999457,
+      "delta_ci95": [
+        -0.14139339000000462,
+        0.4768876199999994
+      ],
+      "evaluations_ratio": 1.0,
+      "evaluations_ratio_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "group": "budget",
+      "track": "modena_2019",
+      "population": 8192,
+      "gpu_minus_omp_lap_seconds": -0.10661650000000122,
+      "delta_ci95": [
+        -0.1169587100000058,
+        -0.09938446999998973
+      ],
+      "evaluations_ratio": 1.9285714285714286,
+      "evaluations_ratio_ci95": [
+        1.880952380952381,
+        1.9642857142857144
+      ]
+    }
+  ],
+  "replication": [
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 0,
+      "paired_seeds": 3,
+      "gpu0_ms": 650.34959,
+      "gpu1_ms": 680.85073,
+      "gpu1_speedup_over_omp": 1.4155965875222019
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 1,
+      "paired_seeds": 3,
+      "gpu0_ms": 449.62765,
+      "gpu1_ms": 470.02683,
+      "gpu1_speedup_over_omp": 2.0422895582517704
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 0,
+      "paired_seeds": 3,
+      "gpu0_ms": 922.72118,
+      "gpu1_ms": 1927.04082,
+      "gpu1_speedup_over_omp": 2.004611661521524
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 1,
+      "paired_seeds": 3,
+      "gpu0_ms": 767.24267,
+      "gpu1_ms": 1709.04634,
+      "gpu1_speedup_over_omp": 2.2539146305418494
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 0,
+      "paired_seeds": 3,
+      "gpu0_ms": 580.97045,
+      "gpu1_ms": 675.3274,
+      "gpu1_speedup_over_omp": 1.4362894353168552
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 1,
+      "paired_seeds": 3,
+      "gpu0_ms": 447.5842,
+      "gpu1_ms": 475.72425,
+      "gpu1_speedup_over_omp": 2.0340397194383093
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 0,
+      "paired_seeds": 3,
+      "gpu0_ms": 903.89739,
+      "gpu1_ms": 1922.43899,
+      "gpu1_speedup_over_omp": 2.014079827833704
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 1,
+      "paired_seeds": 3,
+      "gpu0_ms": 770.68481,
+      "gpu1_ms": 1722.21196,
+      "gpu1_speedup_over_omp": 2.241471670221871
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 0,
+      "paired_seeds": 3,
+      "gpu0_ms": 609.94749,
+      "gpu1_ms": 704.13927,
+      "gpu1_speedup_over_omp": 1.350716261972246
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 1,
+      "paired_seeds": 3,
+      "gpu0_ms": 451.69345,
+      "gpu1_ms": 475.54176,
+      "gpu1_speedup_over_omp": 1.982570763080828
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 0,
+      "paired_seeds": 3,
+      "gpu0_ms": 918.85068,
+      "gpu1_ms": 1923.19257,
+      "gpu1_speedup_over_omp": 1.9584263316907469
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 1,
+      "paired_seeds": 3,
+      "gpu0_ms": 776.24096,
+      "gpu1_ms": 1723.68333,
+      "gpu1_speedup_over_omp": 2.187581075749819
+    }
+  ],
+  "serial": [
+    {
+      "track": "berlin_2018",
+      "warm": 0,
+      "resident_speedup_over_serial": 4.62281775240956
+    },
+    {
+      "track": "berlin_2018",
+      "warm": 1,
+      "resident_speedup_over_serial": 6.292421815954614
+    },
+    {
+      "track": "handling_track",
+      "warm": 0,
+      "resident_speedup_over_serial": 4.822496267032063
+    },
+    {
+      "track": "handling_track",
+      "warm": 1,
+      "resident_speedup_over_serial": 6.290456345185509
+    },
+    {
+      "track": "modena_2019",
+      "warm": 0,
+      "resident_speedup_over_serial": 4.301005815346664
+    },
+    {
+      "track": "modena_2019",
+      "warm": 1,
+      "resident_speedup_over_serial": 6.131614837787374
+    }
+  ],
+  "batch": [
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "samples": 256,
+      "omp_ms": 0.3551,
+      "gpu_ms": 1.3302,
+      "speedup": 0.2669523379942866
+    },
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "samples": 1024,
+      "omp_ms": 1.4676,
+      "gpu_ms": 5.0457,
+      "speedup": 0.29086152565550866
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "samples": 256,
+      "omp_ms": 2.9159,
+      "gpu_ms": 1.4205,
+      "speedup": 2.0527279127067932
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "samples": 1024,
+      "omp_ms": 11.8182,
+      "gpu_ms": 5.5063,
+      "speedup": 2.1463051413835057
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "samples": 256,
+      "omp_ms": 11.834,
+      "gpu_ms": 2.6647,
+      "speedup": 4.441025256126394
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "samples": 1024,
+      "omp_ms": 47.2838,
+      "gpu_ms": 9.4244,
+      "speedup": 5.017168201689232
+    },
+    {
+      "track": "berlin_2018",
+      "population": 65536,
+      "samples": 256,
+      "omp_ms": 23.7065,
+      "gpu_ms": 5.6342,
+      "speedup": 4.207607113698484
+    },
+    {
+      "track": "berlin_2018",
+      "population": 65536,
+      "samples": 1024,
+      "omp_ms": 94.5947,
+      "gpu_ms": 20.6143,
+      "speedup": 4.588790305758624
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "samples": 256,
+      "omp_ms": 0.334,
+      "gpu_ms": 1.3305,
+      "speedup": 0.25103344607290495
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "samples": 1024,
+      "omp_ms": 1.4276,
+      "gpu_ms": 5.102,
+      "speedup": 0.2798118384947079
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "samples": 256,
+      "omp_ms": 3.0164,
+      "gpu_ms": 1.4205,
+      "speedup": 2.123477648715241
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "samples": 1024,
+      "omp_ms": 11.9228,
+      "gpu_ms": 5.5647,
+      "speedup": 2.1425773177350083
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "samples": 256,
+      "omp_ms": 12.1416,
+      "gpu_ms": 2.6533,
+      "speedup": 4.576037387404364
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "samples": 1024,
+      "omp_ms": 47.6909,
+      "gpu_ms": 9.6381,
+      "speedup": 4.948164057231197
+    },
+    {
+      "track": "handling_track",
+      "population": 65536,
+      "samples": 256,
+      "omp_ms": 24.2948,
+      "gpu_ms": 5.5846,
+      "speedup": 4.350320524298965
+    },
+    {
+      "track": "handling_track",
+      "population": 65536,
+      "samples": 1024,
+      "omp_ms": 95.5906,
+      "gpu_ms": 21.1223,
+      "speedup": 4.525577233539908
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "samples": 256,
+      "omp_ms": 0.3423,
+      "gpu_ms": 1.3061,
+      "speedup": 0.2620779419646275
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "samples": 1024,
+      "omp_ms": 1.456,
+      "gpu_ms": 5.1409,
+      "speedup": 0.2832188916337606
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "samples": 256,
+      "omp_ms": 2.8733,
+      "gpu_ms": 1.408,
+      "speedup": 2.040696022727273
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "samples": 1024,
+      "omp_ms": 12.0687,
+      "gpu_ms": 5.625,
+      "speedup": 2.1455466666666667
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "samples": 256,
+      "omp_ms": 11.6772,
+      "gpu_ms": 2.6303,
+      "speedup": 4.4394935938866285
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "samples": 1024,
+      "omp_ms": 48.2954,
+      "gpu_ms": 9.7745,
+      "speedup": 4.940958616809044
+    },
+    {
+      "track": "modena_2019",
+      "population": 65536,
+      "samples": 256,
+      "omp_ms": 23.3559,
+      "gpu_ms": 5.493,
+      "speedup": 4.251938831239759
+    },
+    {
+      "track": "modena_2019",
+      "population": 65536,
+      "samples": 1024,
+      "omp_ms": 96.6572,
+      "gpu_ms": 21.4912,
+      "speedup": 4.497524568195355
+    }
+  ],
+  "residency_gain": [
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "warm": 0,
+      "median_ratio": 1.0582732603540363,
+      "ci95": [
+        1.0052145491049127,
+        1.125201617097788
+      ]
+    },
+    {
+      "track": "berlin_2018",
+      "population": 1024,
+      "warm": 1,
+      "median_ratio": 1.0262800840335593,
+      "ci95": [
+        1.0254209220722195,
+        1.0277829791167772
+      ]
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 0,
+      "median_ratio": 1.1429013124577136,
+      "ci95": [
+        1.0739631134312178,
+        1.154559354413402
+      ]
+    },
+    {
+      "track": "berlin_2018",
+      "population": 8192,
+      "warm": 1,
+      "median_ratio": 1.2126578613702805,
+      "ci95": [
+        1.2076087092019505,
+        1.2163452935669967
+      ]
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 0,
+      "median_ratio": 1.402781038060429,
+      "ci95": [
+        1.3649865874285196,
+        1.4340106625402953
+      ]
+    },
+    {
+      "track": "berlin_2018",
+      "population": 32768,
+      "warm": 1,
+      "median_ratio": 1.5011887903286816,
+      "ci95": [
+        1.4874271420805527,
+        1.5075263214961703
+      ]
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "warm": 0,
+      "median_ratio": 1.0262831043134955,
+      "ci95": [
+        1.011083389200236,
+        1.0844640892294044
+      ]
+    },
+    {
+      "track": "handling_track",
+      "population": 1024,
+      "warm": 1,
+      "median_ratio": 1.0261816629967568,
+      "ci95": [
+        1.0245810303363174,
+        1.0281065761579191
+      ]
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 0,
+      "median_ratio": 1.1615303788571856,
+      "ci95": [
+        1.1394565893848903,
+        1.1853610624357738
+      ]
+    },
+    {
+      "track": "handling_track",
+      "population": 8192,
+      "warm": 1,
+      "median_ratio": 1.2113487776438752,
+      "ci95": [
+        1.2001694693139013,
+        1.2183392085779614
+      ]
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 0,
+      "median_ratio": 1.4410180583486847,
+      "ci95": [
+        1.4187525070840823,
+        1.466438914028715
+      ]
+    },
+    {
+      "track": "handling_track",
+      "population": 32768,
+      "warm": 1,
+      "median_ratio": 1.4993764490404755,
+      "ci95": [
+        1.4851385134164343,
+        1.5055218850137848
+      ]
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "warm": 0,
+      "median_ratio": 1.0215297549821627,
+      "ci95": [
+        0.9617388796736248,
+        1.0638664960419533
+      ]
+    },
+    {
+      "track": "modena_2019",
+      "population": 1024,
+      "warm": 1,
+      "median_ratio": 1.0287253852198575,
+      "ci95": [
+        1.0257325342596393,
+        1.0301877773891517
+      ]
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 0,
+      "median_ratio": 1.1498407657875593,
+      "ci95": [
+        1.1202297336416345,
+        1.1868854994835885
+      ]
+    },
+    {
+      "track": "modena_2019",
+      "population": 8192,
+      "warm": 1,
+      "median_ratio": 1.2081936819037984,
+      "ci95": [
+        1.2065789284922803,
+        1.2129932654206397
+      ]
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 0,
+      "median_ratio": 1.3958358569091847,
+      "ci95": [
+        1.368920594991336,
+        1.4097752321993027
+      ]
+    },
+    {
+      "track": "modena_2019",
+      "population": 32768,
+      "warm": 1,
+      "median_ratio": 1.4903873605993923,
+      "ci95": [
+        1.482224436387623,
+        1.499150893278605
+      ]
+    }
+  ]
+}

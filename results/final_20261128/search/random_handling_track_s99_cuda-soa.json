@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "33.75291", "generations": "80", "population": "1024", "total_evaluation_ms": "225.62276", "ga_wall_ms": "454.61396", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/random_handling_track_s99_cuda-soa", "track": "handling_track", "seed": 99, "mode": "random"}

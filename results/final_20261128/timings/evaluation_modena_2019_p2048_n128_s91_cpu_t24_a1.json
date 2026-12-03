@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "2048", "controls": "32", "samples": "128", "repetitions": "7", "median_total_ms": "9.7773", "checksum": "92434786.0184", "track": "modena_2019", "seed": 91, "threads": 24, "adaptive": 1, "group": "evaluation", "raw": "results/final_20261128/timings/evaluation_modena_2019_p2048_n128_s91_cpu_t24_a1.timings.csv"}

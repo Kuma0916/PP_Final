@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "34.27910063",
+  "fitness": "34.27915573",
+  "boundary_excess_m": "0",
+  "repair_ms": "1.792429",
+  "group": "operators",
+  "track": "handling_track",
+  "population": 8192,
+  "samples": 4096,
+  "controls": 32,
+  "mode": "ga",
+  "seed": 123,
+  "name": "operators_handling_track_p8192_n4096_k32_ga_s123",
+  "search_ms": "1803.503221",
+  "evaluated": "663552"
+}

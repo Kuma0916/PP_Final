@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "35.05013143",
+  "fitness": "35.05014038",
+  "boundary_excess_m": "0",
+  "repair_ms": "3.372503",
+  "group": "dense-performance",
+  "track": "handling_track",
+  "population": 32768,
+  "controls": 32,
+  "mode": "cuda-resident",
+  "seed": 91,
+  "generations": 40,
+  "name": "dense-performance_handling_track_p32768_k32_cuda-resident_s91_g40",
+  "samples": 8192,
+  "evaluated": "1343488"
+}

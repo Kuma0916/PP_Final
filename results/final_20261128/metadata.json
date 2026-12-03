@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "gpu_selection": "CUDA_VISIBLE_DEVICES=0",
+  "env": {
+    "OMP_NUM_THREADS": "24",
+    "OMP_PROC_BIND": "close",
+    "OMP_PLACES": "cores"
+  },
+  "gpu": "index, name, uuid, driver_version, memory.total [MiB]\n0, NVIDIA GeForce RTX 5090, GPU-f11d652e-274b-3b39-3ace-e99289f8812a, 595.99.02, 32607 MiB\n1, NVIDIA GeForce RTX 5070 Ti, GPU-250b0ead-b93a-5047-baf8-a3eff9d81528, 595.99.02, 16303 MiB\n",
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           52 bits physical, 57 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  48\nOn-line CPU(s) list:                     0-47\nVendor ID:                               AuthenticAMD\nModel name:                              AMD Ryzen Threadripper 9960X 24-Cores\nCPU family:                              26\nModel:                                   8\nThread(s) per core:                      2\nCore(s) per socket:                      24\nSocket(s):                               1\nStepping:                                1\nCPU(s) scaling MHz:                      57%\nCPU max MHz:                             5487.0000\nCPU min MHz:                             400.0000\nBogoMIPS:                                8386.74\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc amd_ibpb_ret arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d debug_swap srso_user_kernel_no\nVirtualization:                          AMD-V\nL1d cache:                               1.1 MiB (24 instances)\nL1i cache:                               768 KiB (24 instances)\nL2 cache:                                24 MiB (24 instances)\nL3 cache:                                128 MiB (4 instances)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-47\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+  "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_Dec_16_07:23:41_PM_PST_2025\nCuda compilation tools, release 13.1, V13.1.115\nBuild cuda_13.1.r13.1/compiler.37061995_0\n",
+  "sources": {
+    "src/track.cpp": "71375f2d41dc03b064090b8a7eeebdcab29c36b6cb2b5addc9c3a70fe949f45f",
+    "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+    "src/cuda_stub.cpp": "8dd24a82d807d5fbfd054918e90663c02042d09f3543c445bc8cde08d9920cbb",
+    "src/main.cpp": "907edc883854613e68be972f77cc1d136cacadc080f16ba4999853642ff6338a",
+    "src/cuda_evaluator.cu": "ec6995c08b6be7bdbe38b1ae20861833a461845d39edb0a2f9c740ddb337cb72",
+    "include/racing/cuda_evaluator.hpp": "e5248a23df2121f4e509013d6bc027e9c878877f2340b5321a6ba8a626493c41",
+    "include/racing/model.hpp": "5023934dd2cac56e7dcb9104190ea93c615ffa897644d146be8500ff0d49ccc3",
+    "tests/model_test.cpp": "05dfdf2c2a2c19cad28de3a45108e982512b3e47f8d10b1065b5e334ca1c4d87",
+    "tests/final_checks.py": "48617cd5e33d3d72a4db75a7ea18286e1b4632d04bb125e06dac360b343ab7ee"
+  },
+  "tracks_manifest": {
+    "upstream": "https://github.com/TUMFTM/global_racetrajectory_optimization",
+    "commit": "a9995e2f5407f22eb7fb9dceac2b71a35276bb41",
+    "retrieved": "2026-11-28",
+    "files": [
+      {
+        "name": "berlin_2018.csv",
+        "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv",
+        "sha256": "a680e8e94cde7c3e91abaf2b1613c45a9d490e798d8b171dc80619c56a35c5c2"
+      },
+      {
+        "name": "handling_track.csv",
+        "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/handling_track.csv",
+        "sha256": "e801b1a71b4701a9ad1fca8bf42f48cb4b0ab25317681eefef03820b75a02162"
+      },
+      {
+        "name": "modena_2019.csv",
+        "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/modena_2019.csv",
+        "sha256": "8ee3632c333d22c0f9bc6f881007c52acc167c34908bfa53bb43f2c360a26f9a"
+      },
+      {
+        "name": "LICENSE",
+        "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/LICENSE",
+        "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+      }
+    ]
+  },
+  "method": "adaptive fixed point; max 16 paired sweeps; one benchmark warmup, seven raw repetitions; full GA cold setup included, CSV output excluded"
+}

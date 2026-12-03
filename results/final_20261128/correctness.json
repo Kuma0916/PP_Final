@@ -1,0 +1,540 @@
+[
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=72.9384 invalid_fitness=1.0794e+06\nSWEEPS min=3 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=75.8488 invalid_fitness=4.2986e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=83.4822 invalid_fitness=1.71936e+07\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda centerline_fitness=72.9384 invalid_fitness=1.0794e+06\nSWEEPS min=3 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=1.00587e-07\nSELF_TEST_PASS backend=cuda centerline_fitness=75.8488 invalid_fitness=4.2986e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=1.82779e-07\nSELF_TEST_PASS backend=cuda centerline_fitness=83.4822 invalid_fitness=1.71936e+07\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=72.9384 invalid_fitness=1.0794e+06\nSWEEPS min=3 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=1.00587e-07\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=75.8488 invalid_fitness=4.2986e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/berlin_2018.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=1.82779e-07\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=83.4822 invalid_fitness=1.71936e+07\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=34.0526 invalid_fitness=233314\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=34.5626 invalid_fitness=933155\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=35.4515 invalid_fitness=3.73252e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=2.17126e-07\nSELF_TEST_PASS backend=cuda centerline_fitness=34.0526 invalid_fitness=233314\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=1.90311e-07\nSELF_TEST_PASS backend=cuda centerline_fitness=34.5626 invalid_fitness=933155\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=2.15207e-07\nSELF_TEST_PASS backend=cuda centerline_fitness=35.4515 invalid_fitness=3.73252e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=2.17126e-07\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=34.0526 invalid_fitness=233314\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=1.90311e-07\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=34.5626 invalid_fitness=933155\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/handling_track.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=2.15207e-07\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=35.4515 invalid_fitness=3.73252e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=70.6169 invalid_fitness=1.45204e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=72.6924 invalid_fitness=5.75606e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cpu",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "SELF_TEST_PASS backend=cpu centerline_fitness=73.103 invalid_fitness=2.30232e+07\nSWEEPS min=3 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda centerline_fitness=70.6169 invalid_fitness=1.45204e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda centerline_fitness=72.6924 invalid_fitness=5.75606e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda centerline_fitness=73.103 invalid_fitness=2.30232e+07\nSWEEPS min=3 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "128",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=70.6169 invalid_fitness=1.45204e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "512",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=72.6924 invalid_fitness=5.75606e+06\nSWEEPS min=2 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga_cuda",
+      "--self-test",
+      "--backend",
+      "cuda-soa",
+      "--track",
+      "data/tracks/modena_2019.csv",
+      "--samples",
+      "2048",
+      "--controls",
+      "32",
+      "--adaptive"
+    ],
+    "returncode": 0,
+    "stdout": "CUDA comparison max_relative_error=0\nSELF_TEST_PASS backend=cuda-soa centerline_fitness=73.103 invalid_fitness=2.30232e+07\nSWEEPS min=3 max=3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "./build/racing_ga",
+      "--self-test",
+      "--track",
+      "/tmp/pp-fixture-8q6czw4l/invalid0.csv"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "error: track requires at least four distinct points\n"
+  },
+  {
+    "command": [
+      "./build/racing_ga",
+      "--self-test",
+      "--track",
+      "/tmp/pp-fixture-8q6czw4l/invalid1.csv"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "error: expected x,y,width_right,width_left\n"
+  },
+  {
+    "command": [
+      "./build/racing_ga",
+      "--self-test",
+      "--track",
+      "/tmp/pp-fixture-8q6czw4l/invalid2.csv"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "error: track widths must be positive\n"
+  },
+  {
+    "command": [
+      "./build/racing_ga",
+      "--self-test",
+      "--track",
+      "/tmp/pp-fixture-8q6czw4l/invalid3.csv"
+    ],
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "error: duplicate consecutive track points\n"
+  },
+  {
+    "command": [
+      "./build/model_test"
+    ],
+    "returncode": 0,
+    "stdout": "MODEL_TEST_PASS circle_measured=12.6872 circle_expected=12.6875 random_paths=73 OpenMP_exact=1 seam_constraints=1 convergence=1\n",
+    "stderr": ""
+  }
+]

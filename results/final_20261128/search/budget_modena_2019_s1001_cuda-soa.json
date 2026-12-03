@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "70.65604", "generations": "122", "population": "1024", "total_evaluation_ms": "342.54548", "ga_wall_ms": "500.57828", "evaluated": "125952", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_modena_2019_s1001_cuda-soa", "track": "modena_2019", "seed": 1001, "mode": "budget"}

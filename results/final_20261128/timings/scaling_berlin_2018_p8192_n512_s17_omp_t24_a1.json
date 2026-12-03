@@ -1,0 +1,1 @@
+{"backend": "omp", "population": "8192", "controls": "32", "samples": "512", "repetitions": "7", "median_total_ms": "6.9933", "checksum": "201760775.7941", "track": "berlin_2018", "seed": 17, "threads": 24, "adaptive": 1, "group": "scaling", "raw": "results/final_20261128/timings/scaling_berlin_2018_p8192_n512_s17_omp_t24_a1.timings.csv"}

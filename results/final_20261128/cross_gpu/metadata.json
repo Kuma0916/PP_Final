@@ -1,0 +1,4 @@
+{
+  "design": "independent single-GPU replication, not a multi-GPU optimizer",
+  "configurations": 144
+}

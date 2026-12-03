@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "99.04902804",
+  "fitness": "99.04903412",
+  "boundary_excess_m": "0",
+  "repair_ms": "2.526924",
+  "group": "traffic",
+  "track": "berlin_2018",
+  "population": 32768,
+  "samples": 1024,
+  "controls": 32,
+  "mode": "roundtrip",
+  "seed": 2026,
+  "name": "traffic_berlin_2018_p32768_n1024_k32_roundtrip_s2026",
+  "search_ms": "835.477556",
+  "evaluated": "2654208"
+}

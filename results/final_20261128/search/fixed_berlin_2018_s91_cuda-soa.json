@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "74.53268", "generations": "80", "population": "1024", "total_evaluation_ms": "225.69153", "ga_wall_ms": "375.24752", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_berlin_2018_s91_cuda-soa", "track": "berlin_2018", "seed": 91, "mode": "fixed"}

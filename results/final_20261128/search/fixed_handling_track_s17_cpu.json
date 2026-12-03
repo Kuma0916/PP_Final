@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "31.97766", "generations": "80", "population": "1024", "total_evaluation_ms": "1383.10251", "ga_wall_ms": "1397.96597", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_handling_track_s17_cpu", "track": "handling_track", "seed": 17, "mode": "fixed"}

@@ -1,0 +1,1 @@
+{"backend": "omp", "population": "8192", "controls": "32", "samples": "256", "repetitions": "7", "median_total_ms": "7.0989", "checksum": "307989.6185", "track": "handling_track", "seed": 17, "threads": 24, "adaptive": 0, "group": "ablation", "raw": "results/final_20261128/timings/ablation_handling_track_p8192_n256_s17_omp_t24_a0.timings.csv"}

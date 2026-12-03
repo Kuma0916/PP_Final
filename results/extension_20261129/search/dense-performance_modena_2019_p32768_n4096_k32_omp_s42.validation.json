@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "72.89447021",
+  "lap_seconds": "72.89445317",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0006632804871",
+  "brake_excess_v2": "0.0006895065308",
+  "group": "dense-performance",
+  "track": "modena_2019",
+  "population": 32768,
+  "controls": 32,
+  "mode": "omp",
+  "seed": 42,
+  "name": "dense-performance_modena_2019_p32768_n4096_k32_omp_s42"
+}

@@ -1,0 +1,1 @@
+{"backend": "omp", "population": "1024", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "1.4560", "checksum": "347553507.9107", "track": "modena_2019", "seed": 91, "raw": "results/gpu_focus_20261129/timings/modena_2019_1024_1024_omp_91.timings.csv"}

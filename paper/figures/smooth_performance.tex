@@ -1,0 +1,15 @@
+% !TEX root = ../final.tex
+% Figure layout: edit placement, dimensions, caption, description and label here.
+% Paths are relative to paper/, where final.tex is compiled.
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{figures/smooth_performance.pdf}
+\caption{Corrected-model cold complete-GA speedup, $N=8192,G=40$. Each
+point is a track-specific median paired ratio; bars are 95\% bootstrap
+intervals from three seeds. Track markers are horizontally offset for
+visibility. Times include initialization and final readback.}
+\Description{Three track curves compare complete resident GPU and OpenMP
+search performance at two populations under the corrected dense model.
+Horizontally offset circle, square and triangle markers distinguish Berlin,
+Handling and Modena even where their speedups nearly coincide.}
+\label{fig:dense-speed}
+\end{figure}

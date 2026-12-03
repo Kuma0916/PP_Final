@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "34.38282454",
+  "fitness": "34.38279724",
+  "boundary_excess_m": "0",
+  "repair_ms": "1.814161",
+  "group": "operators",
+  "track": "handling_track",
+  "population": 8192,
+  "samples": 4096,
+  "controls": 32,
+  "mode": "crossover",
+  "seed": 91,
+  "name": "operators_handling_track_p8192_n4096_k32_crossover_s91",
+  "search_ms": "1773.787294",
+  "evaluated": "663552"
+}

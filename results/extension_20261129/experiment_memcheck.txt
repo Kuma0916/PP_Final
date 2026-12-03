@@ -1,0 +1,3 @@
+========= COMPUTE-SANITIZER
+EXPERIMENT_SELF_TEST_PASS traffic_controls_and_histories_exact=1 operator_invariants=1
+========= ERROR SUMMARY: 0 errors

@@ -1,0 +1,6 @@
+========= COMPUTE-SANITIZER
+CUDA comparison max_relative_error=1.90311e-07
+RESIDENT_BREED_PASS max_abs_error=1.19209e-07
+SELF_TEST_PASS backend=cuda-resident centerline_fitness=34.5626 invalid_fitness=933155
+SWEEPS min=2 max=3
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

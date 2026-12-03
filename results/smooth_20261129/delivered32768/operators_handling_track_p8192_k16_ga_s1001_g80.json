@@ -1,0 +1,17 @@
+{
+  "repair": {
+    "scale": "1",
+    "lap_seconds": "35.15262768",
+    "fitness": "35.15242386",
+    "boundary_excess_m": "0",
+    "repair_ms": "13.462304"
+  },
+  "validation": {
+    "samples": "32768",
+    "fitness": "35.15242386",
+    "lap_seconds": "35.15262768",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.147822857e-05",
+    "brake_excess_v2": "9.155273438e-05"
+  }
+}

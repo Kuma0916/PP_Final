@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "34.2597989",
+  "fitness": "34.25980759",
+  "boundary_excess_m": "0",
+  "repair_ms": "1.80095",
+  "group": "dense-performance",
+  "track": "handling_track",
+  "population": 32768,
+  "samples": 4096,
+  "controls": 32,
+  "mode": "omp",
+  "seed": 91,
+  "name": "dense-performance_handling_track_p32768_n4096_k32_omp_s91",
+  "search_ms": "14482.97017",
+  "evaluated": "2654208"
+}

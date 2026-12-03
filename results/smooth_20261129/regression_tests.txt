@@ -1,0 +1,19 @@
+./build/racing_ga --self-test --backend cpu
+SELF_TEST_PASS backend=cpu centerline_fitness=18.2849 invalid_fitness=700255
+SWEEPS min=16 max=16
+g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -fopenmp -Iinclude tests/model_test.cpp src/model.cpp src/track.cpp -o build/model_test
+OMP_NUM_THREADS=24 ./build/model_test
+MODEL_TEST_PASS circle_measured=12.6872 circle_expected=12.6875 random_paths=73 OpenMP_exact=1 seam_constraints=1 convergence=1
+g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -fopenmp -Iinclude tests/public_model_test.cpp src/model.cpp src/track.cpp -o build/public_model_test
+./build/public_model_test
+PUBLIC_MODEL_TEST_PASS candidates=102 min_sweeps=2 max_sweeps=3 exact_64_sweep_agreement=1
+./build/racing_ga_cuda --self-test --backend cuda
+CUDA comparison max_relative_error=1.35816e-07
+SELF_TEST_PASS backend=cuda centerline_fitness=18.2849 invalid_fitness=700255
+SWEEPS min=16 max=16
+nvcc -O3 -std=c++17 -lineinfo -Xcompiler=-fopenmp -gencode arch=compute_120,code=sm_120 -Iinclude tests/resident_test.cpp src/model.cpp src/track.cpp src/cuda_evaluator.cu -o build/resident_test
+./build/resident_test
+RESIDENT_TEST_PASS count=31 error=1.63913e-07
+RESIDENT_TEST_PASS count=257 error=1.49012e-07
+RESIDENT_TEST_PASS count=1025 error=1.78814e-07
+RESIDENT_TEST_PASS count=65537 error=2.98023e-07

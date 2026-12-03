@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "70.71272", "generations": "80", "population": "1024", "total_evaluation_ms": "1323.99334", "ga_wall_ms": "1339.75167", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_modena_2019_s91_cpu", "track": "modena_2019", "seed": 91, "mode": "fixed"}

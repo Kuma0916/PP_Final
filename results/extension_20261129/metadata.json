@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-29",
+  "design": "controlled traffic intervention; shared-host operator suppression and control-count ablation; cold dense full-search replication",
+  "binaries": {
+    "racing_experiments_cuda": "1b4f22de193cd1eca56dc3506a1f6e5e0431d4be17226d9448b5594b5f173f02",
+    "racing_ga_cuda": "a1770bd39946c6a37d598f6d4543a8137ea7b927b333fa69ae1b04ec1afcfdef",
+    "racing_ga": "decaaeb3467cf7f652eb9b4c2a8fe60e9f1cb4c77a782414450a542dc0b56865",
+    "repair": "e0bc9c18da427ca38d14513d5a71af6fc63c3fd919d20f3f375b833308c72d22"
+  },
+  "sources": {
+    "src/track.cpp": "71375f2d41dc03b064090b8a7eeebdcab29c36b6cb2b5addc9c3a70fe949f45f",
+    "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+    "src/cuda_stub.cpp": "75bd6b70e632021e01d72d54688a91b38de942158e52bef80626e3c3a512292a",
+    "src/main.cpp": "2070c8d405a542af726569b8271320c1434d3c2ca3b4ce5968207ff5378f740c",
+    "src/experiments.cpp": "3752cdcb7b102d6e176f0d302a529aeefea9cd133081c6752f7c8f8513f98a13",
+    "src/repair.cpp": "b744af178fd21f88f58942ff72dc1a8a4e4d0298a708e340c2929d6e7f52d70f",
+    "src/cuda_evaluator.cu": "cc3020a4cbbf43f99430724d60212a3791e44d7932b6b2cc91f793a173fc5337",
+    "include/racing/cuda_evaluator.hpp": "319dcabaacfdb031b6dbf699b3e72eadf515f82178e5a53931dc2f58ddd568ed",
+    "include/racing/evolution.hpp": "99e2c86415f41f013ea95f8702b47d2096a1083f91007a27a491c60cf78b0d2d",
+    "include/racing/model.hpp": "5023934dd2cac56e7dcb9104190ea93c615ffa897644d146be8500ff0d49ccc3"
+  },
+  "runner_sha256": "d5fa92cfc129f2a2d599199df3b5dfc42b7b7840d665cb5837a945c61e27bfca",
+  "gpu": "index, name, uuid, driver_version\n0, NVIDIA GeForce RTX 5090, GPU-f11d652e-274b-3b39-3ace-e99289f8812a, 595.99.02\n1, NVIDIA GeForce RTX 5070 Ti, GPU-250b0ead-b93a-5047-baf8-a3eff9d81528, 595.99.02\n",
+  "compiler": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_Dec_16_07:23:41_PM_PST_2025\nCuda compilation tools, release 13.1, V13.1.115\nBuild cuda_13.1.r13.1/compiler.37061995_0\n",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "0",
+    "OMP_NUM_THREADS": "24",
+    "OMP_PROC_BIND": "close",
+    "OMP_PLACES": "cores"
+  }
+}

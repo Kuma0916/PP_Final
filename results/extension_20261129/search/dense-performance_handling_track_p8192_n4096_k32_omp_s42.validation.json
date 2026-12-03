@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "34.2750473",
+  "lap_seconds": "34.2750317",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "9.083747864e-05",
+  "brake_excess_v2": "8.940696716e-05",
+  "group": "dense-performance",
+  "track": "handling_track",
+  "population": 8192,
+  "controls": 32,
+  "mode": "omp",
+  "seed": 42,
+  "name": "dense-performance_handling_track_p8192_n4096_k32_omp_s42"
+}

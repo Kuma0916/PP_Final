@@ -1,0 +1,15 @@
+{
+  "samples": 256,
+  "fitness": "35.47374725",
+  "lap_seconds": "35.47371624",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "8.928775787e-05",
+  "brake_excess_v2": "8.940696716e-05",
+  "group": "traffic",
+  "track": "handling_track",
+  "population": 32768,
+  "controls": 32,
+  "mode": "roundtrip",
+  "seed": 2026,
+  "name": "traffic_handling_track_p32768_n256_k32_roundtrip_s2026"
+}

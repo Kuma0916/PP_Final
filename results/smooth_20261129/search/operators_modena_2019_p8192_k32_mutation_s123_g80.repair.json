@@ -1,0 +1,17 @@
+{
+  "scale": "0.9998252955",
+  "lap_seconds": "74.19168436",
+  "fitness": "74.19165039",
+  "boundary_excess_m": "0",
+  "repair_ms": "3.930731",
+  "group": "operators",
+  "track": "modena_2019",
+  "population": 8192,
+  "controls": 32,
+  "mode": "mutation",
+  "seed": 123,
+  "generations": 80,
+  "name": "operators_modena_2019_p8192_k32_mutation_s123_g80",
+  "samples": 8192,
+  "evaluated": "663552"
+}

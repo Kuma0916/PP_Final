@@ -1,0 +1,1 @@
+{"backend": "omp", "best_fitness": "31.66352", "generations": "439", "population": "1024", "total_evaluation_ms": "401.21384", "ga_wall_ms": "500.03064", "evaluated": "450560", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_handling_track_s123_omp", "track": "handling_track", "seed": 123, "mode": "budget"}

@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "72.69244", "generations": "80", "population": "1024", "total_evaluation_ms": "225.62568", "ga_wall_ms": "367.61761", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/random_modena_2019_s2026_cuda-soa", "track": "modena_2019", "seed": 2026, "mode": "random"}

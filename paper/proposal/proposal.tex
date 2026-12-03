@@ -1,0 +1,318 @@
+\documentclass[sigconf,nonacm]{acmart}
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\pagestyle{plain}
+\usepackage{booktabs}
+\setlength{\emergencystretch}{2em}
+\input{measurements}
+
+\title{GPU-Accelerated Genetic Algorithms for Racing Line Optimization}
+\subtitle{Parallel Programming Final Project Proposal}
+
+\author{Pin-Xiang Shao}
+\affiliation{
+  \institution{National Yang Ming Chiao Tung University}
+  \city{Hsinchu}
+  \country{Taiwan}}
+\email{amking0916.cs14@nycu.edu.tw}
+
+\author{Chun-Min Wang}
+\affiliation{
+  \institution{National Yang Ming Chiao Tung University}
+  \city{Hsinchu}
+  \country{Taiwan}}
+\email{jimmy12487.cs15@nycu.edu.tw}
+
+\author{Yu-Yi Hsieh}
+\affiliation{
+  \institution{National Yang Ming Chiao Tung University}
+  \city{Hsinchu}
+  \country{Taiwan}}
+\email{yuyi92025.cs14@nycu.edu.tw}
+
+\renewcommand{\shortauthors}{PX Shao et al.}
+\begin{document}
+\raggedbottom
+
+% ==================================================
+% Abstract
+% ==================================================
+\begin{abstract}
+We propose a CUDA implementation of genetic algorithms for offline racing-line
+optimization on closed two-dimensional tracks. Each candidate encodes lateral
+offsets, and its fitness combines an estimated lap time with boundary penalties.
+We investigate candidate-level parallelism, CPU--GPU transfer costs, and the
+effect of population size and path resolution on performance. A working prototype
+includes serial, OpenMP, and CUDA evaluators with numerical and physical-model
+checks. The project will compare evaluation throughput and complete search time,
+while validating solution quality across random seeds and denser path samples.
+\end{abstract}
+
+\keywords{CUDA, genetic algorithms, racing line optimization, OpenMP, performance analysis}
+\maketitle
+
+% ==================================================
+% Motivation and Research Questions
+% ==================================================
+\section{Motivation and Research Questions}
+
+The fastest racing line balances travel distance against the speed permitted by
+corners. Minimizing distance alone can produce tight turns that require substantial
+braking. Genetic algorithms (GAs) offer a flexible way to search over candidate
+paths, but repeatedly estimating the lap time of an entire population is expensive.
+Independent candidates provide a natural source of parallel work.
+
+Our project studies how to map this evaluation to a single GPU and when doing so
+benefits the complete optimizer. The intended contribution is an experimentally
+supported comparison of parallel designs, rather than a claim of a new globally
+optimal racing algorithm. We ask:
+
+\begin{enumerate}
+    \item How do population size and path sampling density affect the crossover 
+    between serial CPU, multicore OpenMP, and CUDA evaluation?
+    \item How much of the kernel speedup survives transfers, initialization, CPU 
+    evolution, and synchronization over the complete GA?
+    \item Can memory layout or cooperative evaluation improve throughput while 
+    preserving feasibility and solution quality?
+\end{enumerate}
+
+% ==================================================
+% Problem Definition and Scope
+% ==================================================
+\section{Problem Definition and Scope}
+
+We optimize one vehicle's path offline on a fixed, closed 2D track. The input
+consists of a centerline, track widths, and fixed vehicle parameters. A chromosome
+contains $K=32$ normalized lateral offsets; periodic Catmull--Rom interpolation
+produces offsets at $N$ path samples. The resulting path is
+$\mathbf p_i=\mathbf c_i+w_i\alpha_i\mathbf n_i$, where $\mathbf c_i$ is the
+centerline, $w_i$ the half-width, and $\mathbf n_i$ its unit normal.
+
+We estimate curvature from three consecutive samples. The local speed cap is
+\begin{equation}
+    v_i^{\rm cap}=\min\!\left(v_{\max},
+        \sqrt{\mu g/\max(|\kappa_i|,\epsilon)}\right).
+\end{equation}
+Forward acceleration and backward braking sweeps reduce these caps. The current
+implementation uses 16 paired sweeps, checked for convergence against 64 sweeps
+in randomized tests. With segment length $d_i$,
+the constraints include
+\begin{align}
+    v_{i+1}^2 &\leq v_i^2+2a_{\rm acc}d_i, \\
+    v_i^2 &\leq v_{i+1}^2+2a_{\rm brake}d_i.
+\end{align}
+Both constraints include the last-to-first segment. Fitness is
+\begin{equation}
+    F=\sum_i\frac{2d_i}{v_i+v_{i+1}}
+        +\lambda\sum_i\max\bigl(|w_i\alpha_i|-w_i+m,0\bigr)^2,
+\end{equation}
+where $m$ is a safety margin. A positive penalty identifies an infeasible
+candidate; reported final solutions must separately pass feasibility checks.
+
+The initial parameters are $\mu=1.25$, $g=9.81$ m/s$^2$,
+$a_{\rm acc}=5.5$ m/s$^2$, $a_{\rm brake}=9$ m/s$^2$,
+$v_{\max}=78$ m/s, $m=0.35$ m, and $\lambda=1000$.
+This is a simplified quasi-static model: longitudinal and lateral limits are
+independent, with no coupled tire-force model, aerodynamic load, or tracking
+controller. It estimates relative path quality under fixed assumptions rather
+than predicting a real vehicle's lap time. Real-time avoidance, multi-car racing,
+reinforcement learning, and a game engine are outside the required scope.
+
+% ==================================================
+% Approach and System Architecture
+% ==================================================
+\section{Approach and System Architecture}
+
+\subsection{GA and Parallel Work Decomposition}
+
+The implemented GA uses four-way tournament selection, blend crossover,
+Gaussian mutation with probability $2/K$ per gene, bounded genes, and one elite.
+The initial population includes the centerline; elitism preserves the best
+incumbent. The same operators and evaluation budget are used across backends.
+
+The serial evaluator processes candidates in order. The OpenMP evaluator assigns
+candidates statically to threads, each with private scratch buffers. The CUDA
+baseline assigns one candidate to each GPU thread, with 128 threads per block.
+Each thread builds its path, computes curvature, propagates speeds, and accumulates
+lap time. Different candidates require no communication. Speed propagation within
+one candidate has sequential dependencies and stays ordered.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/architecture.pdf}
+    \caption{Implemented hybrid GA. The CPU evolves the population; CUDA evaluates
+    candidates using persistent track data and scratch allocations. The generation
+    boundary is synchronized before CPU selection.}
+    \Description{A loop from CPU evolution through population and fitness transfer,
+    GPU candidate evaluation, and persistent GPU track and scratch storage.}
+    \label{fig:architecture}
+\end{figure}
+
+Track data and device allocations persist across generations; chromosomes are
+copied to the GPU and fitness values back to the CPU each generation
+(Figure~\ref{fig:architecture}). CUDA events measure transfer and kernel stages;
+a host monotonic clock measures complete calls and GA time. The latter includes
+backend initialization and evolution but excludes result-file output.
+
+\subsection{Language Selection and Planned Improvements}
+
+We use C++17 for the model and GA, OpenMP for a multicore baseline, and CUDA C++
+for explicit control over GPU work assignment, memory layout, and synchronization
+\cite{cuda}. Python is used only for experiment orchestration and plotting.
+We implement the fitness kernels, work assignment, scratch-memory layout, and
+synchronization ourselves. CUDA allocation/transfer APIs and OpenMP directives
+provide the execution infrastructure; no pre-parallelized GA or trajectory
+optimization library supplies our core computation.
+
+Our first optimization will compare the current candidate-major scratch layout
+against a sample-major layout that can coalesce accesses across neighboring
+threads. A warp-per-candidate design is a further experiment: geometry and local
+curvature can be parallelized, but speed propagation still needs ordered work.
+We will measure whether its extra synchronization is justified. GPU-resident
+selection and mutation are optional extensions if CPU evolution becomes dominant.
+
+% ==================================================
+% Evaluation Methodology and Current Evidence
+% ==================================================
+\section{Evaluation Methodology and Current Evidence}
+
+\subsection{Correctness and Experimental Controls}
+
+All main comparisons run on the same host: an AMD Ryzen Threadripper 9960X
+(24 cores, 48 hardware threads), RTX 5090 (32 GB), NVIDIA driver 595.84,
+GCC 13.3, and CUDA 13.1 targeting \texttt{sm\_120}.
+Current tests check a circular track against an analytical lap-time formula,
+boundary penalties, exact OpenMP/serial agreement, acceleration and braking
+constraints including the loop seam, and sweep convergence over 73 random paths.
+CUDA agrees with the CPU over 31 candidates with maximum relative fitness error
+below $3\times10^{-7}$ over tested sample counts from 128 to 4,096;
+Compute Sanitizer reports zero memory errors in the tested configurations.
+Track geometry, spline evaluation, and
+curvature use double precision to avoid cancellation at dense sampling; speed
+propagation and chromosome storage use single precision.
+
+Boundary checks apply at every sampled point, including interpolated offsets;
+they are not a proof of continuous-curve containment. We re-evaluate final
+chromosomes at 1,024 and 4,096 samples and check speed constraints again.
+Future public-track experiments will require arc-length resampling, documented
+data provenance, and checks of the track's normal-coordinate corridor.
+
+\subsection{Preliminary Measurements}
+
+We completed 108 configurations. Population sizes are 64, 512, 2,048, and 8,192;
+path resolutions are 128, 256, and 1,024 samples. We use three seeds and three
+backends. Each configuration uses one warm-up and seven
+timed evaluations of an unchanged population. Configuration order is randomized;
+OpenMP uses 24 threads bound to cores. Figure~\ref{fig:timing} shows medians
+across the three run medians, with min--max ranges.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figures/evaluation.pdf}
+    \caption{Measured batch evaluation at 256 samples. Times include transfers and
+    synchronization but exclude backend initialization. Ranges cover three seeds.}
+    \Description{Logarithmic population-size versus evaluation-time curves for
+    serial CPU, 24-thread OpenMP, and CUDA.}
+    \label{fig:timing}
+\end{figure}
+
+At $P=2048,N=256$, serial, OpenMP, and CUDA batch times are
+\SerialBatch, \OmpBatch, and \CudaBatch~ms, respectively.
+CUDA's measured evaluation speedup over serial is \CudaSpeedup$\times$.
+This does not imply the same complete-search speedup: for $P=1024,N=256$
+and 60 generations, median GA times including initialization are
+\SerialGA~ms (serial), \OmpGA~ms (OpenMP), and \CudaGA~ms (CUDA).
+At this smaller population, CUDA evaluation itself is also slower than OpenMP;
+initialization further increases total time. We will measure warm repeated searches
+and cold single searches separately.
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=.97\textwidth]{figures/racing.pdf}
+    \caption{Preliminary procedural-track demonstration with 1,024 candidates and
+    60 generations: seed-42 CUDA path (left) and three CUDA convergence histories
+    (right). Lap times are estimates under the simplified model.}
+    \Description{A closed circuit with boundaries, centerline, and GA path next to
+    three curves of best estimated lap time versus generation.}
+\end{figure*}
+
+Nine GA runs cover three seeds per backend. Serial and OpenMP reproduce identical
+results for each seed; small CPU/GPU rounding differences change selection and
+later search trajectories. Thus, equal final chromosomes are not required.
+All nine final paths pass the 4,096-sample checks. The present evidence is limited
+to one procedural track and three seeds; it establishes feasibility rather than
+general performance or physical accuracy.
+
+\subsection{Planned Final Study and Expected Results}
+
+We will extend the study to at least three track geometries and ten random seeds,
+vary $K\in\{20,32,40\}$, and sweep OpenMP threads from 1 to 24.
+We will report speedup, OpenMP efficiency, throughput, per-stage time,
+transfer volume, scratch-memory demand, and the distribution of candidate
+work when early stopping is introduced. Fixed-sweep work is currently uniform.
+Profiler measurements will examine occupancy and memory access behavior.
+
+Performance comparisons will fix the population and evaluation budget; quality
+comparisons will use both equal evaluation counts and equal wall-clock budgets.
+We will log cumulative search time, re-score winners with the same dense CPU
+model, and report feasibility rate and median/spread of best lap time. Centerline
+and random search provide quality baselines; public reference trajectories will
+be re-scored under our model rather than compared through incompatible lap times.
+
+We expect larger populations to amortize launch and transfer overhead. We also
+expect CPU evolution and ordered speed propagation to limit total speedup.
+The deliverable is a measured operating-region comparison, including cases where
+multicore CPU execution is preferable. No fixed final speedup or global-optimality
+guarantee is assumed.
+
+% ==================================================
+% Related Work
+% ==================================================
+\section{Related Work}
+
+Klap{\'a}lek et al.\ use a GA with approximate homeomorphism to optimize racing
+lines \cite{klapalek2021}. This supports the application choice; our encoding is
+a simpler lateral-offset spline, and our research focuses on execution and
+data-layout costs rather than reproducing their geometric method.
+Cant{\'u}-Paz surveys global, fine-grained, and multiple-population parallel GAs
+\cite{cantupaz1998}. Our required implementation uses global fitness evaluation
+with a single population, keeping search operators comparable across backends.
+
+The TUM repository provides shortest-path, minimum-curvature, and minimum-time
+methods \cite{tum}. It currently serves only as a methodological reference; none
+of its code, track data, or solutions is used in our preliminary experiments.
+Next, we plan to import its public track data with attribution and evaluate
+reference trajectories under our own model. Any external solver will be labeled
+as a comparison baseline, separate from our independently implemented GA and
+parallel evaluators.
+
+% ==================================================
+% Timetable and Team Responsibilities
+% ==================================================
+\section{Timetable and Team Responsibilities}
+\begin{table}[h]
+\begin{tabular}{p{.25\columnwidth}p{.75\columnwidth}}
+\toprule
+Dates (2026) & Deliverable \\
+\midrule
+Oct.\ 23--Oct.\ 29 & Validate prototype; finalize and submit proposal. \\
+Oct.\ 30--Nov.\ 12 & Public-track import; model and sampling tests. \\
+Nov.\ 13--Nov.\ 26 & Memory-layout comparison; CPU scaling and profiling. \\
+Nov.\ 27--Dec.\ 10 & Multi-track, multi-seed experiments; quality curves. \\
+Dec.\ 11--Dec.\ 20 & Analyze bottlenecks; figures and presentation rehearsal. \\
+Dec.\ 21--Dec.\ 28 & Reproducibility checks; final report and source submission. \\
+\bottomrule
+\end{tabular}
+\caption{Milestones through the course deadlines.}
+\label{tab:schedule}
+\end{table}
+
+Proposed responsibilities are: Member 1, track/model validation and datasets;
+Member 2, GA, CPU/OpenMP baselines, and correctness; Member 3, CUDA kernels,
+profiling, and benchmarks. All members integrate, analyze results, and write
+the report. Final assignments await the team's confirmation.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

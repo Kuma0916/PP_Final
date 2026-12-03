@@ -1,0 +1,17 @@
+{
+  "scale": "0.9929654698",
+  "lap_seconds": "77.28237857",
+  "fitness": "77.28231049",
+  "boundary_excess_m": "0",
+  "repair_ms": "2.979795",
+  "group": "traffic",
+  "track": "modena_2019",
+  "population": 8192,
+  "samples": 256,
+  "controls": 32,
+  "mode": "resident",
+  "seed": 91,
+  "name": "traffic_modena_2019_p8192_n256_k32_resident_s91",
+  "search_ms": "107.897637",
+  "evaluated": "663552"
+}

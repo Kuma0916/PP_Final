@@ -1,0 +1,1 @@
+{"backend": "omp", "best_fitness": "70.60183", "generations": "403", "population": "1024", "total_evaluation_ms": "361.30478", "ga_wall_ms": "500.71141", "evaluated": "413696", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_modena_2019_s17_omp", "track": "modena_2019", "seed": 17, "mode": "budget"}

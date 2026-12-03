@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "8192", "controls": "32", "samples": "256", "repetitions": "7", "median_total_ms": "69.1880", "checksum": "100808699.0778", "track": "berlin_2018", "seed": 91, "threads": 24, "adaptive": 1, "group": "ablation", "raw": "results/final_20261128/timings/ablation_berlin_2018_p8192_n256_s91_cpu_t24_a1.timings.csv"}

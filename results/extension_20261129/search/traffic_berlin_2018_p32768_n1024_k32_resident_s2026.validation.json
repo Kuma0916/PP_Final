@@ -1,0 +1,15 @@
+{
+  "samples": 1024,
+  "fitness": "99.04903412",
+  "lap_seconds": "99.04902804",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0003385543823",
+  "brake_excess_v2": "0.0003480911255",
+  "group": "traffic",
+  "track": "berlin_2018",
+  "population": 32768,
+  "controls": 32,
+  "mode": "resident",
+  "seed": 2026,
+  "name": "traffic_berlin_2018_p32768_n1024_k32_resident_s2026"
+}

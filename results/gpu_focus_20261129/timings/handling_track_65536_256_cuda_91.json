@@ -1,0 +1,1 @@
+{"backend": "cuda", "population": "65536", "controls": "32", "samples": "256", "repetitions": "7", "median_total_ms": "5.5935", "mean_h2d_ms": "0.6206", "mean_kernel_ms": "4.9290", "mean_d2h_ms": "0.0432", "checksum": "2462294.6456", "track": "handling_track", "seed": 91, "raw": "results/gpu_focus_20261129/timings/handling_track_65536_256_cuda_91.timings.csv"}

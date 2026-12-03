@@ -1,0 +1,27 @@
+{
+  "upstream": "https://github.com/TUMFTM/global_racetrajectory_optimization",
+  "commit": "a9995e2f5407f22eb7fb9dceac2b71a35276bb41",
+  "retrieved": "2026-11-28",
+  "files": [
+    {
+      "name": "berlin_2018.csv",
+      "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv",
+      "sha256": "a680e8e94cde7c3e91abaf2b1613c45a9d490e798d8b171dc80619c56a35c5c2"
+    },
+    {
+      "name": "handling_track.csv",
+      "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/handling_track.csv",
+      "sha256": "e801b1a71b4701a9ad1fca8bf42f48cb4b0ab25317681eefef03820b75a02162"
+    },
+    {
+      "name": "modena_2019.csv",
+      "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/modena_2019.csv",
+      "sha256": "8ee3632c333d22c0f9bc6f881007c52acc167c34908bfa53bb43f2c360a26f9a"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/LICENSE",
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    }
+  ]
+}

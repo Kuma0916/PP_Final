@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "8192", "controls": "32", "samples": "256", "repetitions": "7", "median_total_ms": "135.4970", "checksum": "721146868.0665", "track": "modena_2019", "seed": 17, "threads": 24, "adaptive": 0, "group": "ablation", "raw": "results/final_20261128/timings/ablation_modena_2019_p8192_n256_s17_cpu_t24_a0.timings.csv"}

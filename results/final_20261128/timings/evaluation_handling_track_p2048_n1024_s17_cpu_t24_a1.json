@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "2048", "controls": "32", "samples": "1024", "repetitions": "7", "median_total_ms": "69.8760", "checksum": "79214.0194", "track": "handling_track", "seed": 17, "threads": 24, "adaptive": 1, "group": "evaluation", "raw": "results/final_20261128/timings/evaluation_handling_track_p2048_n1024_s17_cpu_t24_a1.timings.csv"}

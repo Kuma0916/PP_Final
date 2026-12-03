@@ -1,0 +1,1 @@
+NATIVE_RESIDENT_RESOLUTION_PASS searches=27 uniform_32768_grid_deliveries=27

@@ -1,0 +1,1 @@
+{"backend": "cpu", "population": "2048", "controls": "32", "samples": "256", "repetitions": "7", "median_total_ms": "17.3531", "checksum": "24744003.4264", "track": "berlin_2018", "seed": 42, "threads": 24, "adaptive": 1, "group": "evaluation", "raw": "results/final_20261128/timings/evaluation_berlin_2018_p2048_n256_s42_cpu_t24_a1.timings.csv"}

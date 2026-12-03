@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "34.25855255",
+  "lap_seconds": "34.25856647",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "9.155273438e-05",
+  "brake_excess_v2": "9.107589722e-05",
+  "group": "dense-performance",
+  "track": "handling_track",
+  "population": 32768,
+  "controls": 32,
+  "mode": "cuda-resident",
+  "seed": 17,
+  "name": "dense-performance_handling_track_p32768_n4096_k32_cuda-resident_s17"
+}

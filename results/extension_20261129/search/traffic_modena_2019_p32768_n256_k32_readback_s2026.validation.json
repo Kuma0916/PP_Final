@@ -1,0 +1,15 @@
+{
+  "samples": 256,
+  "fitness": "76.98602295",
+  "lap_seconds": "76.9860726",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0003652572632",
+  "brake_excess_v2": "0.0003490447998",
+  "group": "traffic",
+  "track": "modena_2019",
+  "population": 32768,
+  "controls": 32,
+  "mode": "readback",
+  "seed": 2026,
+  "name": "traffic_modena_2019_p32768_n256_k32_readback_s2026"
+}

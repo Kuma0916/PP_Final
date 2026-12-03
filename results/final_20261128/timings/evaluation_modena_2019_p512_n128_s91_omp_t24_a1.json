@@ -1,0 +1,1 @@
+{"backend": "omp", "population": "512", "controls": "32", "samples": "128", "repetitions": "7", "median_total_ms": "0.1324", "checksum": "22629859.0240", "track": "modena_2019", "seed": 91, "threads": 24, "adaptive": 1, "group": "evaluation", "raw": "results/final_20261128/timings/evaluation_modena_2019_p512_n128_s91_omp_t24_a1.timings.csv"}

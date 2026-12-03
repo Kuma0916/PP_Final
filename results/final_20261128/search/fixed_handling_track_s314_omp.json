@@ -1,0 +1,1 @@
+{"backend": "omp", "best_fitness": "31.93162", "generations": "80", "population": "1024", "total_evaluation_ms": "77.08220", "ga_wall_ms": "105.39079", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_handling_track_s314_omp", "track": "handling_track", "seed": 314, "mode": "fixed"}

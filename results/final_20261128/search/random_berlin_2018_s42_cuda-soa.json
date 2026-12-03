@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "75.84881", "generations": "80", "population": "1024", "total_evaluation_ms": "225.89722", "ga_wall_ms": "379.08579", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/random_berlin_2018_s42_cuda-soa", "track": "berlin_2018", "seed": 42, "mode": "random"}

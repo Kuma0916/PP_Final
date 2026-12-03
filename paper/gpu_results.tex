@@ -1,0 +1,105 @@
+% !TEX root = final.tex
+\section{GPU Performance and Systems Ablations}
+\subsection{Complete Search with the Corrected Dense Model}
+Figure~\ref{fig:dense-speed} and Table~\ref{tab:dense-extension} compare cold
+complete optimizers using the corrected $N=8192$ objective. At $P=32768$,
+resident CUDA achieves \SmoothSpeedupRange{} times speedup over OpenMP-24,
+with the same 1,343,488 evaluated candidates per run. At $P=8192$, the
+corresponding range is \SmoothSmallRange{} times. Setup, complete evolution,
+and final controls retrieval remain inside these measurements. The timing
+benefit therefore extends to the resolution used for the refined route
+study, rather than only accelerating a cheap surrogate.
+
+\input{figures/smooth_performance}
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Corrected dense-model cold speedup over OpenMP-24,
+$N=8192,G=40$: median paired ratio [95\% bootstrap interval].}
+\label{tab:dense-extension}
+\begin{tabular}{lll}\toprule
+Track & $P=8192$ & $P=32768$\\\midrule
+\DenseExtensionRows\bottomrule
+\end{tabular}
+\end{table}
+
+These three-seed intervals describe repeated runs on the tested host, not
+broad hardware generalization. Increasing population supplies more independent
+blocks: 64 at $P=8192$, 256 at 32,768. It also increases memory use. At
+$P=32768,N=8192$, trajectory scratch alone is 6 GiB, before populations and
+reduction storage. A larger workload is always compared against OpenMP
+doing that same work, so extra search evaluations do not create the speedup.
+
+An independent RTX 5070 Ti replication adds 18 corrected-model searches
+with the same three paired seeds. At $P=32768$, cold time is 7.14--7.16 s,
+or $2.16$--$2.23\times$ over OpenMP; at $P=8192$, speedup is
+$1.84$--$1.89\times$. Each run uses one selected card. This reproduces the
+direction of the benefit while showing that the RTX 5090's absolute result
+does not transfer unchanged to a smaller card of the same generation.
+
+\subsection{What Does Population Residency Remove?}
+The earlier matched fitness-only/resident comparison at $P=32768,N=1024,G=80$
+gave an additional $1.40$--$1.44\times$ cold gain and $1.49$--$1.50\times$
+warm gain from residency. That joint change moves both evolution and bulk
+communication off the host. The controlled traffic experiment isolates the
+second mechanism without changing the genetic operators.
+
+All 60 triplets have exactly equal 81-value best-fitness histories and final
+controls. At $P=32768$, a population is 4 MiB: repeated downloads add 324 MiB,
+and unchanged round trips add 648 MiB. Host buffers are preallocated.
+Figure~\ref{fig:traffic} shows the extra full-loop time. At $N=256$, download
+overhead is 9.61\% and 14.49\% for the two populations; round trips add 19.88\%
+and 29.88\%. At $N=1024$, those costs fall to 2.13--3.52\% and 4.58--7.42\%.
+Thus the relative cost of traffic is larger when each path is cheaper.
+
+\input{figures/extension_traffic}
+
+For $P=32768,N=1024$, the measured extra copy intervals sum to roughly
+27.8 ms for downloads and 49.8 ms for round trips, compared with a 773 ms
+resident loop. The round-trip intervention transfers more than the real
+fitness-only path; its cost is not an exact decomposition of the joint
+$1.4\times$ residency gain. The measurements support retaining populations
+on device, while also showing that host evolution and other execution
+overheads cannot be ignored. They are systems evidence under the archived
+reference, not quality claims about its unstable dense objective.
+
+\subsection{Operating Boundary and Supporting Evidence}
+Small-workload CPU wins remain in the artifact. The original-reference
+ten-seed population matrix, summarized in Table~\ref{tab:boundary}, uses
+$N=1024,G=80$ and both timing scopes. At population 1,024, even initialized
+resident execution loses to OpenMP. Its cold speedup over serial is
+$4.30$--$4.82\times$ in three-seed references, illustrating why serial-only
+comparisons can hide a strong multicore competitor.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Archived original-reference operating boundary. Ranges span three
+track medians of paired resident/OMP comparisons, ten seeds each.
+These model/protocol-specific ranges are not corrected-model lap results.}
+\label{tab:boundary}
+\begin{tabular}{rrr}\toprule
+Population & Cold speedup & Warm speedup\\\midrule
+1,024 & 0.22--0.23 & 0.28--0.29\\
+8,192 & 1.61--1.67 & 2.08--2.14\\
+32,768 & 4.10--4.28 & 4.88--5.03\\\bottomrule
+\end{tabular}
+\end{table}
+
+Other separately archived checks explain the implementation choices.
+OpenMP evaluation scaling at 24 threads is $19.4$--$22.5\times$ over one
+thread, or 81--94\% efficiency. Convergence stopping improves all tested
+backends by $1.94$--$2.30\times$ relative to fixed sweep counts.
+Sample-major scratch gives no consistent gain; prior profiling found
+more registers (54 versus 50) and low achieved occupancy. The final design
+therefore keeps candidate-major scratch rather than assuming coalescing is
+sufficient. These earlier data are not pooled with corrected-model timings.
+
+\subsection{Correctness and Reproduction}
+The new reference preserves raw left/right widths and passes the cross-grid
+property checks. Shared breeding and reduction edge cases pass; earlier
+resident memcheck/racecheck report zero errors/hazards, and the independent
+experiment-driver memcheck also reports zero errors. All corrected search-grid
+deliveries and finer-grid checks are retained, including any failures.
+Full raw histories, controls, repair scales, model flags, source snapshots,
+and deterministic analysis scripts support review of both the performance
+claim and the model correction.

@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "72.89595795",
+  "lap_seconds": "72.89582663",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0003643035889",
+  "brake_excess_v2": "0.0006418228149",
+  "group": "dense-performance",
+  "track": "modena_2019",
+  "population": 32768,
+  "controls": 32,
+  "mode": "cuda-resident",
+  "seed": 91,
+  "name": "dense-performance_modena_2019_p32768_n4096_k32_cuda-resident_s91"
+}

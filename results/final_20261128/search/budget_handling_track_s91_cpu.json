@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "32.37762", "generations": "28", "population": "1024", "total_evaluation_ms": "499.83663", "ga_wall_ms": "505.22826", "evaluated": "29696", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_handling_track_s91_cpu", "track": "handling_track", "seed": 91, "mode": "budget"}

@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "74.355897",
+  "fitness": "74.35582733",
+  "boundary_excess_m": "0",
+  "repair_ms": "3.942974",
+  "group": "dense-performance",
+  "track": "modena_2019",
+  "population": 32768,
+  "controls": 32,
+  "mode": "cuda-resident",
+  "seed": 91,
+  "generations": 40,
+  "name": "dense-performance_modena_2019_p32768_k32_cuda-resident_s91_g40",
+  "samples": 8192,
+  "evaluated": "1343488"
+}

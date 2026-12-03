@@ -1,0 +1,15 @@
+{
+  "samples": 1024,
+  "fitness": "34.77682114",
+  "lap_seconds": "34.77679057",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "8.976459503e-05",
+  "brake_excess_v2": "9.107589722e-05",
+  "group": "traffic",
+  "track": "handling_track",
+  "population": 8192,
+  "controls": 32,
+  "mode": "readback",
+  "seed": 17,
+  "name": "traffic_handling_track_p8192_n1024_k32_readback_s17"
+}

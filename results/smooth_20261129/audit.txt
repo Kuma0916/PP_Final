@@ -1,0 +1,4 @@
+SMOOTH_AUDIT_PASS searches=216 paired_operator_starts=30 independent_search_grid_paths=216 higher_grid_checks=432
+HIGH_GRID 16384 feasible 211 / 216
+HIGH_GRID 32768 feasible 210 / 216
+FINAL_CORRECTED_DELIVERIES_PASS total=264 common_grid=32768

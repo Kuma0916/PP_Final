@@ -1,0 +1,1 @@
+{"backend": "cuda", "best_fitness": "31.95188", "generations": "80", "population": "1024", "total_evaluation_ms": "212.34606", "ga_wall_ms": "381.14478", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_handling_track_s2718_cuda", "track": "handling_track", "seed": 2718, "mode": "fixed"}

@@ -1,0 +1,1 @@
+{"backend": "omp", "population": "8192", "controls": "32", "samples": "512", "repetitions": "7", "median_total_ms": "139.2970", "checksum": "312015.1701", "track": "handling_track", "seed": 91, "threads": 1, "adaptive": 1, "group": "scaling", "raw": "results/final_20261128/timings/scaling_handling_track_p8192_n512_s91_omp_t1_a1.timings.csv"}

@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "74.52976", "generations": "80", "population": "1024", "total_evaluation_ms": "1382.91229", "ga_wall_ms": "1399.63669", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_berlin_2018_s2718_cpu", "track": "berlin_2018", "seed": 2718, "mode": "fixed"}

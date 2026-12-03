@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "71.07745", "generations": "29", "population": "1024", "total_evaluation_ms": "502.39787", "ga_wall_ms": "509.47600", "evaluated": "30720", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_modena_2019_s17_cpu", "track": "modena_2019", "seed": 17, "mode": "budget"}

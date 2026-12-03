@@ -1,0 +1,15 @@
+{
+  "samples": 4096,
+  "fitness": "72.88298798",
+  "lap_seconds": "72.88284232",
+  "boundary_excess_m": "0",
+  "accel_excess_v2": "0.0006818771362",
+  "brake_excess_v2": "0.0003852844238",
+  "group": "operators",
+  "track": "modena_2019",
+  "population": 8192,
+  "controls": 32,
+  "mode": "crossover",
+  "seed": 17,
+  "name": "operators_modena_2019_p8192_n4096_k32_crossover_s17"
+}

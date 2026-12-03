@@ -1,0 +1,1 @@
+{"backend": "cuda-soa", "best_fitness": "74.50572", "generations": "116", "population": "1024", "total_evaluation_ms": "325.97704", "ga_wall_ms": "500.24094", "evaluated": "119808", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_berlin_2018_s42_cuda-soa", "track": "berlin_2018", "seed": 42, "mode": "budget"}

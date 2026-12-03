@@ -1,0 +1,71 @@
+# Generated documents are built locally or by Overleaf.
+*.pdf
+
+# PDF figures are source assets required by the final report and proposal.
+!/figures/geometry_resolution.pdf
+!/figures/resident_pipeline.pdf
+!/figures/smooth_performance.pdf
+!/figures/extension_traffic.pdf
+!/figures/extension_operators.pdf
+!/figures/extension_racing_line.pdf
+!/figures/extension_speed_gain.pdf
+!/proposal/figures/architecture.pdf
+!/proposal/figures/evaluation.pdf
+!/proposal/figures/racing.pdf
+
+# LaTeX / BibTeX / latexmk intermediate files.
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.run.xml
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.dvi
+*.idx
+*.ilg
+*.ind
+_minted*/
+
+# Raster previews duplicate the PDF figures; they are not used by the TeX.
+/figures/*.png
+/proposal/figures/*.png
+preview-*.png
+
+# Historical report fragments, proposal evidence and unused ACM examples.
+/measurements.tex
+/results.tex
+/proposal/data/
+/proposal/README.txt
+/proposal/sigconf.tex
+/proposal/sample-base.bib
+/proposal/software.bib
+/proposal/acmauthoryear.bbx
+/proposal/acmauthoryear.cbx
+/proposal/acmdatamodel.dbx
+/proposal/acmnumeric.bbx
+/proposal/acmnumeric.cbx
+
+# Local editor state, caches, backups and exported archives.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.swp
+*.swo
+*.bak
+*~
+*.zip

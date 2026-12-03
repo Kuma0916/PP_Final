@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "74.34734197",
+  "fitness": "74.3474884",
+  "boundary_excess_m": "0",
+  "repair_ms": "3.934757",
+  "group": "dense-performance",
+  "track": "modena_2019",
+  "population": 32768,
+  "controls": 32,
+  "mode": "omp",
+  "seed": 42,
+  "generations": 40,
+  "name": "dense-performance_modena_2019_p32768_k32_omp_s42_g40",
+  "samples": 8192,
+  "evaluated": "1343488"
+}

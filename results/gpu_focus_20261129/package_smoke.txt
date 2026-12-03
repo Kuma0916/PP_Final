@@ -1,0 +1,23 @@
+$ make cpu cuda repair test-resident NVCC=/usr/local/cuda/bin/nvcc
+mkdir -p build
+g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -fopenmp -Iinclude src/main.cpp src/model.cpp src/track.cpp src/cuda_stub.cpp -o build/racing_ga
+/usr/local/cuda/bin/nvcc -O3 -std=c++17 -lineinfo -Xcompiler=-fopenmp -gencode arch=compute_120,code=sm_120 -Iinclude src/main.cpp src/model.cpp src/track.cpp src/cuda_evaluator.cu -o build/racing_ga_cuda
+g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -fopenmp -Iinclude src/repair.cpp src/model.cpp src/track.cpp -o build/repair
+/usr/local/cuda/bin/nvcc -O3 -std=c++17 -lineinfo -Xcompiler=-fopenmp -gencode arch=compute_120,code=sm_120 -Iinclude tests/resident_test.cpp src/model.cpp src/track.cpp src/cuda_evaluator.cu -o build/resident_test
+./build/resident_test
+RESIDENT_TEST_PASS count=31 error=1.63913e-07
+RESIDENT_TEST_PASS count=257 error=1.49012e-07
+RESIDENT_TEST_PASS count=1025 error=1.78814e-07
+RESIDENT_TEST_PASS count=65537 error=2.98023e-07
+$ ./build/racing_ga_cuda --self-test --backend cuda-resident --adaptive --track data/tracks/handling_track.csv --samples 1024
+CUDA comparison max_relative_error=2.02743e-07
+RESIDENT_BREED_PASS max_abs_error=1.19209e-07
+SELF_TEST_PASS backend=cuda-resident centerline_fitness=34.7833 invalid_fitness=1.86628e+06
+SWEEPS min=2 max=3
+$ ./build/racing_ga_cuda --backend cuda-resident --adaptive --track data/tracks/handling_track.csv --population 8192 --samples 1024 --generations 2 --seed 42 --output-prefix results/release_smoke/resident
+RESULT backend=cuda-resident best_fitness=34.27301 generations=2 population=8192 total_evaluation_ms=17.43568 ga_wall_ms=143.47357 cold_wall_ms=143.47359 setup_ms=126.01227 warm=0 shared_evolution=1 evaluated=24576 output_prefix=results/release_smoke/resident
+$ ./build/repair data/tracks/handling_track.csv results/release_smoke/resident.controls.csv results/release_smoke/repaired
+REPAIR scale=1 lap_seconds=36.42204649 fitness=36.42198944 boundary_excess_m=0 repair_ms=1.791856
+$ ./build/racing_ga --track data/tracks/handling_track.csv --validate-controls results/release_smoke/repaired.controls.csv --samples 4096 --passes 64
+VALIDATION samples=4096 fitness=36.42198944 lap_seconds=36.42204649 boundary_excess_m=0 accel_excess_v2=9.107589722e-05 brake_excess_v2=9.107589722e-05
+EXTRACTED_PACKAGE_BUILD_AND_GPU1_SMOKE_PASS

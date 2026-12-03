@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "99.24743608",
+  "fitness": "99.24746704",
+  "boundary_excess_m": "0",
+  "repair_ms": "2.476018",
+  "group": "traffic",
+  "track": "berlin_2018",
+  "population": 8192,
+  "samples": 1024,
+  "controls": 32,
+  "mode": "readback",
+  "seed": 91,
+  "name": "traffic_berlin_2018_p8192_n1024_k32_readback_s91",
+  "search_ms": "462.362282",
+  "evaluated": "663552"
+}

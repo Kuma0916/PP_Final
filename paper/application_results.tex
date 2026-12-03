@@ -1,0 +1,161 @@
+% !TEX root = final.tex
+\section{Racing-Line Quality and Search Design}
+\subsection{Do Both Genetic Operators Help?}
+Figure~\ref{fig:operators} compares delivered quality after 663,552
+search fitness evaluations per run. All modes use the same dense objective and
+initial populations, so this tests search behavior rather than GPU speed.
+The random baseline also retains the current best, preventing an apparent
+GA advantage caused only by forgetting good candidates.
+
+\input{figures/extension_operators}
+
+Full GA improves the final dense centerline by 1.53\%, 5.22\%, and 1.84\%
+on Berlin, Handling, and Modena. Random search gives 0\%, 1.12\%, and 0\%:
+the centerline remains its best on two tracks despite the same evaluation
+budget. Thus useful search structure matters beyond simply evaluating many
+independent random paths.
+
+The complete operator combination is not uniformly best. Mutation-only
+improves paired lap times over full GA by medians of 0.009, 0.080, and
+0.027 s; all three bootstrap intervals exclude zero. On Handling, disabling
+additive mutation instead makes laps 0.192 s worse [0.183, 0.204], while
+Berlin's crossover-only variant slightly improves full GA. These results
+reject a blanket claim that crossover and mutation always reinforce each
+other under these default settings. Selection pressure, gene mixing, and
+mutation scale remain algorithmic tuning choices; hardware acceleration
+does not itself guarantee their quality. The GPU comparison keeps operators
+matched rather than choosing a favorable operator only for the GPU.
+
+\subsection{Control Resolution and the Validation Grid}
+Changing $K$ changes the representation, not the number of evaluated paths.
+With fewer knots, the spline has fewer ways to shape corner entry and exit.
+Additional knots offer local freedom, but the same budget must search a
+larger space, and sharper curvature changes can make resolution sensitivity
+more important. Table~\ref{tab:encoding} measures this tradeoff without
+changing the $N=8192$ search grid or the expected two mutated genes per child.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Full-GA encoding ablation: median delivered lap improvement (\%)
+over centerline at the 32,768-point delivery grid, ten seeds per cell. All cells use
+663,552 evaluations; control count alone changes.}
+\label{tab:encoding}
+\begin{tabular}{lrrr}\toprule
+Track & $K=16$ & $K=32$ & $K=64$\\\midrule
+\EncodingRows\bottomrule
+\end{tabular}
+\end{table}
+
+Encoding refinement is also non-monotonic. Moving from 32 to 64 controls
+raises improvement from 1.53\% to 2.44\% on Berlin and 1.84\% to 2.13\% on
+Modena, but drops Handling from 5.22\% to 1.74\%. More controls provide
+local freedom while increasing search dimension and reducing the per-gene
+mutation probability at fixed expected mutation count. The equal-budget
+comparison alone cannot identify representation bias versus incomplete
+convergence, so it should not be interpreted as evidence that more knots
+are intrinsically worse.
+
+An exploratory follow-up extends Handling's $K=64$ searches to 320
+generations for seeds 17, 42, and 91. Their first 81 best-score values
+exactly match the original runs, confirming this is an extension of the
+same searches. Final median improvement rises from 1.74\% to 2.41\%,
+but remains below $K=32$ at 80 generations despite roughly four times
+the evaluations. Incomplete convergence contributes, but a longer budget
+alone does not close the gap in this check. A fixed normalized mutation
+step also produces different geometric perturbations when knots are closer;
+the ablation does not establish a universal best control count.
+
+The 8,192-point repairs pass their own grid; 211/216 and 210/216 also pass
+the 16,384/32,768-point checks before final delivery. The six finer-grid
+failures concern boundary excess up to 1.33 mm, not speed-propagation
+constraints. Every method therefore receives the same final 32,768-point
+repair and independent CPU validation. Ten original winners require some
+scaling in that delivery procedure; none is filtered from the quality
+statistics. This distinguishes converged lap estimates from sampled boundary
+feasibility, which remains a separate check.
+The final repair costs a median 14.25 ms (12.48--19.96 ms across these runs),
+recorded separately from search time; its benefit is uniform delivered
+feasibility rather than additional genetic search.
+
+\subsection{What Changes on the Public Track?}
+A different-looking line is not sufficient evidence of useful optimization.
+We therefore inspect position, speed, distance, and segment time together.
+For each track, the representative is the fifth-ranked full-GA $K=32$ run
+of ten at the 8,192-point delivered score. This selection occurs before
+plotting or 16,384-point rescoring. Both its controls and a zero-offset
+centerline are then evaluated by the same CPU model with 64 sweep pairs.
+Table~\ref{tab:routes} reports these individual case studies, not seed medians.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Representative public-track paths, independently re-scored at
+16,384 points. $\Delta L$ is relative path-length change; clearance is the
+minimum distance to a sampled left/right reference-normal boundary.}
+\label{tab:routes}
+\begin{tabular}{lrrrr}\toprule
+Track & Center (s) & GA (s) & $\Delta L$ (\%) & Clearance (m)\\\midrule
+\RouteRows\bottomrule
+\end{tabular}
+\end{table}
+
+\input{figures/extension_racing_line}
+
+Figure~\ref{fig:line} restores the spatial comparison at a readable scale.
+The full lap locates the section, while the zoom makes lateral decisions
+visible rather than overlaying nearly coincident curves on a large circuit
+map. Figure~\ref{fig:profile} checks their consequences. Its horizontal axis
+is common reference-centerline station, so it compares corresponding track
+sections even though the two paths have different traveled distances.
+For segment $i$, define
+\begin{equation}
+\Delta t_i=\frac{2d_i^{\rm center}}{v_i^{\rm center}+v_{i+1}^{\rm center}}
+-\frac{2d_i^{\rm GA}}{v_i^{\rm GA}+v_{i+1}^{\rm GA}}.
+\end{equation}
+The cumulative sum is time saved to that station, and its final value must
+equal the independently computed lap-time difference. This guards against
+interpreting local speed alone as a whole-lap gain.
+
+\input{figures/extension_speed_gain}
+
+For the Handling representative (seed 7), the modeled lap decreases from
+36.837 to 34.910 s, but the route is not faster at every station. Its length
+falls from 622.98 to 582.79 m (6.45\%), while average speed $L/T$ falls
+1.28\%. The shorter distance outweighs the lower mean speed, producing
+5.23\% lower lap time. About 41.4\% of sampled stations incur local time
+loss, visible as decreases in cumulative saving. The illustrated 147--227 m
+section contributes 0.849 s, approximately 44\% of the complete 1.928 s
+gain. A picture of lateral displacement alone would not explain this tradeoff.
+
+The other representatives combine 0.72\%/1.47\% shorter distance with
+0.84\%/0.39\% higher average speed on Berlin/Modena. All three remain
+inside the sampled model corridor; the minimum clearance in these examples
+exceeds the 0.35 m margin. These are individual traceable examples, selected
+by the search-grid rank rule, rather than the best observed runs or a claim
+that every track benefits through the same geometric mechanism.
+
+\subsection{How Much Objective Sampling Is Worthwhile?}
+An additional native-resident check varies only search samples at fixed
+$P=8192,G=80,K=32$, three tracks and three seeds, then applies the same
+32,768-point delivery to all 27 winners. Table~\ref{tab:objective-grid}
+reports final quality; median cold search cost grows from roughly 1.06 s
+at $N=2048$ to 2.00--2.01 s at 4,096 and 3.87 s at 8,192.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Native-resident objective-grid sensitivity: final lap improvement
+(\%) at a common 32,768-point delivery grid. Three seeds per cell;
+each run evaluates the same 663,552 candidates.}
+\label{tab:objective-grid}
+\begin{tabular}{lrrr}\toprule
+Track & $N=2048$ & $N=4096$ & $N=8192$\\\midrule
+\ResolutionRows\bottomrule
+\end{tabular}
+\end{table}
+
+Berlin benefits from 2,048 to 4,096 samples, while Handling and Modena show
+no monotonic gain from further refinement within these three-seed checks.
+Once reference geometry is regularized, larger $N$ is therefore not
+automatically a better use of the search budget. We use 8,192 in the main
+study for the stated grid-accuracy check, not because increasing $N$ creates
+more favorable GPU speedups. Runtime, final quality, and validation cost
+should guide a practical configuration together.

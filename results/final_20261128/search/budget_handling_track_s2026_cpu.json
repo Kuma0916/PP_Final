@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "32.41867", "generations": "24", "population": "1024", "total_evaluation_ms": "503.75646", "ga_wall_ms": "510.86789", "evaluated": "25600", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_handling_track_s2026_cpu", "track": "handling_track", "seed": 2026, "mode": "budget"}

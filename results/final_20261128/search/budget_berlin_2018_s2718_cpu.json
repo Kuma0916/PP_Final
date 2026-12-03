@@ -1,0 +1,1 @@
+{"backend": "cpu", "best_fitness": "74.60835", "generations": "28", "population": "1024", "total_evaluation_ms": "498.50857", "ga_wall_ms": "504.67296", "evaluated": "29696", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/budget_berlin_2018_s2718_cpu", "track": "berlin_2018", "seed": 2718, "mode": "budget"}

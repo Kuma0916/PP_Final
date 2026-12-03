@@ -1,0 +1,1 @@
+{"backend": "omp", "best_fitness": "74.52039", "generations": "80", "population": "1024", "total_evaluation_ms": "77.94321", "ga_wall_ms": "97.06487", "evaluated": "82944", "output_prefix": "/home/pxshao/PP/results/final_20261128/search/fixed_berlin_2018_s42_omp", "track": "berlin_2018", "seed": 42, "mode": "fixed"}

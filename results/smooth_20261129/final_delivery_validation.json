@@ -1,0 +1,1946 @@
+[
+  {
+    "samples": "32768",
+    "fitness": "34.895401",
+    "lap_seconds": "34.89547526",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.41723633",
+    "lap_seconds": "77.41721325",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000719666481",
+    "brake_excess_v2": "0.0003650188446",
+    "name": "operators_berlin_2018_p8192_k64_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62931824",
+    "lap_seconds": "78.62940479",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660917282",
+    "brake_excess_v2": "0.0003657341003",
+    "name": "operators_berlin_2018_p8192_k16_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.61853027",
+    "lap_seconds": "78.61845051",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003654956818",
+    "name": "operators_berlin_2018_p8192_k16_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.21047211",
+    "lap_seconds": "36.21048235",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.18408966",
+    "lap_seconds": "78.18401127",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.91514206",
+    "lap_seconds": "34.91507125",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.1528244",
+    "lap_seconds": "35.15289637",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.05242157",
+    "lap_seconds": "74.0523202",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005680918694",
+    "brake_excess_v2": "0.0006628036499",
+    "name": "operators_modena_2019_p8192_k64_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30903625",
+    "lap_seconds": "74.30904694",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005690455437",
+    "brake_excess_v2": "0.0006633996964",
+    "name": "operators_modena_2019_p8192_k32_crossover_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30138397",
+    "lap_seconds": "74.30151583",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000567138195",
+    "brake_excess_v2": "0.0006619691849",
+    "name": "operators_modena_2019_p8192_k32_crossover_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.3070755",
+    "lap_seconds": "74.30692755",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005711913109",
+    "brake_excess_v2": "0.0006681680679",
+    "name": "operators_modena_2019_p8192_k32_crossover_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.152565",
+    "lap_seconds": "35.15270978",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.134411812e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61626434",
+    "lap_seconds": "74.61640304",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003633499146",
+    "brake_excess_v2": "0.0007076263428",
+    "name": "operators_modena_2019_p8192_k16_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.24495697",
+    "lap_seconds": "74.24497363",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005212426186",
+    "brake_excess_v2": "0.0006442070007",
+    "name": "operators_modena_2019_p8192_k32_mutation_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16145325",
+    "lap_seconds": "78.1613515",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.44533539",
+    "lap_seconds": "77.44533715",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000638127327",
+    "brake_excess_v2": "0.0006401538849",
+    "name": "operators_berlin_2018_p8192_k64_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.10630035",
+    "lap_seconds": "35.10623004",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17008209",
+    "lap_seconds": "78.17024775",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660917282",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15242386",
+    "lap_seconds": "35.15262768",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.147822857e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.27235413",
+    "lap_seconds": "74.27217829",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005603432655",
+    "brake_excess_v2": "0.0006501674652",
+    "name": "operators_modena_2019_p8192_k32_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.90200043",
+    "lap_seconds": "34.90205623",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.143352509e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.39642334",
+    "lap_seconds": "74.39649506",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000561773777",
+    "brake_excess_v2": "0.0006539821625",
+    "name": "dense-performance_modena_2019_p32768_k32_cuda-resident_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.275177",
+    "lap_seconds": "74.27509171",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005676746368",
+    "brake_excess_v2": "0.0006657838821",
+    "name": "operators_modena_2019_p8192_k32_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.07894135",
+    "lap_seconds": "35.07898872",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.146332741e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "dense-performance_handling_track_p8192_k32_cuda-resident_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.40301514",
+    "lap_seconds": "74.40311689",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005643963814",
+    "brake_excess_v2": "0.0006580352783",
+    "name": "dense-performance_modena_2019_p8192_k32_cuda-resident_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.28579712",
+    "lap_seconds": "74.28583895",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005673766136",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_crossover_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.39278412",
+    "lap_seconds": "74.39279324",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005570650101",
+    "brake_excess_v2": "0.0006564855576",
+    "name": "dense-performance_modena_2019_p32768_k32_omp_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.39696503",
+    "lap_seconds": "74.3969356",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005417466164",
+    "brake_excess_v2": "0.0006327629089",
+    "name": "dense-performance_modena_2019_p32768_k32_cuda-resident_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.20587158",
+    "lap_seconds": "78.20591444",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003654956818",
+    "name": "dense-performance_berlin_2018_p32768_k32_cuda-resident_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.82497025",
+    "lap_seconds": "34.82500917",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.146332741e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.6184845",
+    "lap_seconds": "74.61866552",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003632307053",
+    "brake_excess_v2": "0.0007309913635",
+    "name": "operators_modena_2019_p8192_k16_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.167099",
+    "lap_seconds": "78.16717568",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003656744957",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.24977112",
+    "lap_seconds": "74.24980857",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005477666855",
+    "brake_excess_v2": "0.0006351470947",
+    "name": "operators_modena_2019_p8192_k32_mutation_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.18373871",
+    "lap_seconds": "78.18345572",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659725189",
+    "brake_excess_v2": "0.0003652572632",
+    "name": "operators_berlin_2018_p8192_k32_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.91434479",
+    "lap_seconds": "34.91445527",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21443939",
+    "lap_seconds": "78.21458393",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659725189",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "dense-performance_berlin_2018_p32768_k32_cuda-resident_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.41107178",
+    "lap_seconds": "77.41102249",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0007213950157",
+    "brake_excess_v2": "0.0003657341003",
+    "name": "operators_berlin_2018_p8192_k64_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15106583",
+    "lap_seconds": "35.15117081",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.22067261",
+    "lap_seconds": "78.22053082",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003658533096",
+    "name": "dense-performance_berlin_2018_p8192_k32_omp_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.69379425",
+    "lap_seconds": "34.69380855",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.21099472",
+    "lap_seconds": "36.21105459",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17246246",
+    "lap_seconds": "78.17240841",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.0506897",
+    "lap_seconds": "74.05084871",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000559091568",
+    "brake_excess_v2": "0.000648856163",
+    "name": "operators_modena_2019_p8192_k64_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16516113",
+    "lap_seconds": "78.16517158",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003657341003",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.27038574",
+    "lap_seconds": "74.27053358",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005686879158",
+    "brake_excess_v2": "0.0006608963013",
+    "name": "operators_modena_2019_p8192_k32_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.27332306",
+    "lap_seconds": "74.27331609",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005679726601",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.03531647",
+    "lap_seconds": "74.0355876",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005664825439",
+    "brake_excess_v2": "0.0006601810455",
+    "name": "operators_modena_2019_p8192_k64_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.06265259",
+    "lap_seconds": "35.06284051",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.149312973e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "dense-performance_handling_track_p32768_k32_cuda-resident_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30452728",
+    "lap_seconds": "74.30451688",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005662441254",
+    "brake_excess_v2": "0.0006679296494",
+    "name": "operators_modena_2019_p8192_k32_crossover_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.82806396",
+    "lap_seconds": "34.82797241",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.140372276e-05",
+    "brake_excess_v2": "9.13143158e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16825104",
+    "lap_seconds": "78.16813253",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659129143",
+    "brake_excess_v2": "0.0003653764725",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.27986145",
+    "lap_seconds": "36.27987842",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "operators_handling_track_p8192_k32_random_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.27527618",
+    "lap_seconds": "74.27516206",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000565469265",
+    "brake_excess_v2": "0.0006575584412",
+    "name": "operators_modena_2019_p8192_k32_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.4012146",
+    "lap_seconds": "74.40132327",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005654096603",
+    "brake_excess_v2": "0.0006567239761",
+    "name": "dense-performance_modena_2019_p8192_k32_omp_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21611786",
+    "lap_seconds": "78.21619681",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000365793705",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "dense-performance_berlin_2018_p32768_k32_omp_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.49913406",
+    "lap_seconds": "36.49912145",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k32_random_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61083221",
+    "lap_seconds": "74.6106489",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0007227659225",
+    "name": "operators_modena_2019_p8192_k16_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.23524475",
+    "lap_seconds": "74.23517289",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005199313164",
+    "brake_excess_v2": "0.000589966774",
+    "name": "operators_modena_2019_p8192_k32_mutation_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.20439148",
+    "lap_seconds": "78.20472896",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003658533096",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "dense-performance_berlin_2018_p32768_k32_omp_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16379547",
+    "lap_seconds": "78.16385385",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003657341003",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.53058243",
+    "lap_seconds": "36.53050697",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.147822857e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k32_random_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.25193787",
+    "lap_seconds": "74.25166",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0004580616951",
+    "brake_excess_v2": "0.0005073547363",
+    "name": "operators_modena_2019_p8192_k32_mutation_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.18120956",
+    "lap_seconds": "36.18113509",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.134411812e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.17364502",
+    "lap_seconds": "36.17358134",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.122490883e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.09521484",
+    "lap_seconds": "35.09524952",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.137392044e-05",
+    "brake_excess_v2": "9.134411812e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.10694504",
+    "lap_seconds": "35.10688672",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17060852",
+    "lap_seconds": "78.17089149",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.000364780426",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15128708",
+    "lap_seconds": "35.15118733",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.08655548",
+    "lap_seconds": "35.08644313",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.147822857e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "dense-performance_handling_track_p8192_k32_cuda-resident_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.46300888",
+    "lap_seconds": "36.46304148",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.134411812e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k32_random_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.9156456",
+    "lap_seconds": "34.91565651",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.24877167",
+    "lap_seconds": "36.24875997",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.13888216e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k32_random_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.4553833",
+    "lap_seconds": "77.45535289",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0006224513054",
+    "brake_excess_v2": "0.0006157159805",
+    "name": "operators_berlin_2018_p8192_k64_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.4562912",
+    "lap_seconds": "77.45672326",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005448460579",
+    "brake_excess_v2": "0.0004931688309",
+    "name": "operators_berlin_2018_p8192_k64_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.84727097",
+    "lap_seconds": "34.84741464",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.125471115e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.03025818",
+    "lap_seconds": "36.03029078",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k32_random_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.08008575",
+    "lap_seconds": "35.08003502",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "dense-performance_handling_track_p32768_k32_omp_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62565613",
+    "lap_seconds": "78.62547731",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k16_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.15801239",
+    "lap_seconds": "78.15799136",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660917282",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.26863861",
+    "lap_seconds": "74.26851676",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005657672882",
+    "brake_excess_v2": "0.0006512403488",
+    "name": "operators_modena_2019_p8192_k32_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30770874",
+    "lap_seconds": "74.30786928",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005666017532",
+    "brake_excess_v2": "0.0006668567657",
+    "name": "operators_modena_2019_p8192_k32_crossover_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.41037369",
+    "lap_seconds": "36.41040511",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "operators_handling_track_p8192_k32_random_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17222595",
+    "lap_seconds": "78.17237151",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000365793705",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.24869537",
+    "lap_seconds": "74.2487085",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005620718002",
+    "brake_excess_v2": "0.0006740093231",
+    "name": "operators_modena_2019_p8192_k32_mutation_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21897888",
+    "lap_seconds": "78.21895117",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003652572632",
+    "name": "dense-performance_berlin_2018_p8192_k32_cuda-resident_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.63484955",
+    "lap_seconds": "78.63470569",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k16_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.40200043",
+    "lap_seconds": "74.40198848",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005702972412",
+    "brake_excess_v2": "0.0006674528122",
+    "name": "dense-performance_modena_2019_p32768_k32_cuda-resident_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15256119",
+    "lap_seconds": "35.15256972",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.143352509e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.09753418",
+    "lap_seconds": "35.09750563",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.144842625e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.20296478",
+    "lap_seconds": "78.20302427",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003658533096",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "dense-performance_berlin_2018_p32768_k32_cuda-resident_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62548065",
+    "lap_seconds": "78.62535921",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000365793705",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k16_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.43683624",
+    "lap_seconds": "77.43687589",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0006238222122",
+    "brake_excess_v2": "0.0006191730499",
+    "name": "operators_berlin_2018_p8192_k64_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.20619202",
+    "lap_seconds": "36.20610251",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.137392044e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.90894318",
+    "lap_seconds": "34.90885435",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.91332626",
+    "lap_seconds": "34.91320399",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.144842625e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15264893",
+    "lap_seconds": "35.15262731",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.140372276e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.07146454",
+    "lap_seconds": "35.07154887",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "dense-performance_handling_track_p32768_k32_cuda-resident_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.26992798",
+    "lap_seconds": "74.26991312",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005668401718",
+    "brake_excess_v2": "0.0006625652313",
+    "name": "operators_modena_2019_p8192_k32_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.22892761",
+    "lap_seconds": "74.22890708",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005560517311",
+    "brake_excess_v2": "0.0006345510483",
+    "name": "operators_modena_2019_p8192_k32_mutation_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.10551453",
+    "lap_seconds": "35.10552412",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.144842625e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.36820984",
+    "lap_seconds": "36.36813642",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.141862392e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "operators_handling_track_p8192_k32_random_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.7878685",
+    "lap_seconds": "34.7877784",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.149312973e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.14308929",
+    "lap_seconds": "78.14299107",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659129143",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62847137",
+    "lap_seconds": "78.62863674",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k16_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.0381546",
+    "lap_seconds": "74.03822287",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000547349453",
+    "brake_excess_v2": "0.000640630722",
+    "name": "operators_modena_2019_p8192_k64_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15193939",
+    "lap_seconds": "35.15185604",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.27498627",
+    "lap_seconds": "74.27515027",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005624294281",
+    "brake_excess_v2": "0.0006539821625",
+    "name": "operators_modena_2019_p8192_k32_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.4078064",
+    "lap_seconds": "74.40770745",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000565290451",
+    "brake_excess_v2": "0.0006595849991",
+    "name": "dense-performance_modena_2019_p8192_k32_omp_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21448517",
+    "lap_seconds": "78.21459802",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003657341003",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "dense-performance_berlin_2018_p8192_k32_omp_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.18473816",
+    "lap_seconds": "78.18463757",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003658533096",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.43793869",
+    "lap_seconds": "36.43795197",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_random_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62483215",
+    "lap_seconds": "78.62478642",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003658533096",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k16_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16394043",
+    "lap_seconds": "78.16398112",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659725189",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.06864929",
+    "lap_seconds": "35.06858715",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "dense-performance_handling_track_p32768_k32_omp_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.38741302",
+    "lap_seconds": "74.38736952",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005648136139",
+    "brake_excess_v2": "0.0006630420685",
+    "name": "dense-performance_modena_2019_p8192_k32_cuda-resident_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16593933",
+    "lap_seconds": "78.16589732",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660917282",
+    "brake_excess_v2": "0.0003652572632",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.90710831",
+    "lap_seconds": "34.9070827",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.144842625e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.19244003",
+    "lap_seconds": "36.19245161",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.149312973e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.47203064",
+    "lap_seconds": "36.47208536",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.135901928e-05",
+    "brake_excess_v2": "9.134411812e-05",
+    "name": "operators_handling_track_p8192_k32_random_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.26316071",
+    "lap_seconds": "74.26315823",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005659461021",
+    "brake_excess_v2": "0.0006632804871",
+    "name": "operators_modena_2019_p8192_k32_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16614532",
+    "lap_seconds": "78.16649512",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62522888",
+    "lap_seconds": "78.6250752",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659129143",
+    "brake_excess_v2": "0.0003657341003",
+    "name": "operators_berlin_2018_p8192_k16_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.23453522",
+    "lap_seconds": "74.23449581",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005345344543",
+    "brake_excess_v2": "0.0006184577942",
+    "name": "operators_modena_2019_p8192_k32_mutation_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.43322754",
+    "lap_seconds": "79.4331705",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003658533096",
+    "name": "operators_berlin_2018_p8192_k32_random_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.41067505",
+    "lap_seconds": "74.41073732",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005662441254",
+    "brake_excess_v2": "0.0006651878357",
+    "name": "dense-performance_modena_2019_p32768_k32_omp_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.11582947",
+    "lap_seconds": "35.11579954",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.146332741e-05",
+    "brake_excess_v2": "9.134411812e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.1998291",
+    "lap_seconds": "36.19982612",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.143352509e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.91584396",
+    "lap_seconds": "34.9157598",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.07559967",
+    "lap_seconds": "35.07567065",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.143352509e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "dense-performance_handling_track_p8192_k32_omp_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.90804672",
+    "lap_seconds": "34.90807096",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.47371674",
+    "lap_seconds": "77.47365156",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003652572632",
+    "name": "operators_berlin_2018_p8192_k64_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.12493896",
+    "lap_seconds": "78.12501079",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003651976585",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16148376",
+    "lap_seconds": "78.16162667",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659129143",
+    "brake_excess_v2": "0.0003651380539",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61425781",
+    "lap_seconds": "74.61449658",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005268454552",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_modena_2019_p8192_k16_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.91155624",
+    "lap_seconds": "34.91164307",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.0645752",
+    "lap_seconds": "74.06451346",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005684494972",
+    "brake_excess_v2": "0.0006635189056",
+    "name": "operators_modena_2019_p8192_k64_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.25498199",
+    "lap_seconds": "74.25485675",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005498528481",
+    "brake_excess_v2": "0.0006421804428",
+    "name": "operators_modena_2019_p8192_k32_mutation_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61356354",
+    "lap_seconds": "74.61352323",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003819465637",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_modena_2019_p8192_k16_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30308533",
+    "lap_seconds": "74.30312355",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005700588226",
+    "brake_excess_v2": "0.0006660223007",
+    "name": "operators_modena_2019_p8192_k32_crossover_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21662903",
+    "lap_seconds": "78.21663047",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003652572632",
+    "name": "dense-performance_berlin_2018_p32768_k32_omp_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.10654831",
+    "lap_seconds": "35.10659497",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.141862392e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.17697906",
+    "lap_seconds": "36.17690324",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.39037323",
+    "lap_seconds": "74.3905903",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005479454994",
+    "brake_excess_v2": "0.0006239414215",
+    "name": "dense-performance_modena_2019_p8192_k32_omp_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.60974121",
+    "lap_seconds": "74.60993783",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0007262825966",
+    "brake_excess_v2": "0.0006359815598",
+    "name": "operators_modena_2019_p8192_k16_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61705017",
+    "lap_seconds": "74.61696802",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003654956818",
+    "brake_excess_v2": "0.0006763935089",
+    "name": "operators_modena_2019_p8192_k16_ga_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16130829",
+    "lap_seconds": "78.16142225",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659129143",
+    "brake_excess_v2": "0.0003656148911",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15169907",
+    "lap_seconds": "35.15171167",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30285645",
+    "lap_seconds": "74.30298443",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005657076836",
+    "brake_excess_v2": "0.0006638765335",
+    "name": "operators_modena_2019_p8192_k32_crossover_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.43454742",
+    "lap_seconds": "77.43466879",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005414485931",
+    "brake_excess_v2": "0.0004912614822",
+    "name": "operators_berlin_2018_p8192_k64_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.06182098",
+    "lap_seconds": "74.06175947",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005116462708",
+    "brake_excess_v2": "0.0005977153778",
+    "name": "operators_modena_2019_p8192_k64_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.06584549",
+    "lap_seconds": "35.06586412",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "dense-performance_handling_track_p8192_k32_omp_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61486816",
+    "lap_seconds": "74.61520876",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0006312131882",
+    "brake_excess_v2": "0.0004867315292",
+    "name": "operators_modena_2019_p8192_k16_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.40647888",
+    "lap_seconds": "74.40650433",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005659461021",
+    "brake_excess_v2": "0.0006581544876",
+    "name": "dense-performance_modena_2019_p8192_k32_cuda-resident_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.1117363",
+    "lap_seconds": "35.11180617",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21567535",
+    "lap_seconds": "78.21575255",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003654956818",
+    "brake_excess_v2": "0.0003652572632",
+    "name": "dense-performance_berlin_2018_p8192_k32_cuda-resident_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.04638672",
+    "lap_seconds": "74.04636254",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005674362183",
+    "brake_excess_v2": "0.0006636381149",
+    "name": "operators_modena_2019_p8192_k64_ga_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.24878693",
+    "lap_seconds": "74.24893228",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005781650543",
+    "brake_excess_v2": "0.0006742477417",
+    "name": "operators_modena_2019_p8192_k32_mutation_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.73952103",
+    "lap_seconds": "34.73952308",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.149312973e-05",
+    "brake_excess_v2": "9.152293205e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.06933975",
+    "lap_seconds": "35.06934654",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "dense-performance_handling_track_p32768_k32_cuda-resident_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61559296",
+    "lap_seconds": "74.61565303",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003642439842",
+    "brake_excess_v2": "0.0007266998291",
+    "name": "operators_modena_2019_p8192_k16_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.09259796",
+    "lap_seconds": "35.09257519",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16758728",
+    "lap_seconds": "78.16782468",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.27187347",
+    "lap_seconds": "74.27166006",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005334019661",
+    "brake_excess_v2": "0.0006103515625",
+    "name": "operators_modena_2019_p8192_k32_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.08179092",
+    "lap_seconds": "35.0817428",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "dense-performance_handling_track_p8192_k32_cuda-resident_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.18548584",
+    "lap_seconds": "78.18536842",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s2026_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.28082275",
+    "lap_seconds": "74.2806475",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005649328232",
+    "brake_excess_v2": "0.0006614923477",
+    "name": "operators_modena_2019_p8192_k32_crossover_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.44721985",
+    "lap_seconds": "77.44713342",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005927085876",
+    "brake_excess_v2": "0.000571846962",
+    "name": "operators_berlin_2018_p8192_k64_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.30477905",
+    "lap_seconds": "74.30482339",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000567138195",
+    "brake_excess_v2": "0.0006656646729",
+    "name": "operators_modena_2019_p8192_k32_crossover_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.61722565",
+    "lap_seconds": "74.61711809",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0006619095802",
+    "brake_excess_v2": "0.0005031824112",
+    "name": "operators_modena_2019_p8192_k16_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.11693954",
+    "lap_seconds": "35.11690415",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.149312973e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "operators_handling_track_p8192_k32_crossover_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.23396301",
+    "lap_seconds": "74.2341059",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003658533096",
+    "brake_excess_v2": "0.0003844499588",
+    "name": "operators_modena_2019_p8192_k32_mutation_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.21192169",
+    "lap_seconds": "78.21176371",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003654956818",
+    "brake_excess_v2": "0.0003651380539",
+    "name": "dense-performance_berlin_2018_p8192_k32_omp_s91_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.06544495",
+    "lap_seconds": "74.06542739",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005702972412",
+    "brake_excess_v2": "0.0006647109985",
+    "name": "operators_modena_2019_p8192_k64_ga_s2718_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17337799",
+    "lap_seconds": "78.17347036",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003658533096",
+    "brake_excess_v2": "0.0003657341003",
+    "name": "operators_berlin_2018_p8192_k32_mutation_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.07310104",
+    "lap_seconds": "35.07310109",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.143352509e-05",
+    "name": "dense-performance_handling_track_p8192_k32_omp_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "79.38536072",
+    "lap_seconds": "79.38534032",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k32_random_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.18082047",
+    "lap_seconds": "36.18077869",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.144842625e-05",
+    "brake_excess_v2": "9.140372276e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.1751709",
+    "lap_seconds": "78.17522425",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659725189",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16127777",
+    "lap_seconds": "78.16136193",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62809753",
+    "lap_seconds": "78.62798871",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659725189",
+    "brake_excess_v2": "0.0003658533096",
+    "name": "operators_berlin_2018_p8192_k16_ga_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.91962433",
+    "lap_seconds": "34.91959443",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.150803089e-05",
+    "brake_excess_v2": "9.146332741e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.06026459",
+    "lap_seconds": "74.06037932",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005692243576",
+    "brake_excess_v2": "0.0006641149521",
+    "name": "operators_modena_2019_p8192_k64_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.05747223",
+    "lap_seconds": "74.05760064",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005645155907",
+    "brake_excess_v2": "0.0006666183472",
+    "name": "operators_modena_2019_p8192_k64_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.83240509",
+    "lap_seconds": "34.83242927",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k32_mutation_s7_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17195129",
+    "lap_seconds": "78.17196204",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003661513329",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "operators_berlin_2018_p8192_k32_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.15286255",
+    "lap_seconds": "35.15289286",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.155273438e-05",
+    "brake_excess_v2": "9.137392044e-05",
+    "name": "operators_handling_track_p8192_k16_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.62950897",
+    "lap_seconds": "78.62938304",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003662109375",
+    "name": "operators_berlin_2018_p8192_k16_ga_s1001_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "34.92123032",
+    "lap_seconds": "34.92118948",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.153783321e-05",
+    "brake_excess_v2": "9.149312973e-05",
+    "name": "operators_handling_track_p8192_k32_ga_s99_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "35.06241989",
+    "lap_seconds": "35.06234353",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.152293205e-05",
+    "brake_excess_v2": "9.134411812e-05",
+    "name": "dense-performance_handling_track_p32768_k32_omp_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "77.44664764",
+    "lap_seconds": "77.44668385",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005223155022",
+    "brake_excess_v2": "0.0004616975784",
+    "name": "operators_berlin_2018_p8192_k64_ga_s42_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "74.39964294",
+    "lap_seconds": "74.39953328",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.000544667244",
+    "brake_excess_v2": "0.0006313323975",
+    "name": "dense-performance_modena_2019_p32768_k32_omp_s42_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.15879059",
+    "lap_seconds": "78.15896673",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003662109375",
+    "brake_excess_v2": "0.0003656148911",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s91_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "75.66448212",
+    "lap_seconds": "75.66458684",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0005677938461",
+    "brake_excess_v2": "0.0006626844406",
+    "name": "operators_modena_2019_p8192_k32_random_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.22234344",
+    "lap_seconds": "78.22231712",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660321236",
+    "brake_excess_v2": "0.0003660917282",
+    "name": "dense-performance_berlin_2018_p8192_k32_cuda-resident_s17_g40"
+  },
+  {
+    "samples": "32768",
+    "fitness": "36.19791794",
+    "lap_seconds": "36.19782769",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "9.143352509e-05",
+    "brake_excess_v2": "9.155273438e-05",
+    "name": "operators_handling_track_p8192_k64_ga_s17_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.16279602",
+    "lap_seconds": "78.16309041",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003659129143",
+    "brake_excess_v2": "0.0003659725189",
+    "name": "operators_berlin_2018_p8192_k32_crossover_s314_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17042542",
+    "lap_seconds": "78.17040313",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660917282",
+    "brake_excess_v2": "0.0003658533096",
+    "name": "operators_berlin_2018_p8192_k32_ga_s123_g80"
+  },
+  {
+    "samples": "32768",
+    "fitness": "78.17311096",
+    "lap_seconds": "78.17328301",
+    "boundary_excess_m": "0",
+    "accel_excess_v2": "0.0003660917282",
+    "brake_excess_v2": "0.0003658533096",
+    "name": "operators_berlin_2018_p8192_k32_ga_s99_g80"
+  }
+]

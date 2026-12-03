@@ -1,0 +1,17 @@
+{
+  "scale": "1",
+  "lap_seconds": "96.69673293",
+  "fitness": "96.69670105",
+  "boundary_excess_m": "0",
+  "repair_ms": "2.533404",
+  "group": "operators",
+  "track": "berlin_2018",
+  "population": 8192,
+  "samples": 4096,
+  "controls": 16,
+  "mode": "ga",
+  "seed": 17,
+  "name": "operators_berlin_2018_p8192_n4096_k16_ga_s17",
+  "search_ms": "1871.164573",
+  "evaluated": "663552"
+}
