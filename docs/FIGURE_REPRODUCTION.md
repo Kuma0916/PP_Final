@@ -83,8 +83,8 @@ The target invokes these scripts in order:
 The current analysis runs last. Analysis scripts also regenerate summaries
 and some CPU path/validation outputs; Git can show these files as modified,
 particularly where absolute paths change. Work in a separate clone if the
-original recorded files need to stay untouched. Presentation sources and their
-native TikZ diagrams are now included; `make slides` builds them separately.
+original recorded files need to stay untouched. Presentation TeX sources are local and excluded from GitHub; generating
+recorded plots does not require them.
 
 ## Automated verification of all figures and numeric summaries
 

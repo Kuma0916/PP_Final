@@ -87,8 +87,8 @@ commands are in docs/VALIDATION_EXPANDED.md and the current result directory.
 
 ## Documents and archives
 
-Paper and slide sources, including native algorithm diagrams, are included
-in GitHub. `make report slides` builds both documents.
+Paper and slide TeX sources are excluded from GitHub. On the original
+workspace with those local sources, `make report slides` builds both documents.
 
 Use `make report slides` with system `latexmk` / pdfLaTeX installed, or
 upload dist/report_source_20261203.zip to Overleaf and select final.tex

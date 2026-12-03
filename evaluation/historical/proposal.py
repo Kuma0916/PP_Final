@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "results/study_20261023_v2"
 PAPER = ROOT / "paper/proposal"
 FIG = PAPER / "figures"
-FIG.mkdir(exist_ok=True)
+FIG.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update(
     {
         "font.size": 8,

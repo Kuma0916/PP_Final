@@ -1,10 +1,10 @@
 # GPU-Accelerated Genetic Algorithms for Racing Line Optimization
 
 This is the C++17/OpenMP/CUDA implementation workspace for the racing-line GA.
-The final report sources are under `paper/`, and the original proposal is
-archived under `paper/proposal/`. Both are included in this GitHub repository.
-On the original server, `paper/` also retains its independent Overleaf Git
-repository; that local Git metadata is not uploaded to GitHub.
+`paper/` and `slides/` are local document folders excluded from this GitHub
+repository. The independent Overleaf Git repository inside `paper/` is kept
+locally. Code, datasets, recorded experiments and figure-generation modules
+are tracked here.
 
 ## Clone and run
 
@@ -51,10 +51,9 @@ validation evidence are also included under `results/`. CPU/GPU executables,
 local compiler environments, generated document PDFs, preview images and
 release ZIPs are generated locally and excluded from Git.
 
-Paper and presentation sources are included. `make report slides` rebuilds
-both PDFs after the TeX dependencies below are installed; generated PDFs stay
-ignored. The presentation's native algorithm diagrams are under
-`slides/diagrams/`.
+A GitHub clone can regenerate the figures and numeric summaries from the
+included data. Compiling the paper/slides additionally requires their local
+TeX sources, which are intentionally excluded from GitHub.
 
 For figures/statistical analysis, use Python 3.12 and the recorded dependencies:
 
@@ -138,7 +137,7 @@ the published speedups are measurements of the recorded machine.
 ## Final project (2026-11-29): start here
 
 - Written report: `paper/final.pdf` (English ACM Sigconf, 9 pt).
-- Presentation: `slides/presentation.pdf` (December 17, approximately 10 minutes).
+- Presentation (local): `slides/presentation.pdf` (December 17, approximately 10 minutes).
 - Current corrected-model evidence: `results/smooth_20261129/` — fixed-scale
   C2 reference geometry, 8,192-point search objectives, finer-grid validation,
   operator/control-count ablations and cold full-search comparisons.
@@ -150,8 +149,9 @@ the published speedups are measurements of the recorded machine.
   Cross-GPU replication adds 144 configurations / 1,008 repeats on 5090 and 5070 Ti.
 - Public data: three pinned TUM track CSVs under `data/tracks/`, with hashes/license.
 - Reproduce and submit: `docs/REPRODUCE_GPU.md`, `docs/SUBMISSION_CHECKLIST.md`.
-- Build: `make cpu cuda repair`, `make report slides`, `make release`.
-- Course structure and page checks: `make documents-check`; final team
+- Code build: `make cpu cuda repair`. With the local document sources, use
+  `make report slides` and `make release`.
+- With local document sources, course/page checks: `make documents-check`; final team
   attribution check: `make submission-check`. See `docs/COURSE_COMPLIANCE.md`.
 
 The contribution checklist in the paper and last slide must be confirmed by

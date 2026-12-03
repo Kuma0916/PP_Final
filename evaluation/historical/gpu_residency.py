@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "results/gpu_focus_20261129"
 REPORT = ROOT / "paper"
 FIG = REPORT / "figures"
-FIG.mkdir(exist_ok=True)
+FIG.mkdir(parents=True, exist_ok=True)
 plt.rcParams.update(
     {
         "font.size": 8,

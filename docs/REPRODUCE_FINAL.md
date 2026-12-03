@@ -80,7 +80,7 @@ figures/statistics with `analyze_final.py`.
 
 ## Documents and release
 
-With system latexmk / pdfLaTeX and the included presentation sources:
+With system latexmk / pdfLaTeX and the local document sources (excluded from GitHub):
 
 ```bash
 make report slides
