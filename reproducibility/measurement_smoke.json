@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "full_timing_matrix_rerun": false,
+  "note": "Four isolated source revisions: preparation, fresh CPU/CUDA builds, self-tests, plus P=64/N=128/K=16/G=2 operator searches for smooth/extension. These smoke checks are not new paper measurements.",
+  "studies": [
+    {
+      "study": "smooth",
+      "revision": "51c36e9c653a1fe5303aba762bd0296853991de2",
+      "core_source_sha256": {
+        "src/main.cpp": "a01b79d27ccf2c89442e5f84d0fb2a67f91fb02eaafd0cada8f62c01e6804dce",
+        "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+        "src/experiments.cpp": "12ee9890928544197894b3fd6f21937f16ba6da6e74e137bd88ea3f2a22377b5",
+        "src/repair.cpp": "b9e52524e41bce75f60e9766c7444fc8eb23bf574a71cbbfb824eb8ac2af6195",
+        "src/cuda_stub.cpp": "75bd6b70e632021e01d72d54688a91b38de942158e52bef80626e3c3a512292a",
+        "src/cuda_evaluator.cu": "cc3020a4cbbf43f99430724d60212a3791e44d7932b6b2cc91f793a173fc5337",
+        "src/track.cpp": "8f06c2ba1748262c71794bd902e1a013b6fbee3f2aaaae50349bcd33b1556162",
+        "include/racing/evolution.hpp": "99e2c86415f41f013ea95f8702b47d2096a1083f91007a27a491c60cf78b0d2d",
+        "include/racing/model.hpp": "0e07bb1cf4861c0fb958e68b33ef6c3e8279b5e990d3cf04830ac587584cecf5",
+        "include/racing/cuda_evaluator.hpp": "319dcabaacfdb031b6dbf699b3e72eadf515f82178e5a53931dc2f58ddd568ed"
+      },
+      "fresh_cpu_cuda_build": "pass",
+      "cpu_self_test": "pass",
+      "cuda_self_test": "pass",
+      "tiny_operator_search": "pass"
+    },
+    {
+      "study": "extension",
+      "revision": "51c36e9c653a1fe5303aba762bd0296853991de2",
+      "core_source_sha256": {
+        "src/main.cpp": "2070c8d405a542af726569b8271320c1434d3c2ca3b4ce5968207ff5378f740c",
+        "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+        "src/experiments.cpp": "3752cdcb7b102d6e176f0d302a529aeefea9cd133081c6752f7c8f8513f98a13",
+        "src/repair.cpp": "b744af178fd21f88f58942ff72dc1a8a4e4d0298a708e340c2929d6e7f52d70f",
+        "src/cuda_stub.cpp": "75bd6b70e632021e01d72d54688a91b38de942158e52bef80626e3c3a512292a",
+        "src/cuda_evaluator.cu": "cc3020a4cbbf43f99430724d60212a3791e44d7932b6b2cc91f793a173fc5337",
+        "src/track.cpp": "71375f2d41dc03b064090b8a7eeebdcab29c36b6cb2b5addc9c3a70fe949f45f",
+        "include/racing/evolution.hpp": "99e2c86415f41f013ea95f8702b47d2096a1083f91007a27a491c60cf78b0d2d",
+        "include/racing/model.hpp": "5023934dd2cac56e7dcb9104190ea93c615ffa897644d146be8500ff0d49ccc3",
+        "include/racing/cuda_evaluator.hpp": "319dcabaacfdb031b6dbf699b3e72eadf515f82178e5a53931dc2f58ddd568ed"
+      },
+      "fresh_cpu_cuda_build": "pass",
+      "cpu_self_test": "pass",
+      "cuda_self_test": "pass",
+      "tiny_operator_search": "pass"
+    },
+    {
+      "study": "gpu-focus",
+      "revision": "51c36e9c653a1fe5303aba762bd0296853991de2",
+      "core_source_sha256": {
+        "src/main.cpp": "2070c8d405a542af726569b8271320c1434d3c2ca3b4ce5968207ff5378f740c",
+        "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+        "src/repair.cpp": "b744af178fd21f88f58942ff72dc1a8a4e4d0298a708e340c2929d6e7f52d70f",
+        "src/cuda_stub.cpp": "75bd6b70e632021e01d72d54688a91b38de942158e52bef80626e3c3a512292a",
+        "src/cuda_evaluator.cu": "cc3020a4cbbf43f99430724d60212a3791e44d7932b6b2cc91f793a173fc5337",
+        "src/track.cpp": "71375f2d41dc03b064090b8a7eeebdcab29c36b6cb2b5addc9c3a70fe949f45f",
+        "include/racing/evolution.hpp": "99e2c86415f41f013ea95f8702b47d2096a1083f91007a27a491c60cf78b0d2d",
+        "include/racing/model.hpp": "5023934dd2cac56e7dcb9104190ea93c615ffa897644d146be8500ff0d49ccc3",
+        "include/racing/cuda_evaluator.hpp": "319dcabaacfdb031b6dbf699b3e72eadf515f82178e5a53931dc2f58ddd568ed"
+      },
+      "fresh_cpu_cuda_build": "pass",
+      "cpu_self_test": "pass",
+      "cuda_self_test": "pass",
+      "tiny_operator_search": "not_applicable"
+    },
+    {
+      "study": "final",
+      "revision": "51c36e9c653a1fe5303aba762bd0296853991de2",
+      "core_source_sha256": {
+        "src/main.cpp": "907edc883854613e68be972f77cc1d136cacadc080f16ba4999853642ff6338a",
+        "src/model.cpp": "1bf63d7f0a96233c2ad7d64cedf4a414533c2be3ff619f108e9a24f8e630f951",
+        "src/repair.cpp": "b744af178fd21f88f58942ff72dc1a8a4e4d0298a708e340c2929d6e7f52d70f",
+        "src/cuda_stub.cpp": "8dd24a82d807d5fbfd054918e90663c02042d09f3543c445bc8cde08d9920cbb",
+        "src/cuda_evaluator.cu": "ec6995c08b6be7bdbe38b1ae20861833a461845d39edb0a2f9c740ddb337cb72",
+        "src/track.cpp": "71375f2d41dc03b064090b8a7eeebdcab29c36b6cb2b5addc9c3a70fe949f45f",
+        "include/racing/model.hpp": "5023934dd2cac56e7dcb9104190ea93c615ffa897644d146be8500ff0d49ccc3",
+        "include/racing/cuda_evaluator.hpp": "e5248a23df2121f4e509013d6bc027e9c878877f2340b5321a6ba8a626493c41"
+      },
+      "fresh_cpu_cuda_build": "pass",
+      "cpu_self_test": "pass",
+      "cuda_self_test": "pass",
+      "tiny_operator_search": "not_applicable"
+    }
+  ]
+}

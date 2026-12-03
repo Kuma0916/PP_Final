@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "revision": "f819ac48a78934a174bf7df038948ae79e7a76eb",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.6",
+    "scipy": "1.17.1",
+    "freetype": "2.6.1"
+  },
+  "tolerance": {
+    "relative": 1e-07,
+    "absolute": 1e-08
+  },
+  "figures": [
+    "paper/figures/geometry_resolution.pdf",
+    "paper/figures/resident_pipeline.pdf",
+    "paper/figures/smooth_performance.pdf",
+    "paper/figures/extension_traffic.pdf",
+    "paper/figures/extension_operators.pdf",
+    "paper/figures/extension_racing_line.pdf",
+    "paper/figures/extension_speed_gain.pdf",
+    "paper/proposal/figures/evaluation.pdf",
+    "paper/proposal/figures/racing.pdf",
+    "paper/proposal/figures/architecture.pdf",
+    "results/study_20261023_v2/speed_profile.pdf",
+    "paper/figures/throughput.pdf",
+    "paper/figures/scaling.pdf",
+    "paper/figures/ablation.pdf",
+    "paper/figures/search_time.pdf",
+    "paper/figures/quality.pdf",
+    "paper/figures/tracks.pdf",
+    "paper/figures/quality_time.pdf",
+    "paper/figures/architecture.pdf",
+    "paper/figures/resolution.pdf",
+    "paper/figures/gpu_ga_speedup.pdf",
+    "paper/figures/gpu_batch_scaling.pdf",
+    "paper/figures/gpu_amortization.pdf",
+    "paper/figures/gpu_quality_time.pdf",
+    "paper/figures/gpu_architecture.pdf",
+    "results/extension_20261129/figures/extension_traffic.pdf",
+    "results/extension_20261129/figures/extension_operators.pdf",
+    "results/extension_20261129/figures/extension_racing_line.pdf",
+    "results/extension_20261129/figures/extension_speed_gain.pdf",
+    "results/extension_20261129/figures/resident_pipeline.pdf"
+  ],
+  "mutation_detection": "pass",
+  "input_files": 12055,
+  "tables": [
+    "paper/extension_measurements.tex",
+    "paper/proposal/measurements.tex",
+    "paper/measurements.tex",
+    "results/extension_20261129/legacy_measurements.tex"
+  ],
+  "summaries": [
+    "results/final_20261128/analysis.json",
+    "results/gpu_focus_20261129/analysis.json",
+    "results/extension_20261129/analysis.json",
+    "results/smooth_20261129/analysis.json"
+  ],
+  "csv_tables": [
+    "results/study_20261023_v2/summary.csv"
+  ],
+  "seconds": 24.82,
+  "note": "Independent pip environment; committed tree exported, all catalogued plots/macros/summaries removed before regeneration. Fresh CPU builds, track/input hashes and legacy/corrected audits passed. Scientific plot data checked with stated tolerances; font pixels are not compared."
+}

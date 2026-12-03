@@ -9,7 +9,7 @@ for p in ['paper/final.pdf','slides/presentation.pdf','results/gpu_focus_2026112
           'results/smooth_20261129/analysis.json','results/smooth_20261129/delivery_validation.json']:
     assert (ROOT/p).is_file(),f'missing {p}'
 files=[]
-for directory in ['src','include','tests','scripts','docs','data','paper','slides',
+for directory in ['src','include','tests','scripts','docs','data','paper','slides','reproducibility',
                   'results/smooth_20261129','results/extension_20261129','results/gpu_focus_20261129','results/final_20261128',
                   'results/study_20261023_v2']:
     for p in (ROOT/directory).rglob('*'):

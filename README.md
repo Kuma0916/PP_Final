@@ -100,6 +100,11 @@ summary CSV, and runs data/provenance/feasibility audits. Results and logs are
 written to the ignored `reproduction/` directory. No GPU is required.
 The normal check never replaces its expected reference.
 
+Recorded verification evidence is in
+[`reproducibility/verification.json`](reproducibility/verification.json),
+with isolated historical/current build smoke checks in
+[`measurement_smoke.json`](reproducibility/measurement_smoke.json).
+
 Each PDF also gets a `*.plot.json` containing its plotted series and diagram
 geometry. See [figure-by-figure methods](docs/FIGURE_METHODS.md) for inputs,
 formulas, seeds, intervals and representative-run selection. The

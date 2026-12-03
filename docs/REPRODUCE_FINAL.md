@@ -3,6 +3,12 @@
 For the current GPU-resident final version, read `REPRODUCE_GPU.md` first.
 This document describes the retained November 28 study.
 
+For new measurements, use `prepare_experiment.py --study final` as documented
+in [`EXPERIMENT_GENERATION.md`](EXPERIMENT_GENERATION.md). It installs the
+verified measured source snapshot in a new workspace. Running historical
+commands directly against the current corrected-model sources does not
+reconstruct that historical source revision.
+
 Run commands from the project root. The retained November final study is
 `results/final_20261128/`; October results are historical proposal evidence.
 
