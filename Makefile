@@ -8,7 +8,7 @@ BUILD := build
 LATEXMK ?= latexmk
 PYTHON ?= python3
 
-.PHONY: all cpu cuda repair experiments test test-cuda test-resident test-smooth clean paper report proposal slides final-analysis gpu-analysis gpu-check extension-analysis extension-check final-check release
+.PHONY: all cpu cuda repair experiments test test-cuda test-resident test-smooth clean paper report proposal slides figures figures-all final-analysis gpu-analysis gpu-check extension-analysis extension-check final-check release
 
 all: cpu
 
@@ -65,7 +65,20 @@ gpu-analysis:
 gpu-check: cpu repair
 	$(PYTHON) tests/verify_gpu_focus.py
 
-extension-analysis:
+extension-analysis: cpu repair
+	$(PYTHON) scripts/analyze_extension.py --smooth
+
+# Rebuild the seven current report figures using committed measurements.
+# CPU programs only re-evaluate saved paths; these targets need no CUDA/GPU.
+figures: extension-analysis
+
+# Regenerate the retained proposal/historical plots, then restore current
+# report figures and table macros last.
+figures-all: cpu repair
+	$(PYTHON) scripts/analyze_study.py
+	$(PYTHON) scripts/analyze_final.py
+	$(PYTHON) scripts/analyze_gpu_focus.py
+	$(PYTHON) scripts/analyze_extension.py --legacy
 	$(PYTHON) scripts/analyze_extension.py --smooth
 
 extension-check:

@@ -22,6 +22,13 @@ also need CUDA 12.8+ and a suitable NVIDIA GPU; the default CUDA target is
 building for another GPU architecture. See `docs/REPRODUCE_GPU.md` for the
 current study and matched CPU/GPU commands.
 
+On Ubuntu 24.04, install the basic build and Python environment tools first:
+
+```bash
+sudo apt update
+sudo apt install build-essential python3-venv
+```
+
 ## Dataset and recorded experiments
 
 The three original track CSVs are included in `data/tracks/` (about 130 KB
@@ -55,6 +62,46 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-analysis.txt
 ```
+
+## Reproduce the figures
+
+After activating the environment above, run from the project root:
+
+```bash
+make figures
+```
+
+This builds the CPU tools and regenerates all seven figures in the current
+final report under `paper/figures/`, plus `paper/extension_measurements.tex`,
+from the committed raw measurements and saved controls. It needs no GPU or
+CUDA installation. The analysis also re-evaluates saved paths on the CPU;
+it does not run new timed GA searches. On the original system, a clean clone
+with all seven figure PDFs deleted regenerated pixel-identical plots and
+identical table macros using the pinned dependencies. Other font/rendering
+environments may change appearance while retaining the same measured data.
+
+To regenerate the retained proposal and historical-study figures as well:
+
+```bash
+make figures-all
+```
+
+Historical figures are kept separate from the corrected-model performance
+claims. This command runs the current report analysis last to restore its
+figures and table macros. See `docs/FIGURE_REPRODUCTION.md` for the figure
+map, dependencies, verification, and instructions for fresh experiments.
+
+With the TeX packages listed below installed, build the report:
+
+```bash
+make report
+```
+
+Fresh CPU/GPU timing experiments are a separate workflow requiring CUDA and
+suitable hardware. Follow `docs/REPRODUCE_GPU.md`, archive existing result
+directories before new measurements, and keep the new timings separate.
+Different hardware, drivers, load and compiler versions change timing values;
+the published speedups are measurements of the recorded machine.
 
 ## Final project (2026-11-29): start here
 
