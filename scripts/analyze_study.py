@@ -6,6 +6,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from plot_audit import save_pdf
 from matplotlib.patches import FancyBboxPatch
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -37,7 +38,7 @@ for b,label,color,marker in [('cpu','Serial CPU','#444444','o'),('omp','OpenMP (
                 int(x['samples'])==256 and int(x['population'])==r['population']]
         ax.vlines(r['population'],min(values),max(values),color=color,lw=1)
 ax.set(xscale='log',yscale='log',xlabel='Population size',ylabel='Batch evaluation (ms)')
-ax.grid(alpha=.2);ax.legend(fontsize=7,loc='upper left');fig.savefig(FIG/'evaluation.pdf');plt.close(fig)
+ax.grid(alpha=.2);ax.legend(fontsize=7,loc='upper left');save_pdf(fig,FIG/'evaluation.pdf');plt.close(fig)
 
 path=np.genfromtxt(DATA/'cuda_seed42.path.csv',delimiter=',',names=True)
 fig,axes=plt.subplots(1,2,figsize=(6.9,2.05),layout='constrained',gridspec_kw={'width_ratios':[1,1.35]})
@@ -51,14 +52,14 @@ for seed in [17,42,91]:
     axes[1].plot(h['generation'],h['best_fitness'],label=f'Seed {seed}')
 axes[1].axhline(18.2849,color='gray',ls='--',lw=.8,label='Centerline')
 axes[1].set(xlabel='Generation',ylabel='Best estimated lap time (s)');axes[1].legend(fontsize=6)
-axes[1].grid(alpha=.2);fig.savefig(FIG/'racing.pdf');plt.close(fig)
+axes[1].grid(alpha=.2);save_pdf(fig,FIG/'racing.pdf');plt.close(fig)
 
 distance=np.r_[0,np.cumsum(np.hypot(np.diff(path['path_x']),np.diff(path['path_y'])))]
 fig,ax=plt.subplots(figsize=(6.5,2.5),layout='constrained')
 ax.plot(distance,path['speed'],color='#167D9A')
 ax.set(xlabel='Distance along optimized path (m)',ylabel='Estimated speed (m/s)',
        title='CUDA GA, seed 42: simplified-model speed profile')
-ax.grid(alpha=.2);fig.savefig(DATA/'speed_profile.pdf');plt.close(fig)
+ax.grid(alpha=.2);save_pdf(fig,DATA/'speed_profile.pdf');plt.close(fig)
 
 fig,ax=plt.subplots(figsize=(3.35,1.6));ax.set(xlim=(0,10),ylim=(0,5));ax.axis('off')
 boxes=[(0.2,3.15,3.8,1.45,'CPU evolution\nselection, crossover\nmutation, elitism'),
@@ -72,7 +73,7 @@ for start,end in [((4.1,3.9),(5,3.9)),((7.4,3.2),(7.4,2.15)),((4.2,.95),(5,.95))
     ax.annotate('',xy=end,xytext=start,arrowprops=dict(arrowstyle='->',lw=.9))
 ax.annotate('',xy=(4.1,3.55),xytext=(5.0,1.65),
             arrowprops=dict(arrowstyle='->',lw=.9,connectionstyle='arc3,rad=-.1'))
-fig.savefig(FIG/'architecture.pdf');plt.close(fig)
+save_pdf(fig,FIG/'architecture.pdf');plt.close(fig)
 
 ga=list(csv.DictReader((DATA/'ga.csv').open()))
 ref=next(r for r in summary if r['population']==2048 and r['samples']==256)

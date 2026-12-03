@@ -8,7 +8,7 @@ BUILD := build
 LATEXMK ?= latexmk
 PYTHON ?= python3
 
-.PHONY: all cpu cuda repair experiments test test-cuda test-resident test-smooth clean paper report proposal slides figures figures-all final-analysis gpu-analysis gpu-check extension-analysis extension-check final-check release
+.PHONY: all cpu cuda repair experiments test test-cuda test-resident test-smooth clean paper report proposal slides figures figures-all reproduce-check final-analysis gpu-analysis gpu-check extension-analysis extension-check final-check release
 
 all: cpu
 
@@ -80,6 +80,9 @@ figures-all: cpu repair
 	$(PYTHON) scripts/analyze_gpu_focus.py
 	$(PYTHON) scripts/analyze_extension.py --legacy
 	$(PYTHON) scripts/analyze_extension.py --smooth
+
+reproduce-check:
+	$(PYTHON) scripts/check_reproduction.py
 
 extension-check:
 	$(PYTHON) tests/verify_extension.py

@@ -6,6 +6,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from plot_audit import save_pdf
 from matplotlib.patches import FancyBboxPatch
 from scipy.stats import wilcoxon
 ROOT=Path(__file__).resolve().parents[1];DATA=ROOT/'results/final_20261128'
@@ -20,7 +21,7 @@ def median(rows,key):return st.median(float(r[key]) for r in rows)
 bench=read('benchmarks.csv');search=read('searches.csv');validation=read('validation.csv');centers=read('centerlines.csv');repaired=read('repaired.csv')
 assert (DATA/'COMPLETE').exists(),'study must finish before analysis'
 def select(rows,**where):return [r for r in rows if all(str(r.get(k))==str(v) for k,v in where.items())]
-def save(fig,name):fig.savefig(FIG/(name+'.pdf'));fig.savefig(FIG/(name+'.png'),dpi=170);plt.close(fig)
+def save(fig,name):save_pdf(fig,FIG/(name+'.pdf'));fig.savefig(FIG/(name+'.png'),dpi=170);plt.close(fig)
 reference=[]
 for track in TRACKS:
     row={'track':track}

@@ -6,6 +6,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from plot_audit import save_pdf
 from matplotlib.lines import Line2D
 ROOT=Path(__file__).resolve().parents[1];DATA=ROOT/'results/gpu_focus_20261129';REPORT=ROOT/'paper';FIG=REPORT/'figures'
 FIG.mkdir(exist_ok=True)
@@ -14,7 +15,7 @@ TRACKS=['berlin_2018','handling_track','modena_2019'];LABELS=['Berlin','Handling
 def read(name):return list(csv.DictReader((DATA/name).open()))
 def select(rows,**kw):return [r for r in rows if all(str(r.get(k))==str(v) for k,v in kw.items())]
 def med(rows,key):return st.median(float(r[key]) for r in rows)
-def save(fig,name):fig.savefig(FIG/(name+'.pdf'));fig.savefig(FIG/(name+'.png'),dpi=170);plt.close(fig)
+def save(fig,name):save_pdf(fig,FIG/(name+'.pdf'));fig.savefig(FIG/(name+'.png'),dpi=170);plt.close(fig)
 def ci(values):
     a=np.array(values);rng=np.random.default_rng(20261129)
     boot=np.median(rng.choice(a,(10000,len(a))),axis=1)

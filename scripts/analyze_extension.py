@@ -6,6 +6,7 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from plot_audit import save_pdf
 from matplotlib.patches import Rectangle,FancyArrowPatch,FancyBboxPatch
 from matplotlib.ticker import MaxNLocator
 ROOT=Path(__file__).resolve().parents[1];SMOOTH='--legacy' not in sys.argv
@@ -22,7 +23,7 @@ def interval(a):
     a=np.array(a);rng=np.random.default_rng(29112026)
     return np.percentile(np.median(rng.choice(a,(10000,len(a))),axis=1),[2.5,97.5]).tolist()
 def save(fig,name):
-    fig.savefig(FIG/(name+'.pdf'));fig.savefig(FIG/(name+'.png'),dpi=180);plt.close(fig)
+    save_pdf(fig,FIG/(name+'.pdf'));fig.savefig(FIG/(name+'.png'),dpi=180);plt.close(fig)
 def plot_smooth_performance(dense):
     fig,ax=plt.subplots(figsize=(3.35,2.05),layout='constrained')
     # Population is categorical here. Dodge tracks so nearly equal measured

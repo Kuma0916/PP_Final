@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "figures": [
+    {
+      "pdf": "paper/figures/geometry_resolution.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/figures/resident_pipeline.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/figures/smooth_performance.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/figures/extension_traffic.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/figures/extension_operators.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/figures/extension_racing_line.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/figures/extension_speed_gain.pdf",
+      "generator": "scripts/analyze_extension.py --smooth",
+      "study": "results/smooth_20261129 (+ archived traffic intervention)",
+      "scope": "current"
+    },
+    {
+      "pdf": "paper/proposal/figures/evaluation.pdf",
+      "generator": "scripts/analyze_study.py",
+      "study": "results/study_20261023_v2",
+      "scope": "proposal"
+    },
+    {
+      "pdf": "paper/proposal/figures/racing.pdf",
+      "generator": "scripts/analyze_study.py",
+      "study": "results/study_20261023_v2",
+      "scope": "proposal"
+    },
+    {
+      "pdf": "paper/proposal/figures/architecture.pdf",
+      "generator": "scripts/analyze_study.py",
+      "study": "results/study_20261023_v2",
+      "scope": "proposal"
+    },
+    {
+      "pdf": "results/study_20261023_v2/speed_profile.pdf",
+      "generator": "scripts/analyze_study.py",
+      "study": "results/study_20261023_v2",
+      "scope": "proposal"
+    },
+    {
+      "pdf": "paper/figures/throughput.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/scaling.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/ablation.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/search_time.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/quality.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/tracks.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/quality_time.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/architecture.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/resolution.pdf",
+      "generator": "scripts/analyze_final.py",
+      "study": "results/final_20261128",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/gpu_ga_speedup.pdf",
+      "generator": "scripts/analyze_gpu_focus.py",
+      "study": "results/gpu_focus_20261129",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/gpu_batch_scaling.pdf",
+      "generator": "scripts/analyze_gpu_focus.py",
+      "study": "results/gpu_focus_20261129",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/gpu_amortization.pdf",
+      "generator": "scripts/analyze_gpu_focus.py",
+      "study": "results/gpu_focus_20261129",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/gpu_quality_time.pdf",
+      "generator": "scripts/analyze_gpu_focus.py",
+      "study": "results/gpu_focus_20261129",
+      "scope": "historical"
+    },
+    {
+      "pdf": "paper/figures/gpu_architecture.pdf",
+      "generator": "scripts/analyze_gpu_focus.py",
+      "study": "results/gpu_focus_20261129",
+      "scope": "historical"
+    },
+    {
+      "pdf": "results/extension_20261129/figures/extension_traffic.pdf",
+      "generator": "scripts/analyze_extension.py --legacy",
+      "study": "results/extension_20261129",
+      "scope": "legacy"
+    },
+    {
+      "pdf": "results/extension_20261129/figures/extension_operators.pdf",
+      "generator": "scripts/analyze_extension.py --legacy",
+      "study": "results/extension_20261129",
+      "scope": "legacy"
+    },
+    {
+      "pdf": "results/extension_20261129/figures/extension_racing_line.pdf",
+      "generator": "scripts/analyze_extension.py --legacy",
+      "study": "results/extension_20261129",
+      "scope": "legacy"
+    },
+    {
+      "pdf": "results/extension_20261129/figures/extension_speed_gain.pdf",
+      "generator": "scripts/analyze_extension.py --legacy",
+      "study": "results/extension_20261129",
+      "scope": "legacy"
+    },
+    {
+      "pdf": "results/extension_20261129/figures/resident_pipeline.pdf",
+      "generator": "scripts/analyze_extension.py --legacy",
+      "study": "results/extension_20261129",
+      "scope": "legacy"
+    }
+  ],
+  "tables": [
+    "paper/extension_measurements.tex",
+    "paper/proposal/measurements.tex",
+    "paper/measurements.tex",
+    "results/extension_20261129/legacy_measurements.tex"
+  ]
+}

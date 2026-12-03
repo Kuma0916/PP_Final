@@ -30,4 +30,6 @@ dist/
 *.snm
 *.vrb
 .DS_Store
+*.plot.json
+/reproduction/
 slides/
