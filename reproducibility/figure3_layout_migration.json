@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-06",
+  "reason": "Two fixed-population panels and separate track categories; no horizontal population jitter or overlapping track positions.",
+  "unchanged_other_scientific_content_sha256": "b93e2cc694e3d17fbd488347d50462675a47e77cc85c094ac5fb642f39ac4a28",
+  "old_to_new_medians_and_intervals_verified": true,
+  "points": [
+    {
+      "track": "Berlin",
+      "population": 8192,
+      "speedup": 1.9496744856725992,
+      "ci95": [
+        1.945615126070998,
+        1.9501570739652483
+      ]
+    },
+    {
+      "track": "Handling",
+      "population": 8192,
+      "speedup": 1.953244523856221,
+      "ci95": [
+        1.9498534977064825,
+        1.9640768457202111
+      ]
+    },
+    {
+      "track": "Modena",
+      "population": 8192,
+      "speedup": 1.8987455773159687,
+      "ci95": [
+        1.8282752613082138,
+        1.9004541467583984
+      ]
+    },
+    {
+      "track": "Berlin",
+      "population": 32768,
+      "speedup": 4.857359977898573,
+      "ci95": [
+        4.839190685877592,
+        4.869390098905014
+      ]
+    },
+    {
+      "track": "Handling",
+      "population": 32768,
+      "speedup": 4.844864227646624,
+      "ci95": [
+        4.836866576402258,
+        4.863879641319651
+      ]
+    },
+    {
+      "track": "Modena",
+      "population": 32768,
+      "speedup": 4.72502147396547,
+      "ci95": [
+        4.6073795167225065,
+        4.749489175810372
+      ]
+    }
+  ]
+}

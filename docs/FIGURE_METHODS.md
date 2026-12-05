@@ -73,8 +73,11 @@ For each track/population, match OpenMP-24 and resident CUDA by seed. Population
 are 8,192 and 32,768, with three paired seeds per point.
 Calculate each seed's `omp.ga_wall_ms / cuda.ga_wall_ms`, then plot the median
 ratio and the bootstrap interval. The same six results populate the complete-search speedup table.
-Track markers are horizontally offset on categorical population groups so
-Berlin and Handling remain visible; their numerical speedups are unchanged.
+The two panels fix P=8,192 and P=32,768 respectively. Each panel places
+Berlin, Handling and Modena at separate categorical x positions, without
+connecting different tracks. The panels share the same y-axis limits and
+scale, so population-level speedup remains directly comparable. No measured
+population or speedup is shifted to separate overlapping markers.
 
 ### Figure 4 — `extension_traffic`
 
