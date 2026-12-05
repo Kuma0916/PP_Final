@@ -1,6 +1,6 @@
 {
   "status": "pass",
-  "revision": "e8438d49471af69d7c360b97a0fb4b842a1b9aab",
+  "revision": "a9e94404ad838ee57dfcdc424e2b7d327e8481eb",
   "environment": {
     "python": "3.12.3",
     "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
@@ -62,6 +62,6 @@
   "csv_tables": [
     "results/study_20261023_v2/summary.csv"
   ],
-  "seconds": 14.38,
-  "note": "Refactored evaluation package compared against the preserved pre-refactor scientific reference. Only catalog paths migrated; numeric golden values were not regenerated."
+  "seconds": 12.9,
+  "note": "Figure 3 uses two fixed-population panels. All six median speedups and confidence intervals were checked against the previous reference before the layout-specific reference update; all 30 plots and numeric summaries then passed isolated regeneration."
 }
